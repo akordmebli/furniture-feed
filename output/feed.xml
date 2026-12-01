@@ -35887,7 +35887,7 @@
     <sku>S-118-brown-velvet</sku>
     <handle>vetro-stilets-s-118</handle>
     <name>Стілець S-118</name>
-    <variant_price>2832.00</variant_price>
+    <variant_price>3120.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні стільці</product_type>
     <category>Обідні стільці</category>
@@ -35960,7 +35960,7 @@
     <sku>S-118-cappuccino-velvet</sku>
     <handle>vetro-stilets-s-118</handle>
     <name>Стілець S-118</name>
-    <variant_price>2832.00</variant_price>
+    <variant_price>3120.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні стільці</product_type>
     <category>Обідні стільці</category>
@@ -36033,7 +36033,7 @@
     <sku>S-118-black-velvet</sku>
     <handle>vetro-stilets-s-118</handle>
     <name>Стілець S-118</name>
-    <variant_price>2832.00</variant_price>
+    <variant_price>3120.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні стільці</product_type>
     <category>Обідні стільці</category>
@@ -36105,7 +36105,7 @@
     <sku>R-63-cappuccino/ black</sku>
     <handle>vetro-stilets-povorotnyi-r-63</handle>
     <name>Стілець поворотний R-63</name>
-    <variant_price>4752.00</variant_price>
+    <variant_price>5040.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні стільці</product_type>
     <category>Обідні стільці</category>
@@ -36178,7 +36178,7 @@
     <sku>R-63-black/ black</sku>
     <handle>vetro-stilets-povorotnyi-r-63</handle>
     <name>Стілець поворотний R-63</name>
-    <variant_price>4752.00</variant_price>
+    <variant_price>5040.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні стільці</product_type>
     <category>Обідні стільці</category>
@@ -36251,7 +36251,7 @@
     <sku>R-63-grey/ black</sku>
     <handle>vetro-stilets-povorotnyi-r-63</handle>
     <name>Стілець поворотний R-63</name>
-    <variant_price>4752.00</variant_price>
+    <variant_price>5040.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні стільці</product_type>
     <category>Обідні стільці</category>
@@ -36768,7 +36768,7 @@
     <sku>M-48-capuccino-velur/capuccino</sku>
     <handle>vetro-stilets-m-48</handle>
     <name>Стілець M-48</name>
-    <variant_price>3312.00</variant_price>
+    <variant_price>3600.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні стільці</product_type>
     <category>Обідні стільці</category>
@@ -37677,9 +37677,9 @@
     <parent_category>Стільці</parent_category>
     <shopify_id>fr-7-9</shopify_id>
     <tags/>
-    <available>false</available>
-    <quantity>0</quantity>
-    <instock>0</instock>
+    <available>true</available>
+    <quantity>100</quantity>
+    <instock>100</instock>
     <barcode/>
     <meta_title>Стілець S-120 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Стілець S-120 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -37973,7 +37973,7 @@
     <sku>N-46-emerald-velvet/ black</sku>
     <handle>vetro-stilets-n-46</handle>
     <name>Стілець N-46</name>
-    <variant_price>3120.00</variant_price>
+    <variant_price>3600.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні стільці</product_type>
     <category>Обідні стільці</category>
@@ -38047,7 +38047,7 @@
     <sku>N-46-grey-velvet/ black</sku>
     <handle>vetro-stilets-n-46</handle>
     <name>Стілець N-46</name>
-    <variant_price>3120.00</variant_price>
+    <variant_price>3600.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні стільці</product_type>
     <category>Обідні стільці</category>
@@ -38121,7 +38121,7 @@
     <sku>N-46-cappuccino-velvet/ black</sku>
     <handle>vetro-stilets-n-46</handle>
     <name>Стілець N-46</name>
-    <variant_price>3120.00</variant_price>
+    <variant_price>3600.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні стільці</product_type>
     <category>Обідні стільці</category>
@@ -38195,7 +38195,7 @@
     <sku>N-46-brown-velvet/ black</sku>
     <handle>vetro-stilets-n-46</handle>
     <name>Стілець N-46</name>
-    <variant_price>3120.00</variant_price>
+    <variant_price>3600.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні стільці</product_type>
     <category>Обідні стільці</category>
@@ -38268,7 +38268,7 @@
     <sku>N-46-ink-blue-velvet/ black</sku>
     <handle>vetro-stilets-n-46</handle>
     <name>Стілець N-46</name>
-    <variant_price>3120.00</variant_price>
+    <variant_price>3600.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні стільці</product_type>
     <category>Обідні стільці</category>
@@ -38342,7 +38342,7 @@
     <sku>TM-76-white-marble/ black</sku>
     <handle>vetro-keramichnyi-stil-tm-76</handle>
     <name>Керамічний стіл TM-76</name>
-    <variant_price>19440.00</variant_price>
+    <variant_price>19920.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -38416,7 +38416,7 @@
     <sku>TM-76-petra-grey/ black</sku>
     <handle>vetro-keramichnyi-stil-tm-76</handle>
     <name>Керамічний стіл TM-76</name>
-    <variant_price>19440.00</variant_price>
+    <variant_price>19920.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -38491,7 +38491,7 @@
     <sku>TM-76-black-onix/black</sku>
     <handle>vetro-keramichnyi-stil-tm-76</handle>
     <name>Керамічний стіл TM-76</name>
-    <variant_price>19440.00</variant_price>
+    <variant_price>19920.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -38564,7 +38564,7 @@
     <sku>TM-76-calacatta-marble/black</sku>
     <handle>vetro-keramichnyi-stil-tm-76</handle>
     <name>Керамічний стіл TM-76</name>
-    <variant_price>19440.00</variant_price>
+    <variant_price>19920.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -38637,7 +38637,7 @@
     <sku>TM-76-white-cloud/white</sku>
     <handle>vetro-keramichnyi-stil-tm-76</handle>
     <name>Керамічний стіл TM-76</name>
-    <variant_price>19440.00</variant_price>
+    <variant_price>19920.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -38719,7 +38719,7 @@
     <sku>TM-76-travertin/oak</sku>
     <handle>vetro-keramichnyi-stil-tm-76</handle>
     <name>Керамічний стіл TM-76</name>
-    <variant_price>19440.00</variant_price>
+    <variant_price>19920.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -38799,7 +38799,7 @@
     <sku>TM-76-golden-sand/putty</sku>
     <handle>vetro-keramichnyi-stil-tm-76</handle>
     <name>Керамічний стіл TM-76</name>
-    <variant_price>19440.00</variant_price>
+    <variant_price>19920.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -38901,7 +38901,7 @@
     <sku>TM-76-crema-sabbia/cappuccino</sku>
     <handle>vetro-keramichnyi-stil-tm-76</handle>
     <name>Керамічний стіл TM-76</name>
-    <variant_price>19440.00</variant_price>
+    <variant_price>19920.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -38985,7 +38985,7 @@
     <sku>TM-85-black-onix</sku>
     <handle>vetro-keramichnyi-stil-tm-85</handle>
     <name>Керамічний стіл TM-85</name>
-    <variant_price>18960.00</variant_price>
+    <variant_price>19152.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -39070,7 +39070,7 @@
     <sku>TM-85-snow-white/black</sku>
     <handle>vetro-keramichnyi-stil-tm-85</handle>
     <name>Керамічний стіл TM-85</name>
-    <variant_price>18960.00</variant_price>
+    <variant_price>19152.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -39161,7 +39161,7 @@
     <sku>TM-85-rebecca-grey/grey</sku>
     <handle>vetro-keramichnyi-stil-tm-85</handle>
     <name>Керамічний стіл TM-85</name>
-    <variant_price>18960.00</variant_price>
+    <variant_price>19152.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -39241,7 +39241,7 @@
     <sku>TM-85-bardilio-light/grey</sku>
     <handle>vetro-keramichnyi-stil-tm-85</handle>
     <name>Керамічний стіл TM-85</name>
-    <variant_price>18960.00</variant_price>
+    <variant_price>19152.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -39400,7 +39400,7 @@
     <sku>TM-87-white-marble</sku>
     <handle>vetro-keramichnyi-stil-tm-87</handle>
     <name>Керамічний стіл TM-87</name>
-    <variant_price>17232.00</variant_price>
+    <variant_price>19152.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -39470,7 +39470,7 @@
     <sku>TM-87-grigio-latte</sku>
     <handle>vetro-keramichnyi-stil-tm-87</handle>
     <name>Керамічний стіл TM-87</name>
-    <variant_price>17232.00</variant_price>
+    <variant_price>19152.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -39543,7 +39543,7 @@
     <sku>TM-87-1-white-marble</sku>
     <handle>vetro-keramichnyi-stil-tm-87-1</handle>
     <name>Керамічний стіл TM-87-1</name>
-    <variant_price>17040.00</variant_price>
+    <variant_price>18000.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -39616,7 +39616,7 @@
     <sku>TM-87-1-ice-grey</sku>
     <handle>vetro-keramichnyi-stil-tm-87-1</handle>
     <name>Керамічний стіл TM-87-1</name>
-    <variant_price>17040.00</variant_price>
+    <variant_price>18000.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -39690,7 +39690,7 @@
     <sku>TM-87-1-black-onix/black</sku>
     <handle>vetro-keramichnyi-stil-tm-87-1</handle>
     <name>Керамічний стіл TM-87-1</name>
-    <variant_price>17040.00</variant_price>
+    <variant_price>18000.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -39767,7 +39767,7 @@
     <sku>TM-87-1-travertin/oak</sku>
     <handle>vetro-keramichnyi-stil-tm-87-1</handle>
     <name>Керамічний стіл TM-87-1</name>
-    <variant_price>17040.00</variant_price>
+    <variant_price>18000.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -40003,7 +40003,7 @@
     <sku>TM-100-white-marble</sku>
     <handle>vetro-obidnii-keramichnyi-stil-tm-100</handle>
     <name>Обідній керамічний стіл TM-100</name>
-    <variant_price>6192.00</variant_price>
+    <variant_price>6480.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -40077,7 +40077,7 @@
     <sku>TM-100-calacatta-grey</sku>
     <handle>vetro-obidnii-keramichnyi-stil-tm-100</handle>
     <name>Обідній керамічний стіл TM-100</name>
-    <variant_price>6192.00</variant_price>
+    <variant_price>6480.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -40148,7 +40148,7 @@
     <sku>TM-100-rebecca-grey</sku>
     <handle>vetro-obidnii-keramichnyi-stil-tm-100</handle>
     <name>Обідній керамічний стіл TM-100</name>
-    <variant_price>6192.00</variant_price>
+    <variant_price>6480.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -40219,7 +40219,7 @@
     <sku>TM-100-olimpo-white</sku>
     <handle>vetro-obidnii-keramichnyi-stil-tm-100</handle>
     <name>Обідній керамічний стіл TM-100</name>
-    <variant_price>6192.00</variant_price>
+    <variant_price>6480.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -40586,7 +40586,7 @@
     <sku>TM-89-casa-white/ black</sku>
     <handle>vetro-keramichnyi-stil-tm-89</handle>
     <name>Керамічний стіл TM-89</name>
-    <variant_price>18960.00</variant_price>
+    <variant_price>21840.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -40660,7 +40660,7 @@
     <sku>TM-89-calacatta-grey/ black</sku>
     <handle>vetro-keramichnyi-stil-tm-89</handle>
     <name>Керамічний стіл TM-89</name>
-    <variant_price>18960.00</variant_price>
+    <variant_price>21840.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -40735,7 +40735,7 @@
     <sku>TM-89-travertin/oak</sku>
     <handle>vetro-keramichnyi-stil-tm-89</handle>
     <name>Керамічний стіл TM-89</name>
-    <variant_price>22032.00</variant_price>
+    <variant_price>21840.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -41142,7 +41142,7 @@
     <sku>T-325-kasa-white/ white</sku>
     <handle>vetro-stil-obidnii-t-325</handle>
     <name>Стіл обідній T-325</name>
-    <variant_price>8112.00</variant_price>
+    <variant_price>9072.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -41212,7 +41212,7 @@
     <sku>T-325-ice-grey/ black</sku>
     <handle>vetro-stil-obidnii-t-325</handle>
     <name>Стіл обідній T-325</name>
-    <variant_price>8112.00</variant_price>
+    <variant_price>9072.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -41284,7 +41284,7 @@
     <sku>T-325-black-onix/ black</sku>
     <handle>vetro-stil-obidnii-t-325</handle>
     <name>Стіл обідній T-325</name>
-    <variant_price>8112.00</variant_price>
+    <variant_price>9072.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -41352,7 +41352,7 @@
     <sku>T-325-mistic-grey/cappuccino</sku>
     <handle>vetro-stil-obidnii-t-325</handle>
     <name>Стіл обідній T-325</name>
-    <variant_price>8112.00</variant_price>
+    <variant_price>9072.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -41801,7 +41801,7 @@
     <sku>TM-80-vera-grey/ grey</sku>
     <handle>vetro-keramichnyi-stil-tm-80</handle>
     <name>Керамічний стіл TM-80</name>
-    <variant_price>13680.00</variant_price>
+    <variant_price>15312.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -41874,7 +41874,7 @@
     <sku>TM-80-casa-white/ grey</sku>
     <handle>vetro-keramichnyi-stil-tm-80</handle>
     <name>Керамічний стіл TM-80</name>
-    <variant_price>13680.00</variant_price>
+    <variant_price>15312.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -41948,7 +41948,7 @@
     <sku>TM-80-black-onix/ black</sku>
     <handle>vetro-keramichnyi-stil-tm-80</handle>
     <name>Керамічний стіл TM-80</name>
-    <variant_price>13680.00</variant_price>
+    <variant_price>15312.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -42173,7 +42173,7 @@
     <sku>TM-110-white-marble</sku>
     <handle>vetro-obidnii-keramichnyi-stil-tm-110</handle>
     <name>Обідній керамічний стіл TM-110</name>
-    <variant_price>6192.00</variant_price>
+    <variant_price>6480.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -42246,7 +42246,7 @@
     <sku>TM-110-petra-grey</sku>
     <handle>vetro-obidnii-keramichnyi-stil-tm-110</handle>
     <name>Обідній керамічний стіл TM-110</name>
-    <variant_price>6192.00</variant_price>
+    <variant_price>6480.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -42320,7 +42320,7 @@
     <sku>TM-110-rebecca-grey</sku>
     <handle>vetro-obidnii-keramichnyi-stil-tm-110</handle>
     <name>Обідній керамічний стіл TM-110</name>
-    <variant_price>6192.00</variant_price>
+    <variant_price>6480.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -44143,9 +44143,9 @@
     <parent_category>Столи</parent_category>
     <shopify_id>fr-24-4</shopify_id>
     <tags/>
-    <available>true</available>
-    <quantity>100</quantity>
-    <instock>100</instock>
+    <available>false</available>
+    <quantity>0</quantity>
+    <instock>0</instock>
     <barcode/>
     <meta_title>Керамічний стіл Нардо TML-1270 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Керамічний стіл Нардо TML-1270 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -44803,7 +44803,7 @@
     <sku>TML-1200-pino-venecia/cappuccino</sku>
     <handle>vetro-keramichnyi-stil-pino-tml-1200</handle>
     <name>Керамічний стіл Піно TML-1200</name>
-    <variant_price>30000.00</variant_price>
+    <variant_price>30960.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -44882,7 +44882,7 @@
     <sku>TML-1200-pino-patagonia/black</sku>
     <handle>vetro-keramichnyi-stil-pino-tml-1200</handle>
     <name>Керамічний стіл Піно TML-1200</name>
-    <variant_price>30000.00</variant_price>
+    <variant_price>30960.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -44964,7 +44964,7 @@
     <sku>TML-1250-ofelia-spider-grey/black</sku>
     <handle>vetro-keramichnyi-stil-ofeliia-tml-1250</handle>
     <name>Керамічний стіл Офелія TML-1250</name>
-    <variant_price>20880.00</variant_price>
+    <variant_price>23760.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -45040,7 +45040,7 @@
     <sku>TML-1250-ofelia-kalakata-cristal/white</sku>
     <handle>vetro-keramichnyi-stil-ofeliia-tml-1250</handle>
     <name>Керамічний стіл Офелія TML-1250</name>
-    <variant_price>20880.00</variant_price>
+    <variant_price>23760.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -45211,7 +45211,7 @@
     <sku>TML-1200-1-pino-iceberg/white</sku>
     <handle>vetro-keramichnyi-stil-pino-tml-1200-1</handle>
     <name>Керамічний стіл Піно TML-1200-1</name>
-    <variant_price>25392.00</variant_price>
+    <variant_price>28272.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -45288,7 +45288,7 @@
     <sku>TML-1200-1-pino-mistic-grey/cappuccino</sku>
     <handle>vetro-keramichnyi-stil-pino-tml-1200-1</handle>
     <name>Керамічний стіл Піно TML-1200-1</name>
-    <variant_price>25392.00</variant_price>
+    <variant_price>28272.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -45371,7 +45371,7 @@
     <sku>TML-1200-1-pino-pier-black/black</sku>
     <handle>vetro-keramichnyi-stil-pino-tml-1200-1</handle>
     <name>Керамічний стіл Піно TML-1200-1</name>
-    <variant_price>25392.00</variant_price>
+    <variant_price>28272.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -45451,7 +45451,7 @@
     <sku>M-220-oyster/white</sku>
     <handle>vetro-stilets-m-220</handle>
     <name>Стілець M-220</name>
-    <variant_price>4560.00</variant_price>
+    <variant_price>5040.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні стільці</product_type>
     <category>Обідні стільці</category>
@@ -45532,7 +45532,7 @@
     <sku>M-220-caramel/black</sku>
     <handle>vetro-stilets-m-220</handle>
     <name>Стілець M-220</name>
-    <variant_price>4560.00</variant_price>
+    <variant_price>5040.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні стільці</product_type>
     <category>Обідні стільці</category>
@@ -45625,7 +45625,7 @@
     <sku>M-220-macadamia/cappuccino</sku>
     <handle>vetro-stilets-m-220</handle>
     <name>Стілець M-220</name>
-    <variant_price>4560.00</variant_price>
+    <variant_price>5040.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні стільці</product_type>
     <category>Обідні стільці</category>
@@ -46093,95 +46093,6 @@
     </images>
   </item>
   <item>
-    <sku>M-225-sand</sku>
-    <handle>vetro-stilets-m-225</handle>
-    <name>Стілець M-225</name>
-    <variant_price>4752.00</variant_price>
-    <vendor>Vetro</vendor>
-    <product_type>Обідні стільці</product_type>
-    <category>Обідні стільці</category>
-    <parent_category>Стільці</parent_category>
-    <shopify_id>fr-7-9</shopify_id>
-    <tags>Обідні крісла</tags>
-    <available>false</available>
-    <quantity>0</quantity>
-    <instock>0</instock>
-    <barcode/>
-    <meta_title>Стілець M-225 | купити в АКОРД МЕБЛІ</meta_title>
-    <meta_description>Стілець M-225 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
-    <meta_keywords/>
-    <alias>vetro-stilets-m-225</alias>
-    <description>&lt;p&gt;&lt;strong&gt;Стілець M-225 білий пісок&lt;/strong&gt; — це стильний та сучасний меблевий елемент, який стане ідеальним доповненням вашого інтер’єру, поєднуючи комфорт, естетику та якість.&lt;/p&gt;&lt;p&gt;Оббивка стільця виконана з фактурної тканини кольору &lt;i&gt;білий пісок&lt;/i&gt;. Цей відтінок має ніжний, світлий тон, що додає меблям легкості та універсальності. Фактурна тканина вирізняється приємною на дотик поверхнею, стійкістю до зносу та здатністю створювати затишну атмосферу.&lt;/p&gt;&lt;p&gt;Стілець має підлокітники, які забезпечують додаткову підтримку та комфорт під час сидіння.&lt;/p&gt;&lt;p&gt;Стілець M-225 білий пісок ідеально підходить для інтер’єрів у стилях сучасного мінімалізму, скандинавського дизайну чи модерну. Він стане чудовим вибором для обідніх кімнат, віталень або робочих кабінетів, додаючи простору елегантності та затишку.&lt;/p&gt;</description>
-    <spalne_mistse/>
-    <dovzhyna>56</dovzhyna>
-    <shyryna/>
-    <vysota>76</vysota>
-    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"56 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"76 см"}]},{"type":"list-item","children":[{"type":"text","value":"Колір: ","bold":true},{"type":"text","value":"білий пісок"}]},{"type":"list-item","children":[{"type":"text","value":"Ширина сидіння: ","bold":true},{"type":"text","value":"56,5 см"}]},{"type":"list-item","children":[{"type":"text","value":"Максимальна глибина сидіння: ","bold":true},{"type":"text","value":"60 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота до сидіння: ","bold":true},{"type":"text","value":"47,5 см"}]},{"type":"list-item","children":[{"type":"text","value":"Особливості: ","bold":true},{"type":"text","value":"з підлокітниками"}]},{"type":"list-item","children":[{"type":"text","value":"Складання: ","bold":true},{"type":"text","value":"не потрібне"}]},{"type":"list-item","children":[{"type":"text","value":"Вага: ","bold":true},{"type":"text","value":"11,65 кг"}]}]}]}</tab_characteristics>
-    <tab_materials>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Протирайте м'якою злегка вологою тканиною, потім сухою."}]},{"type":"list-item","children":[{"type":"text","value":"Не використовуйте абразивні засоби, розчинники й гарячі предмети без підставки."}]},{"type":"list-item","children":[{"type":"text","value":"Не залишайте на поверхні воду, вона шкодить дереву."}]},{"type":"list-item","children":[{"type":"text","value":"Тримайте меблі подалі від батарей і прямого сонця, вологість у приміщенні 40–60%."}]}]}]}</tab_materials>
-    <tab_3d/>
-    <tab_details>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Основа: ","bold":true},{"type":"text","value":"Метал, оббитий фактурною тканиною"}]},{"type":"list-item","children":[{"type":"text","value":"Оббивка: ","bold":true},{"type":"text","value":"Фактурна тканина"}]}]}]}</tab_details>
-    <tabletop_shape/>
-    <rozkladnyi/>
-    <legs_addon/>
-    <fabric/>
-    <leg_color/>
-    <frame_color/>
-    <sleep_size/>
-    <mechanism/>
-    <pillows/>
-    <back_fabric/>
-    <mattress_included/>
-    <material/>
-    <modules/>
-    <dimensions/>
-    <tabletop_size/>
-    <height_opt/>
-    <length_opt/>
-    <width_opt/>
-    <corner_side/>
-    <armrests/>
-    <seats/>
-    <tabletop_color/>
-    <boxes/>
-    <storage_niche/>
-    <option1_name>Колір</option1_name>
-    <option1_value>білий пісок</option1_value>
-    <option2_name/>
-    <option2_value/>
-    <option3_name/>
-    <option3_value/>
-    <variant_image/>
-    <images>
-      <image>https://vetro.com.ua/storage/23420/67b5bf3230530_67b5bf160de56_67b5bed0c6887_m-225-biliy-pisok1.jpg</image>
-      <image>https://vetro.com.ua/storage/23420/67b5bf3230530_67b5bf160de56_67b5bed0c6887_m-225-biliy-pisok1.jpg</image>
-      <image>https://vetro.com.ua/storage/23419/67b5bf2a23be1_67b5bed0bf172_m-225-biliy-pisok2.jpg</image>
-      <image>https://vetro.com.ua/storage/23421/67b5bf3a74369_67b5bed125fe1_m-225-biliy-pisok3.jpg</image>
-      <image>https://vetro.com.ua/storage/23428/67b5d4833362e_67b5d47094166_stilec-m-225-biliy-pisok4.jpg</image>
-      <image>https://vetro.com.ua/storage/23422/67b5bf42021dc_67b5bed12908d_m-225-biliy-pisok4.jpg</image>
-      <image>https://vetro.com.ua/storage/23417/67b5bed37af2d_m-225-biliy-pisok9.jpg</image>
-      <image>https://vetro.com.ua/storage/23413/67b5bed1b9e61_m-225-biliy-pisok5.jpg</image>
-      <image>https://vetro.com.ua/storage/23416/67b5bed2b688e_m-225-biliy-pisok8.jpg</image>
-      <image>https://vetro.com.ua/storage/23414/67b5bed1ba8e7_m-225-biliy-pisok6.jpg</image>
-      <image>https://vetro.com.ua/storage/23415/67b5bed299c21_m-225-biliy-pisok7.jpg</image>
-      <image>https://vetro.com.ua/storage/22641/67acbcefc29a6_stil-paris-tml-997-idzheo-bezh-bezheviy3.jpg</image>
-      <image>https://vetro.com.ua/storage/22642/67acbcefd9e56_stil-paris-tml-997-idzheo-bezh-bezheviy4.jpg</image>
-      <image>https://vetro.com.ua/storage/22639/67acbceeab29f_stil-paris-tml-997-idzheo-bezh-bezheviy1.jpg</image>
-      <image>https://vetro.com.ua/storage/22640/67acbceea27b4_stil-paris-tml-997-idzheo-bezh-bezheviy2.jpg</image>
-      <image>https://vetro.com.ua/storage/26528/684fe7763764b_olimpiya-tml-985-krema-marfil-bezheviy5.jpg</image>
-      <image>https://vetro.com.ua/storage/26530/684fe7774f65e_olimpiya-tml-985-krema-marfil-bezheviy6.jpg</image>
-      <image>https://vetro.com.ua/storage/26532/684fe777bdfcb_olimpiya-tml-985-krema-marfil-bezheviy8.jpg</image>
-      <image>https://vetro.com.ua/storage/26531/684fe77760798_olimpiya-tml-985-krema-marfil-bezheviy7.jpg</image>
-      <image>https://vetro.com.ua/storage/26526/684fe77502bf2_olimpiya-tml-985-krema-marfil-bezheviy1.jpg</image>
-      <image>https://vetro.com.ua/storage/26527/684fe774f3b71_olimpiya-tml-985-krema-marfil-bezheviy2.jpg</image>
-      <image>https://vetro.com.ua/storage/26529/684fe7763bb75_olimpiya-tml-985-krema-marfil-bezheviy3.jpg</image>
-      <image>https://vetro.com.ua/storage/29292/690360ed8e4f3_stil-lunario-tml-1320-ayvori-oniks-ayvori12.JPG</image>
-      <image>https://vetro.com.ua/storage/29291/690360ec87030_stil-lunario-tml-1320-ayvori-oniks-ayvori11.JPG</image>
-      <image>https://vetro.com.ua/storage/29290/690360ec95d6e_stil-lunario-tml-1320-ayvori-oniks-ayvori8.JPG</image>
-      <image>https://vetro.com.ua/storage/29293/690360ed8a83b_stil-lunario-tml-1320-ayvori-oniks-ayvori13.JPG</image>
-      <image>https://vetro.com.ua/storage/29294/690360ee35bd5_stil-lunario-tml-1320-ayvori-oniks-ayvori14.JPG</image>
-    </images>
-  </item>
-  <item>
     <sku>M-127-macadamia-mohair</sku>
     <handle>vetro-stilets-m-127</handle>
     <name>Стілець M-127</name>
@@ -46370,7 +46281,7 @@
     <sku>TM-300-kvinto-golden-send/oak</sku>
     <handle>vetro-keramichnyi-stil-kvinto-tm-300</handle>
     <name>Керамічний стіл Квінто TM-300</name>
-    <variant_price>16080.00</variant_price>
+    <variant_price>18000.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -47224,7 +47135,7 @@
     <sku>R-160-dark-grey-tweed/black</sku>
     <handle>vetro-stilets-povorotnyi-r-160</handle>
     <name>Стілець поворотний R-160</name>
-    <variant_price>7152.00</variant_price>
+    <variant_price>7920.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні стільці</product_type>
     <category>Обідні стільці</category>
@@ -47310,7 +47221,7 @@
     <sku>R-160-french-vanil-tweed/cappuccino</sku>
     <handle>vetro-stilets-povorotnyi-r-160</handle>
     <name>Стілець поворотний R-160</name>
-    <variant_price>7152.00</variant_price>
+    <variant_price>7920.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні стільці</product_type>
     <category>Обідні стільці</category>
@@ -47398,95 +47309,6 @@
     </images>
   </item>
   <item>
-    <sku>R-168-pearly-nude/white</sku>
-    <handle>vetro-stilets-povorotnyi-r-168</handle>
-    <name>Стілець поворотний R-168</name>
-    <variant_price>5232.00</variant_price>
-    <vendor>Vetro</vendor>
-    <product_type>Обідні стільці</product_type>
-    <category>Обідні стільці</category>
-    <parent_category>Стільці</parent_category>
-    <shopify_id>fr-7-9</shopify_id>
-    <tags/>
-    <available>false</available>
-    <quantity>0</quantity>
-    <instock>0</instock>
-    <barcode/>
-    <meta_title>Стілець поворотний R-168 | купити в АКОРД МЕБЛІ</meta_title>
-    <meta_description>Стілець поворотний R-168 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
-    <meta_keywords/>
-    <alias>vetro-stilets-povorotnyi-r-168</alias>
-    <description>&lt;p&gt;Сучасний та стильний стілець R-168 у відтінку &lt;i&gt;перлинний нюд&lt;/i&gt; — ідеальне рішення для вашої вітальні, їдальні або робочого простору. Оббивка з м’якого букле надає виробу вишуканої текстури, а біла металева основа додає легкості та гармонійно вписується в світлі інтер’єри.&lt;/p&gt;&lt;p&gt;Завдяки механізму обертання на 360°, стілець забезпечує максимальний комфорт та зручність у повсякденному користуванні. Ергономічна форма спинки та просторе сидіння шириною 49.5 см гарантують підтримку та зручність під час сидіння.&lt;/p&gt;</description>
-    <spalne_mistse/>
-    <dovzhyna>50</dovzhyna>
-    <shyryna/>
-    <vysota>85</vysota>
-    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"85 см"}]},{"type":"list-item","children":[{"type":"text","value":"Колір: ","bold":true},{"type":"text","value":"перлинний нюд + білий; перлинний тауп + капучино"}]},{"type":"list-item","children":[{"type":"text","value":"Ширина сидіння: ","bold":true},{"type":"text","value":"49,5 см"}]},{"type":"list-item","children":[{"type":"text","value":"Глибина сидіння: ","bold":true},{"type":"text","value":"45 см"}]},{"type":"list-item","children":[{"type":"text","value":"Максимальна глибина сидіння: ","bold":true},{"type":"text","value":"58 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота до сидіння: ","bold":true},{"type":"text","value":"48 см"}]},{"type":"list-item","children":[{"type":"text","value":"Особливості: ","bold":true},{"type":"text","value":"обертові на 360° з автоповоротом"}]},{"type":"list-item","children":[{"type":"text","value":"Складання: ","bold":true},{"type":"text","value":"потрібне"}]},{"type":"list-item","children":[{"type":"text","value":"Вага: ","bold":true},{"type":"text","value":"9,40 кг"}]}]}]}</tab_characteristics>
-    <tab_materials>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Протирайте м'якою злегка вологою тканиною, потім сухою."}]},{"type":"list-item","children":[{"type":"text","value":"Не використовуйте абразивні засоби, розчинники й гарячі предмети без підставки."}]},{"type":"list-item","children":[{"type":"text","value":"Не залишайте на поверхні воду, вона шкодить дереву."}]},{"type":"list-item","children":[{"type":"text","value":"Тримайте меблі подалі від батарей і прямого сонця, вологість у приміщенні 40–60%."}]}]}]}</tab_materials>
-    <tab_3d/>
-    <tab_details>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Основа: ","bold":true},{"type":"text","value":"Фарбований метал"}]},{"type":"list-item","children":[{"type":"text","value":"Оббивка: ","bold":true},{"type":"text","value":"Букле"}]}]}]}</tab_details>
-    <tabletop_shape/>
-    <rozkladnyi/>
-    <legs_addon/>
-    <fabric/>
-    <leg_color/>
-    <frame_color/>
-    <sleep_size/>
-    <mechanism/>
-    <pillows/>
-    <back_fabric/>
-    <mattress_included/>
-    <material/>
-    <modules/>
-    <dimensions/>
-    <tabletop_size/>
-    <height_opt/>
-    <length_opt/>
-    <width_opt/>
-    <corner_side/>
-    <armrests/>
-    <seats/>
-    <tabletop_color/>
-    <boxes/>
-    <storage_niche/>
-    <option1_name>Колір</option1_name>
-    <option1_value>перлинний нюд + білий</option1_value>
-    <option2_name/>
-    <option2_value/>
-    <option3_name/>
-    <option3_value/>
-    <variant_image>https://vetro.com.ua/storage/25397/6808ac8175f33_6808ac3abfcc8_stilec-povorotniy-r-168-perlinniy-nyud-biliy2.jpg</variant_image>
-    <images>
-      <image>https://vetro.com.ua/storage/25397/6808ac8175f33_6808ac3abfcc8_stilec-povorotniy-r-168-perlinniy-nyud-biliy2.jpg</image>
-      <image>https://vetro.com.ua/storage/25397/6808ac8175f33_6808ac3abfcc8_stilec-povorotniy-r-168-perlinniy-nyud-biliy2.jpg</image>
-      <image>https://vetro.com.ua/storage/25398/6808ac88b5b46_6808ac3b6ee34_stilec-povorotniy-r-168-perlinniy-nyud-biliy3.jpg</image>
-      <image>https://vetro.com.ua/storage/25399/6808ac8f6b45c_6808ac3b71b2a_stilec-povorotniy-r-168-perlinniy-nyud-biliy4.jpg</image>
-      <image>https://vetro.com.ua/storage/25400/6808ac95b4db6_6808ac3bdd1b8_stilec-povorotniy-r-168-perlinniy-nyud-biliy5.jpg</image>
-      <image>https://vetro.com.ua/storage/25401/6808ac9d3e7bb_6808ac3ac0d76_stilec-povorotniy-r-168-perlinniy-nyud-biliy1.jpg</image>
-      <image>https://vetro.com.ua/storage/25410/6808aff1f2027_stilec-povorotniy-r-168-perlinniy-nyud-biliy13.jpg</image>
-      <image>https://vetro.com.ua/storage/25402/6808af1350fe0_stilec-povorotniy-r-168-perlinniy-nyud-biliy7.jpg</image>
-      <image>https://vetro.com.ua/storage/25404/6808af13a0c31_stilec-povorotniy-r-168-perlinniy-nyud-biliy9.jpg</image>
-      <image>https://vetro.com.ua/storage/25409/6808aff1e7b36_stilec-povorotniy-r-168-perlinniy-nyud-biliy12.jpg</image>
-      <image>https://vetro.com.ua/storage/25403/6808af1398ac2_stilec-povorotniy-r-168-perlinniy-nyud-biliy8.jpg</image>
-      <image>https://vetro.com.ua/storage/25408/6808aff19c542_stilec-povorotniy-r-168-perlinniy-nyud-biliy11.jpg</image>
-      <image>https://vetro.com.ua/storage/25407/6808aff19b33f_stilec-povorotniy-r-168-perlinniy-nyud-biliy6.jpg</image>
-      <image>https://vetro.com.ua/storage/23977/67d6caebbcbbf_stilec-povorotniy-r-168-perlinniy-nyud-biliy5.jpg</image>
-      <image>https://vetro.com.ua/storage/23976/67d6caea17e3b_stilec-povorotniy-r-168-perlinniy-nyud-biliy4.jpg</image>
-      <image>https://vetro.com.ua/storage/23975/67d6caea21893_stilec-povorotniy-r-168-perlinniy-nyud-biliy3.jpg</image>
-      <image>https://vetro.com.ua/storage/23974/67d6cae8a6844_stilec-povorotniy-r-168-perlinniy-nyud-biliy2.jpg</image>
-      <image>https://vetro.com.ua/storage/23973/67d6cae8a3748_stilec-povorotniy-r-168-perlinniy-nyud-biliy1.jpg</image>
-      <image>https://vetro.com.ua/storage/25965/683d729ecf1ae_keramichniy-stil-paola-tml-1265-sendveyv-bezheviy2.jpg</image>
-      <image>https://vetro.com.ua/storage/25966/683d729ed5e97_keramichniy-stil-paola-tml-1265-sendveyv-bezheviy1.jpg</image>
-      <image>https://vetro.com.ua/storage/25967/683d729fcab4f_keramichniy-stil-paola-tml-1265-sendveyv-bezheviy3.jpg</image>
-      <image>https://vetro.com.ua/storage/28293/68ed3c42c7d65_stil-lunario-tml-1322-klaudi-grey-ayvori4.JPG</image>
-      <image>https://vetro.com.ua/storage/28292/68ed3c42c78f9_stil-lunario-tml-1322-klaudi-grey-ayvori3.JPG</image>
-      <image>https://vetro.com.ua/storage/28294/68ed3c433e096_stil-lunario-tml-1322-klaudi-grey-ayvori5.JPG</image>
-      <image>https://vetro.com.ua/storage/28290/68ed3c427d92e_stil-lunario-tml-1322-klaudi-grey-ayvori1.JPG</image>
-      <image>https://vetro.com.ua/storage/28291/68ed3c427f43f_stil-lunario-tml-1322-klaudi-grey-ayvori2.JPG</image>
-      <image>https://vetro.com.ua/storage/26453/684bdfa79b2be_R-168_4glb.glb</image>
-    </images>
-  </item>
-  <item>
     <sku>R-168-pearly-taupe/cappuccino</sku>
     <handle>vetro-stilets-povorotnyi-r-168</handle>
     <name>Стілець поворотний R-168</name>
@@ -47510,7 +47332,7 @@
     <dovzhyna>50</dovzhyna>
     <shyryna/>
     <vysota>85</vysota>
-    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"85 см"}]},{"type":"list-item","children":[{"type":"text","value":"Колір: ","bold":true},{"type":"text","value":"перлинний нюд + білий; перлинний тауп + капучино"}]},{"type":"list-item","children":[{"type":"text","value":"Ширина сидіння: ","bold":true},{"type":"text","value":"49,5 см"}]},{"type":"list-item","children":[{"type":"text","value":"Глибина сидіння: ","bold":true},{"type":"text","value":"45 см"}]},{"type":"list-item","children":[{"type":"text","value":"Максимальна глибина сидіння: ","bold":true},{"type":"text","value":"58 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота до сидіння: ","bold":true},{"type":"text","value":"48 см"}]},{"type":"list-item","children":[{"type":"text","value":"Особливості: ","bold":true},{"type":"text","value":"обертові на 360° з автоповоротом"}]},{"type":"list-item","children":[{"type":"text","value":"Складання: ","bold":true},{"type":"text","value":"потрібне"}]},{"type":"list-item","children":[{"type":"text","value":"Вага: ","bold":true},{"type":"text","value":"9,40 кг"}]}]}]}</tab_characteristics>
+    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"85 см"}]},{"type":"list-item","children":[{"type":"text","value":"Колір: ","bold":true},{"type":"text","value":"перлинний тауп + капучино"}]},{"type":"list-item","children":[{"type":"text","value":"Ширина сидіння: ","bold":true},{"type":"text","value":"49,5 см"}]},{"type":"list-item","children":[{"type":"text","value":"Глибина сидіння: ","bold":true},{"type":"text","value":"45 см"}]},{"type":"list-item","children":[{"type":"text","value":"Максимальна глибина сидіння: ","bold":true},{"type":"text","value":"58 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота до сидіння: ","bold":true},{"type":"text","value":"48 см"}]},{"type":"list-item","children":[{"type":"text","value":"Особливості: ","bold":true},{"type":"text","value":"обертові на 360° з автоповоротом"}]},{"type":"list-item","children":[{"type":"text","value":"Складання: ","bold":true},{"type":"text","value":"потрібне"}]},{"type":"list-item","children":[{"type":"text","value":"Вага: ","bold":true},{"type":"text","value":"9,40 кг"}]}]}]}</tab_characteristics>
     <tab_materials>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Протирайте м'якою злегка вологою тканиною, потім сухою."}]},{"type":"list-item","children":[{"type":"text","value":"Не використовуйте абразивні засоби, розчинники й гарячі предмети без підставки."}]},{"type":"list-item","children":[{"type":"text","value":"Не залишайте на поверхні воду, вона шкодить дереву."}]},{"type":"list-item","children":[{"type":"text","value":"Тримайте меблі подалі від батарей і прямого сонця, вологість у приміщенні 40–60%."}]}]}]}</tab_materials>
     <tab_3d/>
     <tab_details>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Основа: ","bold":true},{"type":"text","value":"Фарбований метал"}]},{"type":"list-item","children":[{"type":"text","value":"Оббивка: ","bold":true},{"type":"text","value":"Букле"}]}]}]}</tab_details>
@@ -47544,7 +47366,7 @@
     <option2_value/>
     <option3_name/>
     <option3_value/>
-    <variant_image>https://vetro.com.ua/storage/25462/6808ddaa050e5_6808dd9388018_stilec-povorotniy-r-168-perlinniy-taup-kapuchino2.jpg</variant_image>
+    <variant_image/>
     <images>
       <image>https://vetro.com.ua/storage/25462/6808ddaa050e5_6808dd9388018_stilec-povorotniy-r-168-perlinniy-taup-kapuchino2.jpg</image>
       <image>https://vetro.com.ua/storage/25462/6808ddaa050e5_6808dd9388018_stilec-povorotniy-r-168-perlinniy-taup-kapuchino2.jpg</image>
@@ -47572,7 +47394,7 @@
     <sku>R-165-ash-chenille/black</sku>
     <handle>vetro-stilets-povorotnyi-r-165</handle>
     <name>Стілець поворотний R-165</name>
-    <variant_price>8112.00</variant_price>
+    <variant_price>9072.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні стільці</product_type>
     <category>Обідні стільці</category>
@@ -47659,7 +47481,7 @@
     <sku>R-165-tofu-chenille/cappuccino</sku>
     <handle>vetro-stilets-povorotnyi-r-165</handle>
     <name>Стілець поворотний R-165</name>
-    <variant_price>8112.00</variant_price>
+    <variant_price>9072.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні стільці</product_type>
     <category>Обідні стільці</category>
@@ -47923,7 +47745,7 @@
     <sku>M-235-dark-grey/black</sku>
     <handle>vetro-stilets-m-235</handle>
     <name>Стілець M-235</name>
-    <variant_price>5232.00</variant_price>
+    <variant_price>5520.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні стільці</product_type>
     <category>Обідні стільці</category>
@@ -47998,7 +47820,7 @@
     <sku>M-235-papyrus/cappuccino</sku>
     <handle>vetro-stilets-m-235</handle>
     <name>Стілець M-235</name>
-    <variant_price>5232.00</variant_price>
+    <variant_price>5520.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні стільці</product_type>
     <category>Обідні стільці</category>
@@ -48082,7 +47904,7 @@
     <sku>M-235-grey/cappuccino</sku>
     <handle>vetro-stilets-m-235</handle>
     <name>Стілець M-235</name>
-    <variant_price>5232.00</variant_price>
+    <variant_price>5520.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні стільці</product_type>
     <category>Обідні стільці</category>
@@ -48162,7 +47984,7 @@
     <sku>M-235-snow-whitel/whitel</sku>
     <handle>vetro-stilets-m-235</handle>
     <name>Стілець M-235</name>
-    <variant_price>5232.00</variant_price>
+    <variant_price>5520.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні стільці</product_type>
     <category>Обідні стільці</category>
@@ -48495,7 +48317,7 @@
     <sku>M-240-black/black</sku>
     <handle>vetro-stilets-m-240</handle>
     <name>Стілець M-240</name>
-    <variant_price>3600.00</variant_price>
+    <variant_price>4560.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні стільці</product_type>
     <category>Обідні стільці</category>
@@ -48575,7 +48397,7 @@
     <sku>M-240-hoary/white</sku>
     <handle>vetro-stilets-m-240</handle>
     <name>Стілець M-240</name>
-    <variant_price>3600.00</variant_price>
+    <variant_price>4560.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні стільці</product_type>
     <category>Обідні стільці</category>
@@ -49461,7 +49283,7 @@
     <sku>M-125-migdal/cream</sku>
     <handle>vetro-stilets-m-125</handle>
     <name>Стілець M-125</name>
-    <variant_price>2832.00</variant_price>
+    <variant_price>3792.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні стільці</product_type>
     <category>Обідні стільці</category>
@@ -49541,7 +49363,7 @@
     <sku>M-125-chili/cream</sku>
     <handle>vetro-stilets-m-125</handle>
     <name>Стілець M-125</name>
-    <variant_price>2832.00</variant_price>
+    <variant_price>3792.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні стільці</product_type>
     <category>Обідні стільці</category>
@@ -50033,7 +49855,7 @@
     <sku>TM-98-1-panda-white/black</sku>
     <handle>vetro-keramichnyi-stil-tm-98-1</handle>
     <name>Керамічний стіл TM-98-1</name>
-    <variant_price>16272.00</variant_price>
+    <variant_price>16560.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -50111,16 +49933,16 @@
     <sku>TM-98-1-bianko-kararra/black</sku>
     <handle>vetro-keramichnyi-stil-tm-98-1</handle>
     <name>Керамічний стіл TM-98-1</name>
-    <variant_price>16272.00</variant_price>
+    <variant_price>16560.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
     <parent_category>Столи</parent_category>
     <shopify_id>fr-24-4</shopify_id>
     <tags/>
-    <available>true</available>
-    <quantity>100</quantity>
-    <instock>100</instock>
+    <available>false</available>
+    <quantity>0</quantity>
+    <instock>0</instock>
     <barcode/>
     <meta_title>Керамічний стіл TM-98-1 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Керамічний стіл TM-98-1 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -50186,7 +50008,7 @@
     <sku>TM-98-1-white-marble/black</sku>
     <handle>vetro-keramichnyi-stil-tm-98-1</handle>
     <name>Керамічний стіл TM-98-1</name>
-    <variant_price>16272.00</variant_price>
+    <variant_price>16560.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -50260,7 +50082,7 @@
     <sku>TM-98-bianko-kararra/black</sku>
     <handle>vetro-keramichnyi-stil-tm-98</handle>
     <name>Керамічний стіл TM-98</name>
-    <variant_price>18192.00</variant_price>
+    <variant_price>18672.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -50335,7 +50157,7 @@
     <sku>TM-98-white-marble/black</sku>
     <handle>vetro-keramichnyi-stil-tm-98</handle>
     <name>Керамічний стіл TM-98</name>
-    <variant_price>18192.00</variant_price>
+    <variant_price>18672.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -50411,7 +50233,7 @@
     <sku>TM-98-panda-white/black</sku>
     <handle>vetro-keramichnyi-stil-tm-98</handle>
     <name>Керамічний стіл TM-98</name>
-    <variant_price>18192.00</variant_price>
+    <variant_price>18672.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -50968,7 +50790,7 @@
     <sku>TML-1322-lunario-cloudy-gray/ivory</sku>
     <handle>vetro-keramichnyi-stil-lunario-tml-1322</handle>
     <name>Керамічний стіл Лунаріо TML-1322</name>
-    <variant_price>23760.00</variant_price>
+    <variant_price>35760.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -51052,7 +50874,7 @@
     <sku>R-180-beige-linen/cappuccino</sku>
     <handle>vetro-stilets-povorotnyi-r-180</handle>
     <name>Стілець поворотний R-180</name>
-    <variant_price>8112.00</variant_price>
+    <variant_price>9072.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні стільці</product_type>
     <category>Обідні стільці</category>
@@ -51137,7 +50959,7 @@
     <sku>R-180-green-moss/black</sku>
     <handle>vetro-stilets-povorotnyi-r-180</handle>
     <name>Стілець поворотний R-180</name>
-    <variant_price>8112.00</variant_price>
+    <variant_price>9072.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні стільці</product_type>
     <category>Обідні стільці</category>
@@ -51215,7 +51037,7 @@
     <sku>R-180-milk-cloud/cappuccino</sku>
     <handle>vetro-stilets-povorotnyi-r-180</handle>
     <name>Стілець поворотний R-180</name>
-    <variant_price>8112.00</variant_price>
+    <variant_price>9072.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні стільці</product_type>
     <category>Обідні стільці</category>
@@ -51372,7 +51194,7 @@
     <sku>R-185-dark-grey-boucle/black</sku>
     <handle>vetro-stilets-povorotnyi-r-185</handle>
     <name>Стілець поворотний R-185</name>
-    <variant_price>6480.00</variant_price>
+    <variant_price>8112.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні стільці</product_type>
     <category>Обідні стільці</category>
@@ -51613,9 +51435,9 @@
     <parent_category>Столи</parent_category>
     <shopify_id>fr-24-4</shopify_id>
     <tags/>
-    <available>false</available>
-    <quantity>0</quantity>
-    <instock>0</instock>
+    <available>true</available>
+    <quantity>100</quantity>
+    <instock>100</instock>
     <barcode/>
     <meta_title>Керамічний стіл Комо TML-1306 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Керамічний стіл Комо TML-1306 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -51691,7 +51513,7 @@
     <sku>M-79-beige-linen/natural-rubber</sku>
     <handle>vetro-stilets-m-79</handle>
     <name>Стілець M-79</name>
-    <variant_price>3792.00</variant_price>
+    <variant_price>4272.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні стільці</product_type>
     <category>Обідні стільці</category>
@@ -51766,7 +51588,7 @@
     <sku>M-79-warm-basalt/natural-rubber</sku>
     <handle>vetro-stilets-m-79</handle>
     <name>Стілець M-79</name>
-    <variant_price>3792.00</variant_price>
+    <variant_price>4272.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні стільці</product_type>
     <category>Обідні стільці</category>
@@ -51840,7 +51662,7 @@
     <sku>TM-92-crema-sabbia/cappuccino</sku>
     <handle>vetro-keramichnyi-stil-tm-92</handle>
     <name>Керамічний стіл TM-92</name>
-    <variant_price>18960.00</variant_price>
+    <variant_price>19152.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -52230,7 +52052,7 @@
     <sku>M-242-coconut-milk/black</sku>
     <handle>vetro-stilets-m-242</handle>
     <name>Стілець M-242</name>
-    <variant_price>5712.00</variant_price>
+    <variant_price>6960.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні стільці</product_type>
     <category>Обідні стільці</category>
@@ -52309,7 +52131,7 @@
     <sku>M-242-foggy-gray/black</sku>
     <handle>vetro-stilets-m-242</handle>
     <name>Стілець M-242</name>
-    <variant_price>3600.00</variant_price>
+    <variant_price>4272.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні стільці</product_type>
     <category>Обідні стільці</category>
@@ -52389,7 +52211,7 @@
     <sku>M-242-chocolate/black</sku>
     <handle>vetro-stilets-m-242</handle>
     <name>Стілець M-242</name>
-    <variant_price>5712.00</variant_price>
+    <variant_price>6960.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні стільці</product_type>
     <category>Обідні стільці</category>
@@ -52767,7 +52589,7 @@
     <sku>TML-1330-mare-calacatta-gold/white</sku>
     <handle>vetro-keramichnyi-stil-mare-tml-1330</handle>
     <name>Керамічний стіл Маре TML-1330</name>
-    <variant_price>28080.00</variant_price>
+    <variant_price>29712.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -52835,7 +52657,7 @@
     <sku>TML-1330-mare-roman-travertine/cappuccino</sku>
     <handle>vetro-keramichnyi-stil-mare-tml-1330</handle>
     <name>Керамічний стіл Маре TML-1330</name>
-    <variant_price>28080.00</variant_price>
+    <variant_price>29712.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -52903,7 +52725,7 @@
     <sku>TML-1335-verona-calacatta-gold/black</sku>
     <handle>vetro-keramichnyi-stil-verona-tml-1335</handle>
     <name>Керамічний стіл Верона TML-1335</name>
-    <variant_price>23952.00</variant_price>
+    <variant_price>26352.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -52971,7 +52793,7 @@
     <sku>TML-1335-verona-roman-travertine/cappuccino</sku>
     <handle>vetro-keramichnyi-stil-verona-tml-1335</handle>
     <name>Керамічний стіл Верона TML-1335</name>
-    <variant_price>23952.00</variant_price>
+    <variant_price>26352.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -53039,7 +52861,7 @@
     <sku>TM-126-1-crema-sabbia/cappuccino</sku>
     <handle>vetro-keramichnyi-stil-tm-126-1</handle>
     <name>Керамічний стіл TM-126-1</name>
-    <variant_price>20112.00</variant_price>
+    <variant_price>21360.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -53109,7 +52931,7 @@
     <sku>TM-126-1-calacatta-marble/grey</sku>
     <handle>vetro-keramichnyi-stil-tm-126-1</handle>
     <name>Керамічний стіл TM-126-1</name>
-    <variant_price>20112.00</variant_price>
+    <variant_price>21360.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -53178,7 +53000,7 @@
     <sku>TM-126-calacatta-marble/grey</sku>
     <handle>vetro-keramichnyi-stil-tm-126</handle>
     <name>Керамічний стіл TM-126</name>
-    <variant_price>23472.00</variant_price>
+    <variant_price>23760.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -53247,7 +53069,7 @@
     <sku>TM-126-white-marble/ black</sku>
     <handle>vetro-keramichnyi-stil-tm-126</handle>
     <name>Керамічний стіл TM-126</name>
-    <variant_price>23472.00</variant_price>
+    <variant_price>23760.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -53385,7 +53207,7 @@
     <sku>TML-1301-sorrento-golden-white/cappuccino</sku>
     <handle>vetro-keramichnyi-stil-sorrento-tml-1301</handle>
     <name>Керамічний стіл Сорренто TML-1301</name>
-    <variant_price>29040.00</variant_price>
+    <variant_price>31632.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -53887,7 +53709,7 @@
     <sku>Dakota-sofa-pearl-beige</sku>
     <handle>vetro-bezkarkasnyi-modulnyi-dyvan-dakota</handle>
     <name>Безкаркасний модульний диван "Дакота"</name>
-    <variant_price>35280.00</variant_price>
+    <variant_price>28272.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Модульні дивани</product_type>
     <category>Модульні дивани</category>
@@ -53968,7 +53790,7 @@
     <sku>Dakota-sofa-pearl-gray</sku>
     <handle>vetro-bezkarkasnyi-modulnyi-dyvan-dakota</handle>
     <name>Безкаркасний модульний диван "Дакота"</name>
-    <variant_price>35280.00</variant_price>
+    <variant_price>28272.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Модульні дивани</product_type>
     <category>Модульні дивани</category>
@@ -54039,7 +53861,7 @@
     <sku>Oregon-sofa-gray</sku>
     <handle>vetro-bezkarkasnyi-modulnyi-dyvan-orehon</handle>
     <name>Безкаркасний модульний диван "Орегон"</name>
-    <variant_price>25200.00</variant_price>
+    <variant_price>19920.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Модульні дивани</product_type>
     <category>Модульні дивани</category>
@@ -54118,7 +53940,7 @@
     <sku>Oregon-sofa-beige</sku>
     <handle>vetro-bezkarkasnyi-modulnyi-dyvan-orehon</handle>
     <name>Безкаркасний модульний диван "Орегон"</name>
-    <variant_price>25200.00</variant_price>
+    <variant_price>19920.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Модульні дивани</product_type>
     <category>Модульні дивани</category>
@@ -55734,7 +55556,7 @@
     <sku>TML-1200-2-pino-grey-emperador/cappuccino</sku>
     <handle>vetro-keramichnyi-stil-pino-tml-1200-2</handle>
     <name>Керамічний стіл Піно TML-1200-2</name>
-    <variant_price>21840.00</variant_price>
+    <variant_price>23760.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -55802,7 +55624,7 @@
     <sku>TML-1200-2-pino-calacatta-gold/black</sku>
     <handle>vetro-keramichnyi-stil-pino-tml-1200-2</handle>
     <name>Керамічний стіл Піно TML-1200-2</name>
-    <variant_price>21840.00</variant_price>
+    <variant_price>23760.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -55870,7 +55692,7 @@
     <sku>TML-1340-asti-grey-emperador/cappuccino</sku>
     <handle>vetro-keramichnyi-stil-asti-tml-1340</handle>
     <name>Керамічний стіл Асті TML-1340</name>
-    <variant_price>25392.00</variant_price>
+    <variant_price>27792.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -55938,7 +55760,7 @@
     <sku>TML-1340-asti-black-onix/black</sku>
     <handle>vetro-keramichnyi-stil-asti-tml-1340</handle>
     <name>Керамічний стіл Асті TML-1340</name>
-    <variant_price>25392.00</variant_price>
+    <variant_price>27792.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -56006,7 +55828,7 @@
     <sku>TML-1341-asti-calacatta-gold/black</sku>
     <handle>vetro-keramichnyi-stil-asti-tml-1341</handle>
     <name>Керамічний стіл Асті TML-1341</name>
-    <variant_price>29040.00</variant_price>
+    <variant_price>31632.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -56074,7 +55896,7 @@
     <sku>TM-240-savona-white-marble/black</sku>
     <handle>vetro-keramichnyi-stil-savona-tm-240</handle>
     <name>Керамічний стіл Савона TM-240</name>
-    <variant_price>12240.00</variant_price>
+    <variant_price>14160.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -56147,7 +55969,7 @@
     <sku>TM-240-savona-travertine-navona/walnut</sku>
     <handle>vetro-keramichnyi-stil-savona-tm-240</handle>
     <name>Керамічний стіл Савона TM-240</name>
-    <variant_price>12240.00</variant_price>
+    <variant_price>14160.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -56219,16 +56041,16 @@
     <sku>TM-241-savona-crema-sabbia/cappuccino</sku>
     <handle>vetro-keramichnyi-stil-savona-tm-241</handle>
     <name>Керамічний стіл Савона TM-241</name>
-    <variant_price>13392.00</variant_price>
+    <variant_price>14640.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
     <parent_category>Столи</parent_category>
     <shopify_id>fr-24-4</shopify_id>
     <tags/>
-    <available>true</available>
-    <quantity>100</quantity>
-    <instock>100</instock>
+    <available>false</available>
+    <quantity>0</quantity>
+    <instock>0</instock>
     <barcode/>
     <meta_title>Керамічний стіл Савона TM-241 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Керамічний стіл Савона TM-241 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -56291,7 +56113,7 @@
     <sku>TM-241-savona-travertine-navona/walnut</sku>
     <handle>vetro-keramichnyi-stil-savona-tm-241</handle>
     <name>Керамічний стіл Савона TM-241</name>
-    <variant_price>13392.00</variant_price>
+    <variant_price>14640.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -56783,7 +56605,7 @@
     <sku>M-237-milk-linen/walnut</sku>
     <handle>vetro-stilets-m-237</handle>
     <name>Стілець M-237</name>
-    <variant_price>2352.00</variant_price>
+    <variant_price>2832.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні стільці</product_type>
     <category>Обідні стільці</category>
@@ -56852,7 +56674,7 @@
     <sku>M-237-ice-gray/walnut</sku>
     <handle>vetro-stilets-m-237</handle>
     <name>Стілець M-237</name>
-    <variant_price>2352.00</variant_price>
+    <variant_price>2832.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні стільці</product_type>
     <category>Обідні стільці</category>
@@ -56990,7 +56812,7 @@
     <sku>M-237-black/walnut</sku>
     <handle>vetro-stilets-m-237</handle>
     <name>Стілець M-237</name>
-    <variant_price>2352.00</variant_price>
+    <variant_price>2832.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні стільці</product_type>
     <category>Обідні стільці</category>
@@ -57059,7 +56881,7 @@
     <sku>T-330-amari-mystic-gray/cappuccino</sku>
     <handle>vetro-stil-obidnii-amari-t-330</handle>
     <name>Стіл обідній Амарі T-330</name>
-    <variant_price>7440.00</variant_price>
+    <variant_price>8112.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -57126,7 +56948,7 @@
     <sku>T-330-amari-pandora/ivory</sku>
     <handle>vetro-stil-obidnii-amari-t-330</handle>
     <name>Стіл обідній Амарі T-330</name>
-    <variant_price>7440.00</variant_price>
+    <variant_price>8112.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -57192,7 +57014,7 @@
     <sku>T-330-amari-laurent-black/black</sku>
     <handle>vetro-stil-obidnii-amari-t-330</handle>
     <name>Стіл обідній Амарі T-330</name>
-    <variant_price>7440.00</variant_price>
+    <variant_price>8112.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -57391,7 +57213,7 @@
     <sku>TM-97-bari-white-sand/cream</sku>
     <handle>vetro-keramichnyi-stil-bari-tm-97</handle>
     <name>Керамічний стіл Барі TM-97</name>
-    <variant_price>18192.00</variant_price>
+    <variant_price>18672.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
@@ -58114,16 +57936,16 @@
     <sku>TML-1325-lorenso-anthracite/black</sku>
     <handle>vetro-keramichnyi-stil-lorenso-tml-1325</handle>
     <name>Керамічний стіл Лоренсо TML-1325</name>
-    <variant_price>42192.00</variant_price>
+    <variant_price>45360.00</variant_price>
     <vendor>Vetro</vendor>
     <product_type>Обідні столи</product_type>
     <category>Обідні столи</category>
     <parent_category>Столи</parent_category>
     <shopify_id>fr-24-4</shopify_id>
     <tags/>
-    <available>true</available>
-    <quantity>100</quantity>
-    <instock>100</instock>
+    <available>false</available>
+    <quantity>0</quantity>
+    <instock>0</instock>
     <barcode/>
     <meta_title>Керамічний стіл Лоренсо TML-1325 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Керамічний стіл Лоренсо TML-1325 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -59359,7 +59181,7 @@
     <meta_description>Стілець M-74 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
     <meta_keywords/>
     <alias>vetro-stilets-m-74</alias>
-    <description/>
+    <description>&lt;p&gt;M-74 у кольорі капучино — це приклад стриманого дизайну, в якому особливу роль відіграє цілісність кольорового рішення. Оббивка з шенілової тканини має делікатну фактуру, що надає поверхні візуальної глибини та робить її цікавою навіть без додаткових декоративних елементів. Виконана у тон металева основа підтримує загальну палітру, завдяки чому стілець виглядає монолітно та гармонійно. Модель вирізняється лаконічною формою, комфортною глибиною сидіння та пропорціями, які дозволяють легко поєднувати її з обідніми столами різних дизайнів. M-74 — вдалий спосіб додати інтер’єру теплих відтінків і створити обідню зону, де кожна деталь працює на цілісність простору.&lt;/p&gt;</description>
     <spalne_mistse/>
     <dovzhyna>51</dovzhyna>
     <shyryna/>
@@ -59427,7 +59249,7 @@
     <meta_description>Стілець M-74 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
     <meta_keywords/>
     <alias>vetro-stilets-m-74</alias>
-    <description/>
+    <description>&lt;p&gt;&lt;span style="background-color:rgb(255,255,255);color:rgb(0,0,0);"&gt;M-74 — модель для тих, кому до вподоби виразна простота без зайвих деталей. Сіра оббивка з шенілової тканини має приємну текстуру з м’яким переплетенням волокон, завдяки чому стілець виглядає затишно та водночас досить стримано. Особливість його дизайну — збалансовані пропорції та лаконічний силует, який не перевантажує простір і легко поєднується з різними обідніми столами. Чорна металева основа додає конструкції візуальної чіткості, створюючи вдалий контраст із м’якою сірою оббивкою. M-74 стане доречним вибором для інтер’єрів, де цінують універсальність, комфорт і дизайн, який залишається актуальним поза швидкоплинними трендами.&lt;/span&gt;&lt;/p&gt;</description>
     <spalne_mistse/>
     <dovzhyna>51</dovzhyna>
     <shyryna/>
@@ -59495,7 +59317,7 @@
     <meta_description>Стілець M-122 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
     <meta_keywords/>
     <alias>vetro-stilets-m-122</alias>
-    <description/>
+    <description>&lt;p&gt;Стілець M-122 — це вдале поєднання м’яких форм, приємних фактур і сучасної естетики. Оббивка з тедді тканини у відтінку айворі надає моделі особливого затишку завдяки об’ємній, приємній на дотик поверхні, яка додає інтер’єру тепла. Широке сидіння плавно переходить у спинку з підлокітниками, утворюючи комфортну посадку та створюючи відчуття затишного крісла. Контрастним акцентом виступає металева основа у відтінку капучино, яка доповнює світлу оббивку та підкреслює витончений силует. M-122 чудово підійде не лише для обідньої зони, а й для оформлення кухні або сучасної вітальні, де важливі комфорт і візуальна гармонія.&lt;/p&gt;</description>
     <spalne_mistse/>
     <dovzhyna>60</dovzhyna>
     <shyryna/>
@@ -59563,7 +59385,7 @@
     <meta_description>Стілець M-122 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
     <meta_keywords/>
     <alias>vetro-stilets-m-122</alias>
-    <description/>
+    <description>&lt;p&gt;M-122 у кольорі тауп — вдалий приклад того, як нейтральний відтінок може стати головною перевагою дизайну. Складний сіро-бежевий тон оббивки виглядає стримано, але не нудно, а фактурна тканина тедді додає йому глибини та виразності. Завдяки широкому сидінню й об’ємним підлокітникам модель нагадує компактне крісло, у якому хочеться проводити більше часу, ніж триває звичайна вечеря. Чорна металева основа створює чіткий графічний акцент і підкреслює сучасний силует. Тауп легко комбінується з деревом, каменем, бетоном та іншими популярними інтер’єрними фактурами, тому M-122 стане гармонійним доповненням простору без прив’язки до конкретного стилю.&lt;/p&gt;</description>
     <spalne_mistse/>
     <dovzhyna>60</dovzhyna>
     <shyryna/>
@@ -59631,7 +59453,7 @@
     <meta_description>Стілець M-122 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
     <meta_keywords/>
     <alias>vetro-stilets-m-122</alias>
-    <description/>
+    <description>&lt;p&gt;M-122 — стілець, який легко впізнати за об’ємною фактурою та силуетом, що нагадує невелике дизайнерське крісло. Тканина тедді у відтінку лайт браун додає моделі особливого шарму: її м’яка рельєфна поверхня створює відчуття тепла й робить меблі візуально більш затишними. Широка посадкова частина та плавно сформовані підлокітники забезпечують свободу рухів і комфорт, перетворюючи звичайну вечерю на приємний відпочинок. Чорний металевий каркас додає образу чіткості та врівноважує м’якість текстильної оббивки. Завдяки поєднанню тактильно приємної тканини, виразного кольору та лаконічної основи M-122 стане не просто місцем за обіднім столом, а самостійним акцентом інтер’єру.&lt;/p&gt;</description>
     <spalne_mistse/>
     <dovzhyna>60</dovzhyna>
     <shyryna/>
@@ -59770,7 +59592,7 @@
     <meta_description>Керамічний стіл Елізаро TML-1252 від Vetro — купуйте в АКОРД МЕБЛІ. Елізаро TML-1252 — стіл із власним характером. Доставка по Україні, оплата частинами.</meta_description>
     <meta_keywords/>
     <alias>vetro-keramichnyi-stil-elizaro-tml-1252</alias>
-    <description/>
+    <description>&lt;p&gt;Елізаро TML-1252 — стіл із характером, у якому немає нічого зайвого: глибокий базальтовий відтінок стільниці, чорна металева опора та виразна матова фактура формують цілісний дизайнерський образ. Його кругла форма додає обідній зоні невимушеності, роблячи спілкування за столом ще комфортнішим. Але головний сюрприз цієї моделі — здатність змінювати свій формат: завдяки механізму «книжка-автомат» компактні 100 см перетворюються на повноцінну стільницю довжиною 135 см. Керамічне покриття на основі МДФ продовжує естетику каменю, а чорна металева конструкція підкреслює сучасний характер виробу. Це модель для інтер’єрів, де меблі мають не просто займати своє місце, а задавати настрій усьому простору.&lt;/p&gt;</description>
     <spalne_mistse/>
     <dovzhyna>135</dovzhyna>
     <shyryna>100</shyryna>
@@ -59809,9 +59631,11 @@
     <option2_value/>
     <option3_name/>
     <option3_value/>
-    <variant_image>https://vetro.com.ua/storage/33644/6b042e918b2d2_6b042e71e5a3e_stil-elizaro-tml-1252-bazalt-chorniy2.JPG</variant_image>
+    <variant_image>https://vetro.com.ua/storage/33732/6b0d5e62d0fb7_6b0d5e4db3a7f_stil-elizaro-tml-1252-bazalt-chorniy6.JPG</variant_image>
     <images>
-      <image>https://vetro.com.ua/storage/33644/6b042e918b2d2_6b042e71e5a3e_stil-elizaro-tml-1252-bazalt-chorniy2.JPG</image>
+      <image>https://vetro.com.ua/storage/33732/6b0d5e62d0fb7_6b0d5e4db3a7f_stil-elizaro-tml-1252-bazalt-chorniy6.JPG</image>
+      <image>https://vetro.com.ua/storage/33732/6b0d5e62d0fb7_6b0d5e4db3a7f_stil-elizaro-tml-1252-bazalt-chorniy6.JPG</image>
+      <image>https://vetro.com.ua/storage/33733/6b0d5e732f0e8_6b0d5e4db8bc7_stil-elizaro-tml-1252-bazalt-chorniy7.JPG</image>
       <image>https://vetro.com.ua/storage/33644/6b042e918b2d2_6b042e71e5a3e_stil-elizaro-tml-1252-bazalt-chorniy2.JPG</image>
       <image>https://vetro.com.ua/storage/33646/6b042ed72a653_6b042eb8c5a65_stil-elizaro-tml-1252-bazalt-chorniy3.JPG</image>
       <image>https://vetro.com.ua/storage/33638/6b042dc215677_6b042d3f27544_stil-elizaro-tml-1252-bazalt-chorniy1.JPG</image>
@@ -59835,10 +59659,10 @@
     <instock>100</instock>
     <barcode/>
     <meta_title>Керамічний стіл Естрелло TM-337 | купити в АКОРД МЕБЛІ</meta_title>
-    <meta_description>Керамічний стіл Естрелло TM-337 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
+    <meta_description>Керамічний стіл Естрелло TM-337 від Vetro — купуйте в АКОРД МЕБЛІ. Естрелло TM-337 — виразний акцент інтер’єру, натхненний природною красою каменю.</meta_description>
     <meta_keywords/>
     <alias>vetro-keramichnyi-stil-estrello-tm-337</alias>
-    <description/>
+    <description>&lt;p&gt;Естрелло TM-337 — виразний акцент інтер’єру, натхненний природною красою каменю. Глянцева керамічна стільниця у відтінку патагонія привертає увагу неповторним малюнком із природними переходами кольору, завдяки чому кожна деталь столу виглядає особливо ефектно. Овальний силует пом’якшує геометрію простору, а основа з фарбованого МДФ у відтінку дуба додає композиції тепла та створює красивий контраст із холодною виразністю кам'яної фактури. Завдяки довжині 180 см стіл стане повноцінним центром просторої обідньої зони, де знайдеться місце і для сімейних вечерь, і для великих компаній. Естрелло TM-337 — це поєднання природної естетики та сучасного дизайну для тих, хто любить інтер’єрні рішення з особливим настроєм.&lt;/p&gt;</description>
     <spalne_mistse/>
     <dovzhyna>180</dovzhyna>
     <shyryna>90</shyryna>
@@ -59879,7 +59703,10 @@
     <option3_value/>
     <variant_image/>
     <images>
-      <image>https://vetro.com.ua/storage/33668/6b04355330745_6b0434857f8a4_stil-estrello-tm-337-patagoniya-dub2.JPG</image>
+      <image>https://vetro.com.ua/storage/33737/6b0d62de5e2c2_6b0d62bde76de_stil-estrello-tm-337-patagoniya-dub6.JPG</image>
+      <image>https://vetro.com.ua/storage/33737/6b0d62de5e2c2_6b0d62bde76de_stil-estrello-tm-337-patagoniya-dub6.JPG</image>
+      <image>https://vetro.com.ua/storage/33738/6b0d62f2322ec_6b0d62bba44ef_stil-estrello-tm-337-patagoniya-dub5.JPG</image>
+      <image>https://vetro.com.ua/storage/33739/6b0d62fb807f6_6b0d62bb98934_stil-estrello-tm-337-patagoniya-dub4.JPG</image>
       <image>https://vetro.com.ua/storage/33668/6b04355330745_6b0434857f8a4_stil-estrello-tm-337-patagoniya-dub2.JPG</image>
       <image>https://vetro.com.ua/storage/33669/6b0435611f8d6_6b0434857f5f3_stil-estrello-tm-337-patagoniya-dub1.JPG</image>
       <image>https://vetro.com.ua/storage/33670/6b043576b4ced_6b04348641c86_stil-estrello-tm-337-patagoniya-dub3.JPG</image>
@@ -59904,7 +59731,7 @@
     <meta_description>Керамічний стіл Ліванті TML-1353 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
     <meta_keywords/>
     <alias>vetro-keramichnyi-stil-livanti-tml-1353</alias>
-    <description/>
+    <description>&lt;p&gt;Ліванті TML-1353 — модель, у якій ефектна фактура природного каменю зустрічається з благородною теплотою деревини. Глянцева керамічна стільниця у відтінку патагонія вирізняється виразним малюнком і глибиною кольору, перетворюючи обідню зону на справжню інтер’єрну композицію. Основа у відтінку горіха додає дизайну візуальної теплоти та створює вишуканий контраст із мармуровими переливами поверхні. Прямокутна форма підкреслює чіткість ліній, а боковий механізм розкладання дозволяє збільшити довжину столу зі 160 до 220 см, коли звичного простору стає недостатньо. Ліванті TML-1353 — вибір для тих, хто віддає перевагу виразним матеріалам, масштабним формам і меблям, які стають головною прикрасою інтер’єру.&lt;/p&gt;</description>
     <spalne_mistse/>
     <dovzhyna>160</dovzhyna>
     <shyryna>90</shyryna>
@@ -59945,7 +59772,10 @@
     <option3_value/>
     <variant_image/>
     <images>
-      <image>https://vetro.com.ua/storage/33689/6b043e62ccb08_6b043e4907640_stil-livanti-tml-1353-patagoniya-gorih4.JPG</image>
+      <image>https://vetro.com.ua/storage/33743/6b0d669b70d63_6b0d667d97280_stil-livanti-tml-1353-patagoniya-gorih6.JPG</image>
+      <image>https://vetro.com.ua/storage/33743/6b0d669b70d63_6b0d667d97280_stil-livanti-tml-1353-patagoniya-gorih6.JPG</image>
+      <image>https://vetro.com.ua/storage/33744/6b0d66aa2782f_6b0d667decb7e_stil-livanti-tml-1353-patagoniya-gorih8.JPG</image>
+      <image>https://vetro.com.ua/storage/33745/6b0d66bf69943_6b0d667d93594_stil-livanti-tml-1353-patagoniya-gorih7.JPG</image>
       <image>https://vetro.com.ua/storage/33689/6b043e62ccb08_6b043e4907640_stil-livanti-tml-1353-patagoniya-gorih4.JPG</image>
       <image>https://vetro.com.ua/storage/33682/6b043d62ec793_6b043cf027936_stil-livanti-tml-1353-patagoniya-gorih1.JPG</image>
       <image>https://vetro.com.ua/storage/33683/6b043d6ee59e9_6b043cf01ffb1_stil-livanti-tml-1353-patagoniya-gorih2.JPG</image>
@@ -59972,7 +59802,7 @@
     <meta_description>Керамічний стіл Ліванті TML-1353-1 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
     <meta_keywords/>
     <alias>vetro-keramichnyi-stil-livanti-tml-1353-1</alias>
-    <description/>
+    <description>&lt;p&gt;Ліванті TML-1353-1 — це сучасна інтерпретація елегантності, де головну роль відіграє гра фактур і відтінків. Матова кераміка кольору грей емперадор нагадує природний камінь із його стриманою глибиною та неповторним характером, а теплий відтінок дуба в оздобленні основи додає дизайну затишку. Особливу увагу привертає поєднання виразної кам’яної поверхні з лаконічною геометрією прямокутної стільниці. Керамічне покриття стійке до подряпин, тому стіл зберігає привабливий вигляд навіть за активного щоденного використання. Боковий механізм розкладання дозволяє збільшити довжину зі 140 до 200 см, перетворюючи компактний обідній стіл на просторе місце для зустрічей у великій компанії. Ліванті TML-1353-1 — вдалий вибір для інтер’єру з характером, де краса матеріалів поєднується з практичністю кожної деталі.&lt;/p&gt;</description>
     <spalne_mistse/>
     <dovzhyna>140</dovzhyna>
     <shyryna>90</shyryna>
@@ -60013,7 +59843,10 @@
     <option3_value/>
     <variant_image/>
     <images>
-      <image>https://vetro.com.ua/storage/33701/6b0441dfb9ff3_6b044187980a5_stil-livanti-tml-1353-1-grey-emperador-dub2.JPG</image>
+      <image>https://vetro.com.ua/storage/33749/6b0d6ba3ba4e7_6b0d6b6e82724_stil-livanti-tml-1353-1-grey-emperador-dub8.JPG</image>
+      <image>https://vetro.com.ua/storage/33749/6b0d6ba3ba4e7_6b0d6b6e82724_stil-livanti-tml-1353-1-grey-emperador-dub8.JPG</image>
+      <image>https://vetro.com.ua/storage/33750/6b0d6bb5507d4_6b0d6b6de6bce_stil-livanti-tml-1353-1-grey-emperador-dub7.JPG</image>
+      <image>https://vetro.com.ua/storage/33751/6b0d6bc163fce_6b0d6b6dea9b9_stil-livanti-tml-1353-1-grey-emperador-dub6.JPG</image>
       <image>https://vetro.com.ua/storage/33701/6b0441dfb9ff3_6b044187980a5_stil-livanti-tml-1353-1-grey-emperador-dub2.JPG</image>
       <image>https://vetro.com.ua/storage/33708/6b0443019b621_6b0442d5e93d8_stil-livanti-tml-1353-1-grey-emperador-dub3.JPG</image>
       <image>https://vetro.com.ua/storage/33709/6b04431b0fe5b_6b0442d5f0732_stil-livanti-tml-1353-1-grey-emperador-dub4.JPG</image>
@@ -60040,7 +59873,7 @@
     <meta_description>Керамічний стіл Ліора TML-1450 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
     <meta_keywords/>
     <alias>vetro-keramichnyi-stil-liora-tml-1450</alias>
-    <description/>
+    <description>&lt;p&gt;Ліора TML-1450 поєднує витонченість білого мармуру з продуманою конструкцією, яка робить щоденне користування столом особливо зручним. Глянцева керамічна стільниця з мармуровим малюнком красиво взаємодіє зі світлом, а кремова металева основа додає інтер’єру м’якості та елегантності. Головна родзинка моделі — поворотний механізм розкладання, завдяки якому стіл змінює розмір одним плавним рухом: дві додаткові секції, розташовані з протилежних боків стільниці, висуваються знизу та збільшують її довжину зі 160 до 240 см. Таке рішення дозволяє рівномірно розширити обідню поверхню з обох сторін, зберігаючи гармонійний вигляд конструкції. У повсякденному форматі стіл залишається компактним і стриманим, а за потреби легко перетворюється на простору зону для сімейних свят, вечерь і зустрічей із друзями. Ліора TML-1450 — це не просто ефектний предмет меблів, а продумане рішення для тих, хто цінує технологічність у поєднанні з вишуканим дизайном.&lt;/p&gt;</description>
     <spalne_mistse/>
     <dovzhyna>160</dovzhyna>
     <shyryna>90</shyryna>
@@ -60081,7 +59914,9 @@
     <option3_value/>
     <variant_image/>
     <images>
-      <image>https://vetro.com.ua/storage/33717/6b045dd0e337f_6b045db2b6d30_stil-liora-tml-1450-biliy-marmur-kremoviy1.jpg</image>
+      <image>https://vetro.com.ua/storage/33761/6b0d791cc496f_6b0d790175986_stil-liora-tml-1450-biliy-marmur-kremoviy5.JPG</image>
+      <image>https://vetro.com.ua/storage/33761/6b0d791cc496f_6b0d790175986_stil-liora-tml-1450-biliy-marmur-kremoviy5.JPG</image>
+      <image>https://vetro.com.ua/storage/33762/6b0d7930373ea_6b0d790103dd2_stil-liora-tml-1450-biliy-marmur-kremoviy3.JPG</image>
       <image>https://vetro.com.ua/storage/33717/6b045dd0e337f_6b045db2b6d30_stil-liora-tml-1450-biliy-marmur-kremoviy1.jpg</image>
       <image>https://vetro.com.ua/storage/33719/6b045e2525a73_6b045e0d34143_68a57f318e3b7_68a57eb91a9a3_stil-tm-98-biliy-marmur-chorniy6.jpg</image>
     </images>
@@ -64705,7 +64540,7 @@
     <sku>10006</sku>
     <handle>comefor-matrats-aero-flex</handle>
     <name>Матрац Aero Flex</name>
-    <variant_price>2785.00</variant_price>
+    <variant_price>3067.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Безпружинні матраци</product_type>
     <category>Безпружинні матраци</category>
@@ -64770,7 +64605,7 @@
     <sku>10006-80-200</sku>
     <handle>comefor-matrats-aero-flex</handle>
     <name>Матрац Aero Flex</name>
-    <variant_price>2857.00</variant_price>
+    <variant_price>3147.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Безпружинні матраци</product_type>
     <category>Безпружинні матраци</category>
@@ -64835,7 +64670,7 @@
     <sku>10006-90-190</sku>
     <handle>comefor-matrats-aero-flex</handle>
     <name>Матрац Aero Flex</name>
-    <variant_price>3068.00</variant_price>
+    <variant_price>3378.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Безпружинні матраци</product_type>
     <category>Безпружинні матраци</category>
@@ -64900,7 +64735,7 @@
     <sku>10006-90-200</sku>
     <handle>comefor-matrats-aero-flex</handle>
     <name>Матрац Aero Flex</name>
-    <variant_price>3148.00</variant_price>
+    <variant_price>3467.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Безпружинні матраци</product_type>
     <category>Безпружинні матраци</category>
@@ -64965,7 +64800,7 @@
     <sku>10006-115-190</sku>
     <handle>comefor-matrats-aero-flex</handle>
     <name>Матрац Aero Flex</name>
-    <variant_price>3779.00</variant_price>
+    <variant_price>4162.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Безпружинні матраци</product_type>
     <category>Безпружинні матраци</category>
@@ -65030,7 +64865,7 @@
     <sku>10006-120-190</sku>
     <handle>comefor-matrats-aero-flex</handle>
     <name>Матрац Aero Flex</name>
-    <variant_price>3926.00</variant_price>
+    <variant_price>4324.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Безпружинні матраци</product_type>
     <category>Безпружинні матраци</category>
@@ -65095,7 +64930,7 @@
     <sku>10006-120-200</sku>
     <handle>comefor-matrats-aero-flex</handle>
     <name>Матрац Aero Flex</name>
-    <variant_price>4027.00</variant_price>
+    <variant_price>4434.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Безпружинні матраци</product_type>
     <category>Безпружинні матраци</category>
@@ -65160,7 +64995,7 @@
     <sku>10006-125-190</sku>
     <handle>comefor-matrats-aero-flex</handle>
     <name>Матрац Aero Flex</name>
-    <variant_price>4067.00</variant_price>
+    <variant_price>4479.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Безпружинні матраци</product_type>
     <category>Безпружинні матраци</category>
@@ -65225,7 +65060,7 @@
     <sku>10006-135-190</sku>
     <handle>comefor-matrats-aero-flex</handle>
     <name>Матрац Aero Flex</name>
-    <variant_price>4354.00</variant_price>
+    <variant_price>4795.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Безпружинні матраци</product_type>
     <category>Безпружинні матраци</category>
@@ -65290,7 +65125,7 @@
     <sku>10006-140-190</sku>
     <handle>comefor-matrats-aero-flex</handle>
     <name>Матрац Aero Flex</name>
-    <variant_price>4494.00</variant_price>
+    <variant_price>4949.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Безпружинні матраци</product_type>
     <category>Безпружинні матраци</category>
@@ -65355,7 +65190,7 @@
     <sku>10006-140-200</sku>
     <handle>comefor-matrats-aero-flex</handle>
     <name>Матрац Aero Flex</name>
-    <variant_price>4614.00</variant_price>
+    <variant_price>5081.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Безпружинні матраци</product_type>
     <category>Безпружинні матраци</category>
@@ -65420,7 +65255,7 @@
     <sku>10006-150-190</sku>
     <handle>comefor-matrats-aero-flex</handle>
     <name>Матрац Aero Flex</name>
-    <variant_price>4780.00</variant_price>
+    <variant_price>5264.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Безпружинні матраци</product_type>
     <category>Безпружинні матраци</category>
@@ -65485,7 +65320,7 @@
     <sku>10006-150-200</sku>
     <handle>comefor-matrats-aero-flex</handle>
     <name>Матрац Aero Flex</name>
-    <variant_price>4904.00</variant_price>
+    <variant_price>5401.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Безпружинні матраци</product_type>
     <category>Безпружинні матраци</category>
@@ -65550,7 +65385,7 @@
     <sku>10006-160-190</sku>
     <handle>comefor-matrats-aero-flex</handle>
     <name>Матрац Aero Flex</name>
-    <variant_price>5066.00</variant_price>
+    <variant_price>5579.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Безпружинні матраци</product_type>
     <category>Безпружинні матраци</category>
@@ -65615,7 +65450,7 @@
     <sku>10006-160-200</sku>
     <handle>comefor-matrats-aero-flex</handle>
     <name>Матрац Aero Flex</name>
-    <variant_price>5183.00</variant_price>
+    <variant_price>5708.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Безпружинні матраци</product_type>
     <category>Безпружинні матраци</category>
@@ -65680,7 +65515,7 @@
     <sku>10006-180-190</sku>
     <handle>comefor-matrats-aero-flex</handle>
     <name>Матрац Aero Flex</name>
-    <variant_price>5635.00</variant_price>
+    <variant_price>6206.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Безпружинні матраци</product_type>
     <category>Безпружинні матраци</category>
@@ -65745,7 +65580,7 @@
     <sku>10006-180-200</sku>
     <handle>comefor-matrats-aero-flex</handle>
     <name>Матрац Aero Flex</name>
-    <variant_price>5781.00</variant_price>
+    <variant_price>6367.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Безпружинні матраци</product_type>
     <category>Безпружинні матраци</category>
@@ -69720,7 +69555,7 @@
     <sku>10011</sku>
     <handle>comefor-matrats-aloe-vera-verda</handle>
     <name>Матрац Aloe Vera Верда</name>
-    <variant_price>8826.00</variant_price>
+    <variant_price>7577.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -69786,7 +69621,7 @@
     <sku>10011-80-200</sku>
     <handle>comefor-matrats-aloe-vera-verda</handle>
     <name>Матрац Aloe Vera Верда</name>
-    <variant_price>9162.00</variant_price>
+    <variant_price>7867.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -69852,7 +69687,7 @@
     <sku>10011-90-190</sku>
     <handle>comefor-matrats-aloe-vera-verda</handle>
     <name>Матрац Aloe Vera Верда</name>
-    <variant_price>9702.00</variant_price>
+    <variant_price>8330.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -69918,7 +69753,7 @@
     <sku>10011-90-200</sku>
     <handle>comefor-matrats-aloe-vera-verda</handle>
     <name>Матрац Aloe Vera Верда</name>
-    <variant_price>10080.00</variant_price>
+    <variant_price>8653.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -69984,7 +69819,7 @@
     <sku>10011-140-190</sku>
     <handle>comefor-matrats-aloe-vera-verda</handle>
     <name>Матрац Aloe Vera Верда</name>
-    <variant_price>14244.00</variant_price>
+    <variant_price>12231.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -70050,7 +69885,7 @@
     <sku>10011-140-200</sku>
     <handle>comefor-matrats-aloe-vera-verda</handle>
     <name>Матрац Aloe Vera Верда</name>
-    <variant_price>14796.00</variant_price>
+    <variant_price>12706.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -70116,7 +69951,7 @@
     <sku>10011-160-190</sku>
     <handle>comefor-matrats-aloe-vera-verda</handle>
     <name>Матрац Aloe Vera Верда</name>
-    <variant_price>16146.00</variant_price>
+    <variant_price>13866.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -70182,7 +70017,7 @@
     <sku>10011-160-200</sku>
     <handle>comefor-matrats-aloe-vera-verda</handle>
     <name>Матрац Aloe Vera Верда</name>
-    <variant_price>16782.00</variant_price>
+    <variant_price>14408.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -70248,7 +70083,7 @@
     <sku>10011-180-190</sku>
     <handle>comefor-matrats-aloe-vera-verda</handle>
     <name>Матрац Aloe Vera Верда</name>
-    <variant_price>17910.00</variant_price>
+    <variant_price>15377.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -70314,7 +70149,7 @@
     <sku>10011-180-200</sku>
     <handle>comefor-matrats-aloe-vera-verda</handle>
     <name>Матрац Aloe Vera Верда</name>
-    <variant_price>18606.00</variant_price>
+    <variant_price>15975.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -92921,7 +92756,7 @@
     <sku>10039</sku>
     <handle>comefor-matrats-notte-mahnum-kokos</handle>
     <name>Матрац Notte Магнум Кокос</name>
-    <variant_price>5090.00</variant_price>
+    <variant_price>4439.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -92986,7 +92821,7 @@
     <sku>10039-80-200</sku>
     <handle>comefor-matrats-notte-mahnum-kokos</handle>
     <name>Матрац Notte Магнум Кокос</name>
-    <variant_price>5291.00</variant_price>
+    <variant_price>4614.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -93051,7 +92886,7 @@
     <sku>10039-90-190</sku>
     <handle>comefor-matrats-notte-mahnum-kokos</handle>
     <name>Матрац Notte Магнум Кокос</name>
-    <variant_price>5655.00</variant_price>
+    <variant_price>4932.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -93116,7 +92951,7 @@
     <sku>10039-90-200</sku>
     <handle>comefor-matrats-notte-mahnum-kokos</handle>
     <name>Матрац Notte Магнум Кокос</name>
-    <variant_price>5916.00</variant_price>
+    <variant_price>5159.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -93181,7 +93016,7 @@
     <sku>10039-120-190</sku>
     <handle>comefor-matrats-notte-mahnum-kokos</handle>
     <name>Матрац Notte Магнум Кокос</name>
-    <variant_price>7399.00</variant_price>
+    <variant_price>6453.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -93246,7 +93081,7 @@
     <sku>10039-120-200</sku>
     <handle>comefor-matrats-notte-mahnum-kokos</handle>
     <name>Матрац Notte Магнум Кокос</name>
-    <variant_price>7654.00</variant_price>
+    <variant_price>6675.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -93311,7 +93146,7 @@
     <sku>10039-140-190</sku>
     <handle>comefor-matrats-notte-mahnum-kokos</handle>
     <name>Матрац Notte Магнум Кокос</name>
-    <variant_price>8615.00</variant_price>
+    <variant_price>7513.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -93376,7 +93211,7 @@
     <sku>10039-140-200</sku>
     <handle>comefor-matrats-notte-mahnum-kokos</handle>
     <name>Матрац Notte Магнум Кокос</name>
-    <variant_price>8918.00</variant_price>
+    <variant_price>7778.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -93441,7 +93276,7 @@
     <sku>10039-160-190</sku>
     <handle>comefor-matrats-notte-mahnum-kokos</handle>
     <name>Матрац Notte Магнум Кокос</name>
-    <variant_price>9761.00</variant_price>
+    <variant_price>8513.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -93506,7 +93341,7 @@
     <sku>10039-160-200</sku>
     <handle>comefor-matrats-notte-mahnum-kokos</handle>
     <name>Матрац Notte Магнум Кокос</name>
-    <variant_price>10100.00</variant_price>
+    <variant_price>8808.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -93571,7 +93406,7 @@
     <sku>10039-180-190</sku>
     <handle>comefor-matrats-notte-mahnum-kokos</handle>
     <name>Матрац Notte Магнум Кокос</name>
-    <variant_price>10897.00</variant_price>
+    <variant_price>9503.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -93636,7 +93471,7 @@
     <sku>10039-180-200</sku>
     <handle>comefor-matrats-notte-mahnum-kokos</handle>
     <name>Матрац Notte Магнум Кокос</name>
-    <variant_price>11281.00</variant_price>
+    <variant_price>9839.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -96845,7 +96680,7 @@
     <sku>10044</sku>
     <handle>comefor-matrats-redpeak-everest</handle>
     <name>Матрац RedPeak Еверест</name>
-    <variant_price>8859.00</variant_price>
+    <variant_price>7863.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -96911,7 +96746,7 @@
     <sku>10044-80-200</sku>
     <handle>comefor-matrats-redpeak-everest</handle>
     <name>Матрац RedPeak Еверест</name>
-    <variant_price>9206.00</variant_price>
+    <variant_price>8171.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -96977,7 +96812,7 @@
     <sku>10044-90-190</sku>
     <handle>comefor-matrats-redpeak-everest</handle>
     <name>Матрац RedPeak Еверест</name>
-    <variant_price>9832.00</variant_price>
+    <variant_price>8726.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -97043,7 +96878,7 @@
     <sku>10044-90-200</sku>
     <handle>comefor-matrats-redpeak-everest</handle>
     <name>Матрац RedPeak Еверест</name>
-    <variant_price>10215.00</variant_price>
+    <variant_price>9066.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -97109,7 +96944,7 @@
     <sku>10044-120-190</sku>
     <handle>comefor-matrats-redpeak-everest</handle>
     <name>Матрац RedPeak Еверест</name>
-    <variant_price>12532.00</variant_price>
+    <variant_price>11122.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -97175,7 +97010,7 @@
     <sku>10044-120-200</sku>
     <handle>comefor-matrats-redpeak-everest</handle>
     <name>Матрац RedPeak Еверест</name>
-    <variant_price>13022.00</variant_price>
+    <variant_price>11557.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -97241,7 +97076,7 @@
     <sku>10044-140-190</sku>
     <handle>comefor-matrats-redpeak-everest</handle>
     <name>Матрац RedPeak Еверест</name>
-    <variant_price>13550.00</variant_price>
+    <variant_price>12025.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -97307,7 +97142,7 @@
     <sku>10044-140-200</sku>
     <handle>comefor-matrats-redpeak-everest</handle>
     <name>Матрац RedPeak Еверест</name>
-    <variant_price>14118.00</variant_price>
+    <variant_price>12529.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -97373,7 +97208,7 @@
     <sku>10044-160-190</sku>
     <handle>comefor-matrats-redpeak-everest</handle>
     <name>Матрац RedPeak Еверест</name>
-    <variant_price>15305.00</variant_price>
+    <variant_price>13583.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -97439,7 +97274,7 @@
     <sku>10044-160-200</sku>
     <handle>comefor-matrats-redpeak-everest</handle>
     <name>Матрац RedPeak Еверест</name>
-    <variant_price>15942.00</variant_price>
+    <variant_price>14148.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -97505,7 +97340,7 @@
     <sku>10044-180-190</sku>
     <handle>comefor-matrats-redpeak-everest</handle>
     <name>Матрац RedPeak Еверест</name>
-    <variant_price>17735.00</variant_price>
+    <variant_price>15740.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -97571,7 +97406,7 @@
     <sku>10044-180-200</sku>
     <handle>comefor-matrats-redpeak-everest</handle>
     <name>Матрац RedPeak Еверест</name>
-    <variant_price>18432.00</variant_price>
+    <variant_price>16358.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -113369,7 +113204,7 @@
     <sku>10067</sku>
     <handle>comefor-matrats-sweet-sleep-debiut-forte</handle>
     <name>Матрац Sweet Sleep Дебют Форте</name>
-    <variant_price>2703.00</variant_price>
+    <variant_price>2226.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Безпружинні матраци</product_type>
     <category>Безпружинні матраци</category>
@@ -113434,7 +113269,7 @@
     <sku>10067-80-200</sku>
     <handle>comefor-matrats-sweet-sleep-debiut-forte</handle>
     <name>Матрац Sweet Sleep Дебют Форте</name>
-    <variant_price>2707.00</variant_price>
+    <variant_price>2230.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Безпружинні матраци</product_type>
     <category>Безпружинні матраци</category>
@@ -113499,7 +113334,7 @@
     <sku>10067-90-190</sku>
     <handle>comefor-matrats-sweet-sleep-debiut-forte</handle>
     <name>Матрац Sweet Sleep Дебют Форте</name>
-    <variant_price>3001.00</variant_price>
+    <variant_price>2472.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Безпружинні матраци</product_type>
     <category>Безпружинні матраци</category>
@@ -113564,7 +113399,7 @@
     <sku>10067-90-200</sku>
     <handle>comefor-matrats-sweet-sleep-debiut-forte</handle>
     <name>Матрац Sweet Sleep Дебют Форте</name>
-    <variant_price>3009.00</variant_price>
+    <variant_price>2478.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Безпружинні матраци</product_type>
     <category>Безпружинні матраци</category>
@@ -113629,7 +113464,7 @@
     <sku>10067-115-190</sku>
     <handle>comefor-matrats-sweet-sleep-debiut-forte</handle>
     <name>Матрац Sweet Sleep Дебют Форте</name>
-    <variant_price>3745.00</variant_price>
+    <variant_price>3084.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Безпружинні матраци</product_type>
     <category>Безпружинні матраци</category>
@@ -113694,7 +113529,7 @@
     <sku>10067-120-190</sku>
     <handle>comefor-matrats-sweet-sleep-debiut-forte</handle>
     <name>Матрац Sweet Sleep Дебют Форте</name>
-    <variant_price>3897.00</variant_price>
+    <variant_price>3210.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Безпружинні матраци</product_type>
     <category>Безпружинні матраци</category>
@@ -113759,7 +113594,7 @@
     <sku>10067-120-200</sku>
     <handle>comefor-matrats-sweet-sleep-debiut-forte</handle>
     <name>Матрац Sweet Sleep Дебют Форте</name>
-    <variant_price>3901.00</variant_price>
+    <variant_price>3212.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Безпружинні матраци</product_type>
     <category>Безпружинні матраци</category>
@@ -113824,7 +113659,7 @@
     <sku>10067-125-190</sku>
     <handle>comefor-matrats-sweet-sleep-debiut-forte</handle>
     <name>Матрац Sweet Sleep Дебют Форте</name>
-    <variant_price>4041.00</variant_price>
+    <variant_price>3328.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Безпружинні матраци</product_type>
     <category>Безпружинні матраци</category>
@@ -113889,7 +113724,7 @@
     <sku>10067-135-190</sku>
     <handle>comefor-matrats-sweet-sleep-debiut-forte</handle>
     <name>Матрац Sweet Sleep Дебют Форте</name>
-    <variant_price>4343.00</variant_price>
+    <variant_price>3576.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Безпружинні матраци</product_type>
     <category>Безпружинні матраци</category>
@@ -113954,7 +113789,7 @@
     <sku>10067-140-190</sku>
     <handle>comefor-matrats-sweet-sleep-debiut-forte</handle>
     <name>Матрац Sweet Sleep Дебют Форте</name>
-    <variant_price>4488.00</variant_price>
+    <variant_price>3696.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Безпружинні матраци</product_type>
     <category>Безпружинні матраци</category>
@@ -114019,7 +113854,7 @@
     <sku>10067-140-200</sku>
     <handle>comefor-matrats-sweet-sleep-debiut-forte</handle>
     <name>Матрац Sweet Sleep Дебют Форте</name>
-    <variant_price>4499.00</variant_price>
+    <variant_price>3705.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Безпружинні матраци</product_type>
     <category>Безпружинні матраци</category>
@@ -114084,7 +113919,7 @@
     <sku>10067-150-190</sku>
     <handle>comefor-matrats-sweet-sleep-debiut-forte</handle>
     <name>Матрац Sweet Sleep Дебют Форте</name>
-    <variant_price>4788.00</variant_price>
+    <variant_price>3943.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Безпружинні матраци</product_type>
     <category>Безпружинні матраци</category>
@@ -114149,7 +113984,7 @@
     <sku>10067-150-200</sku>
     <handle>comefor-matrats-sweet-sleep-debiut-forte</handle>
     <name>Матрац Sweet Sleep Дебют Форте</name>
-    <variant_price>4797.00</variant_price>
+    <variant_price>3950.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Безпружинні матраци</product_type>
     <category>Безпружинні матраци</category>
@@ -114214,7 +114049,7 @@
     <sku>10067-160-190</sku>
     <handle>comefor-matrats-sweet-sleep-debiut-forte</handle>
     <name>Матрац Sweet Sleep Дебют Форте</name>
-    <variant_price>5087.00</variant_price>
+    <variant_price>4190.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Безпружинні матраци</product_type>
     <category>Безпружинні матраци</category>
@@ -114279,7 +114114,7 @@
     <sku>10067-160-200</sku>
     <handle>comefor-matrats-sweet-sleep-debiut-forte</handle>
     <name>Матрац Sweet Sleep Дебют Форте</name>
-    <variant_price>5092.00</variant_price>
+    <variant_price>4194.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Безпружинні матраци</product_type>
     <category>Безпружинні матраци</category>
@@ -114344,7 +114179,7 @@
     <sku>10067-180-190</sku>
     <handle>comefor-matrats-sweet-sleep-debiut-forte</handle>
     <name>Матрац Sweet Sleep Дебют Форте</name>
-    <variant_price>5681.00</variant_price>
+    <variant_price>4678.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Безпружинні матраци</product_type>
     <category>Безпружинні матраци</category>
@@ -114409,7 +114244,7 @@
     <sku>10067-180-200</sku>
     <handle>comefor-matrats-sweet-sleep-debiut-forte</handle>
     <name>Матрац Sweet Sleep Дебют Форте</name>
-    <variant_price>5691.00</variant_price>
+    <variant_price>4687.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Безпружинні матраци</product_type>
     <category>Безпружинні матраци</category>
