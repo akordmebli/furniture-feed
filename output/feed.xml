@@ -38423,9 +38423,9 @@
     <parent_category>Столи</parent_category>
     <shopify_id>fr-24-4</shopify_id>
     <tags/>
-    <available>true</available>
-    <quantity>100</quantity>
-    <instock>100</instock>
+    <available>false</available>
+    <quantity>0</quantity>
+    <instock>0</instock>
     <barcode/>
     <meta_title>Керамічний стіл TM-76 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Керамічний стіл TM-76 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -43201,9 +43201,9 @@
     <parent_category>Столи</parent_category>
     <shopify_id>fr-24-1</shopify_id>
     <tags>Круглі столи</tags>
-    <available>true</available>
-    <quantity>100</quantity>
-    <instock>100</instock>
+    <available>false</available>
+    <quantity>0</quantity>
+    <instock>0</instock>
     <barcode/>
     <meta_title>Комплект журнальних столів CT-40 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Комплект журнальних столів CT-40 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -50724,9 +50724,9 @@
     <parent_category>Столи</parent_category>
     <shopify_id>fr-24-4</shopify_id>
     <tags/>
-    <available>true</available>
-    <quantity>100</quantity>
-    <instock>100</instock>
+    <available>false</available>
+    <quantity>0</quantity>
+    <instock>0</instock>
     <barcode/>
     <meta_title>Керамічний стіл Лунаріо TML-1322 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Керамічний стіл Лунаріо TML-1322 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -51206,9 +51206,9 @@
     <parent_category>Тумби та зберігання</parent_category>
     <shopify_id>fr-24-6</shopify_id>
     <tags/>
-    <available>true</available>
-    <quantity>100</quantity>
-    <instock>100</instock>
+    <available>false</available>
+    <quantity>0</quantity>
+    <instock>0</instock>
     <barcode/>
     <meta_title>Буфет "Арно" | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Буфет "Арно" від Vetro — купуйте в АКОРД МЕБЛІ. Буфет «Арно» сілвер рівер + айворі перетворює звичне зберігання речей на естетичне задоволення.</meta_description>
@@ -62590,7 +62590,7 @@
     <sku>10004-80-200</sku>
     <handle>comefor-matrats-ekonom-duet-lait</handle>
     <name>Матрац Економ Дует Лайт</name>
-    <variant_price>1440.00</variant_price>
+    <variant_price>1319.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Безпружинні матраци</product_type>
     <category>Безпружинні матраци</category>
@@ -406014,372 +406014,6 @@
     <tabletop_size/>
     <height_opt>82</height_opt>
     <length_opt>60</length_opt>
-    <width_opt>55</width_opt>
-    <corner_side/>
-    <armrests/>
-    <seats/>
-    <tabletop_color/>
-    <boxes/>
-    <storage_niche/>
-    <option1_name>Категорія тканини</option1_name>
-    <option1_value>Ж</option1_value>
-    <option2_name/>
-    <option2_value/>
-    <option3_name/>
-    <option3_value/>
-    <variant_image/>
-    <images/>
-  </item>
-  <item>
-    <sku>54596763650</sku>
-    <handle>krislo-vero</handle>
-    <name>Крісло VERO</name>
-    <variant_price>6264.50</variant_price>
-    <vendor>ВНД</vendor>
-    <product_type>Обідні стільці</product_type>
-    <category>Обідні стільці</category>
-    <parent_category>Стільці</parent_category>
-    <shopify_id>fr-7-9</shopify_id>
-    <tags>Меблі для закладів, Веро, Обідні крісла</tags>
-    <available>true</available>
-    <quantity>100</quantity>
-    <instock>100</instock>
-    <barcode/>
-    <meta_title>Крісло VERO | купити в АКОРД МЕБЛІ</meta_title>
-    <meta_description>Крісло VERO від ВНД — обідній стілець для дому чи закладу. Розміри: 55×55×71 см. Обирайте оббивку під свій інтер'єр. Доставка по Україні, оплата частинами.</meta_description>
-    <meta_keywords>Крісло VERO, м'які крісла, крісла, купити, АКОРД МЕБЛІ, Рівне, меблі</meta_keywords>
-    <alias>krislo-vero</alias>
-    <description>Крісло VERO від ВНД — обідній стілець для дому чи закладу. Розміри: 55×55×71 см. Обирайте оббивку під свій інтер'єр. Гарантія 18 місяців. Доставка по Україні, оплата частинами.</description>
-    <spalne_mistse/>
-    <dovzhyna>55</dovzhyna>
-    <shyryna>55</shyryna>
-    <vysota>71</vysota>
-    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"55 см"}]},{"type":"list-item","children":[{"type":"text","value":"Глибина: ","bold":true},{"type":"text","value":"55 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"71 см"}]},{"type":"list-item","children":[{"type":"text","value":"Гарантія: ","bold":true},{"type":"text","value":"18 місяців"}]}]}]}</tab_characteristics>
-    <tab_materials>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Регулярно чистіть пилососом або м'якою щіткою."}]},{"type":"list-item","children":[{"type":"text","value":"Плями прибирайте відразу чистою вологою білою тканиною. Не втирайте пляму."}]},{"type":"list-item","children":[{"type":"text","value":"Для чищення використовуйте м'який мильний розчин. Не застосовуйте розчинники, хлор і абразиви."}]},{"type":"list-item","children":[{"type":"text","value":"Не сушіть феном і не ставте біля батарей та на пряме сонце."}]},{"type":"list-item","children":[{"type":"text","value":"Не сідайте на підлокітники і спинку, дотримуйтесь вказаних навантажень."}]}]}]}</tab_materials>
-    <tab_3d/>
-    <tab_details>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Крісло: ","bold":true},{"type":"text","value":"дерев'яний каркас, фанера, ППУ 25 щільності"}]},{"type":"list-item","children":[{"type":"text","value":"Ніжки: ","bold":true},{"type":"text","value":"натуральна деревина листяних порід+ масло світле, масло темне"}]}]}]}</tab_details>
-    <tabletop_shape/>
-    <rozkladnyi/>
-    <legs_addon/>
-    <fabric>А</fabric>
-    <leg_color/>
-    <frame_color/>
-    <sleep_size/>
-    <mechanism/>
-    <pillows/>
-    <back_fabric/>
-    <mattress_included/>
-    <material/>
-    <modules/>
-    <dimensions>55*55*71</dimensions>
-    <tabletop_size/>
-    <height_opt>71</height_opt>
-    <length_opt>55</length_opt>
-    <width_opt>55</width_opt>
-    <corner_side/>
-    <armrests/>
-    <seats/>
-    <tabletop_color/>
-    <boxes/>
-    <storage_niche/>
-    <option1_name>Категорія тканини</option1_name>
-    <option1_value>А</option1_value>
-    <option2_name/>
-    <option2_value/>
-    <option3_name/>
-    <option3_value/>
-    <variant_image/>
-    <images/>
-  </item>
-  <item>
-    <sku>54596763650-b</sku>
-    <handle>krislo-vero</handle>
-    <name>Крісло VERO</name>
-    <variant_price>6413.00</variant_price>
-    <vendor>ВНД</vendor>
-    <product_type>Обідні стільці</product_type>
-    <category>Обідні стільці</category>
-    <parent_category>Стільці</parent_category>
-    <shopify_id>fr-7-9</shopify_id>
-    <tags>Меблі для закладів, Веро, Обідні крісла</tags>
-    <available>true</available>
-    <quantity>100</quantity>
-    <instock>100</instock>
-    <barcode/>
-    <meta_title>Крісло VERO | купити в АКОРД МЕБЛІ</meta_title>
-    <meta_description>Крісло VERO від ВНД — обідній стілець для дому чи закладу. Розміри: 55×55×71 см. Обирайте оббивку під свій інтер'єр. Доставка по Україні, оплата частинами.</meta_description>
-    <meta_keywords>Крісло VERO, м'які крісла, крісла, купити, АКОРД МЕБЛІ, Рівне, меблі</meta_keywords>
-    <alias>krislo-vero</alias>
-    <description>Крісло VERO від ВНД — обідній стілець для дому чи закладу. Розміри: 55×55×71 см. Обирайте оббивку під свій інтер'єр. Гарантія 18 місяців. Доставка по Україні, оплата частинами.</description>
-    <spalne_mistse/>
-    <dovzhyna>55</dovzhyna>
-    <shyryna>55</shyryna>
-    <vysota>71</vysota>
-    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"55 см"}]},{"type":"list-item","children":[{"type":"text","value":"Глибина: ","bold":true},{"type":"text","value":"55 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"71 см"}]},{"type":"list-item","children":[{"type":"text","value":"Гарантія: ","bold":true},{"type":"text","value":"18 місяців"}]}]}]}</tab_characteristics>
-    <tab_materials>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Регулярно чистіть пилососом або м'якою щіткою."}]},{"type":"list-item","children":[{"type":"text","value":"Плями прибирайте відразу чистою вологою білою тканиною. Не втирайте пляму."}]},{"type":"list-item","children":[{"type":"text","value":"Для чищення використовуйте м'який мильний розчин. Не застосовуйте розчинники, хлор і абразиви."}]},{"type":"list-item","children":[{"type":"text","value":"Не сушіть феном і не ставте біля батарей та на пряме сонце."}]},{"type":"list-item","children":[{"type":"text","value":"Не сідайте на підлокітники і спинку, дотримуйтесь вказаних навантажень."}]}]}]}</tab_materials>
-    <tab_3d/>
-    <tab_details>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Крісло: ","bold":true},{"type":"text","value":"дерев'яний каркас, фанера, ППУ 25 щільності"}]},{"type":"list-item","children":[{"type":"text","value":"Ніжки: ","bold":true},{"type":"text","value":"натуральна деревина листяних порід+ масло світле, масло темне"}]}]}]}</tab_details>
-    <tabletop_shape/>
-    <rozkladnyi/>
-    <legs_addon/>
-    <fabric>Б</fabric>
-    <leg_color/>
-    <frame_color/>
-    <sleep_size/>
-    <mechanism/>
-    <pillows/>
-    <back_fabric/>
-    <mattress_included/>
-    <material/>
-    <modules/>
-    <dimensions>55*55*71</dimensions>
-    <tabletop_size/>
-    <height_opt>71</height_opt>
-    <length_opt>55</length_opt>
-    <width_opt>55</width_opt>
-    <corner_side/>
-    <armrests/>
-    <seats/>
-    <tabletop_color/>
-    <boxes/>
-    <storage_niche/>
-    <option1_name>Категорія тканини</option1_name>
-    <option1_value>Б</option1_value>
-    <option2_name/>
-    <option2_value/>
-    <option3_name/>
-    <option3_value/>
-    <variant_image/>
-    <images/>
-  </item>
-  <item>
-    <sku>54596763650-v</sku>
-    <handle>krislo-vero</handle>
-    <name>Крісло VERO</name>
-    <variant_price>6561.50</variant_price>
-    <vendor>ВНД</vendor>
-    <product_type>Обідні стільці</product_type>
-    <category>Обідні стільці</category>
-    <parent_category>Стільці</parent_category>
-    <shopify_id>fr-7-9</shopify_id>
-    <tags>Меблі для закладів, Веро, Обідні крісла</tags>
-    <available>true</available>
-    <quantity>100</quantity>
-    <instock>100</instock>
-    <barcode/>
-    <meta_title>Крісло VERO | купити в АКОРД МЕБЛІ</meta_title>
-    <meta_description>Крісло VERO від ВНД — обідній стілець для дому чи закладу. Розміри: 55×55×71 см. Обирайте оббивку під свій інтер'єр. Доставка по Україні, оплата частинами.</meta_description>
-    <meta_keywords>Крісло VERO, м'які крісла, крісла, купити, АКОРД МЕБЛІ, Рівне, меблі</meta_keywords>
-    <alias>krislo-vero</alias>
-    <description>Крісло VERO від ВНД — обідній стілець для дому чи закладу. Розміри: 55×55×71 см. Обирайте оббивку під свій інтер'єр. Гарантія 18 місяців. Доставка по Україні, оплата частинами.</description>
-    <spalne_mistse/>
-    <dovzhyna>55</dovzhyna>
-    <shyryna>55</shyryna>
-    <vysota>71</vysota>
-    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"55 см"}]},{"type":"list-item","children":[{"type":"text","value":"Глибина: ","bold":true},{"type":"text","value":"55 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"71 см"}]},{"type":"list-item","children":[{"type":"text","value":"Гарантія: ","bold":true},{"type":"text","value":"18 місяців"}]}]}]}</tab_characteristics>
-    <tab_materials>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Регулярно чистіть пилососом або м'якою щіткою."}]},{"type":"list-item","children":[{"type":"text","value":"Плями прибирайте відразу чистою вологою білою тканиною. Не втирайте пляму."}]},{"type":"list-item","children":[{"type":"text","value":"Для чищення використовуйте м'який мильний розчин. Не застосовуйте розчинники, хлор і абразиви."}]},{"type":"list-item","children":[{"type":"text","value":"Не сушіть феном і не ставте біля батарей та на пряме сонце."}]},{"type":"list-item","children":[{"type":"text","value":"Не сідайте на підлокітники і спинку, дотримуйтесь вказаних навантажень."}]}]}]}</tab_materials>
-    <tab_3d/>
-    <tab_details>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Крісло: ","bold":true},{"type":"text","value":"дерев'яний каркас, фанера, ППУ 25 щільності"}]},{"type":"list-item","children":[{"type":"text","value":"Ніжки: ","bold":true},{"type":"text","value":"натуральна деревина листяних порід+ масло світле, масло темне"}]}]}]}</tab_details>
-    <tabletop_shape/>
-    <rozkladnyi/>
-    <legs_addon/>
-    <fabric>В</fabric>
-    <leg_color/>
-    <frame_color/>
-    <sleep_size/>
-    <mechanism/>
-    <pillows/>
-    <back_fabric/>
-    <mattress_included/>
-    <material/>
-    <modules/>
-    <dimensions>55*55*71</dimensions>
-    <tabletop_size/>
-    <height_opt>71</height_opt>
-    <length_opt>55</length_opt>
-    <width_opt>55</width_opt>
-    <corner_side/>
-    <armrests/>
-    <seats/>
-    <tabletop_color/>
-    <boxes/>
-    <storage_niche/>
-    <option1_name>Категорія тканини</option1_name>
-    <option1_value>В</option1_value>
-    <option2_name/>
-    <option2_value/>
-    <option3_name/>
-    <option3_value/>
-    <variant_image/>
-    <images/>
-  </item>
-  <item>
-    <sku>54596763650-h</sku>
-    <handle>krislo-vero</handle>
-    <name>Крісло VERO</name>
-    <variant_price>6710.00</variant_price>
-    <vendor>ВНД</vendor>
-    <product_type>Обідні стільці</product_type>
-    <category>Обідні стільці</category>
-    <parent_category>Стільці</parent_category>
-    <shopify_id>fr-7-9</shopify_id>
-    <tags>Меблі для закладів, Веро, Обідні крісла</tags>
-    <available>true</available>
-    <quantity>100</quantity>
-    <instock>100</instock>
-    <barcode/>
-    <meta_title>Крісло VERO | купити в АКОРД МЕБЛІ</meta_title>
-    <meta_description>Крісло VERO від ВНД — обідній стілець для дому чи закладу. Розміри: 55×55×71 см. Обирайте оббивку під свій інтер'єр. Доставка по Україні, оплата частинами.</meta_description>
-    <meta_keywords>Крісло VERO, м'які крісла, крісла, купити, АКОРД МЕБЛІ, Рівне, меблі</meta_keywords>
-    <alias>krislo-vero</alias>
-    <description>Крісло VERO від ВНД — обідній стілець для дому чи закладу. Розміри: 55×55×71 см. Обирайте оббивку під свій інтер'єр. Гарантія 18 місяців. Доставка по Україні, оплата частинами.</description>
-    <spalne_mistse/>
-    <dovzhyna>55</dovzhyna>
-    <shyryna>55</shyryna>
-    <vysota>71</vysota>
-    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"55 см"}]},{"type":"list-item","children":[{"type":"text","value":"Глибина: ","bold":true},{"type":"text","value":"55 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"71 см"}]},{"type":"list-item","children":[{"type":"text","value":"Гарантія: ","bold":true},{"type":"text","value":"18 місяців"}]}]}]}</tab_characteristics>
-    <tab_materials>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Регулярно чистіть пилососом або м'якою щіткою."}]},{"type":"list-item","children":[{"type":"text","value":"Плями прибирайте відразу чистою вологою білою тканиною. Не втирайте пляму."}]},{"type":"list-item","children":[{"type":"text","value":"Для чищення використовуйте м'який мильний розчин. Не застосовуйте розчинники, хлор і абразиви."}]},{"type":"list-item","children":[{"type":"text","value":"Не сушіть феном і не ставте біля батарей та на пряме сонце."}]},{"type":"list-item","children":[{"type":"text","value":"Не сідайте на підлокітники і спинку, дотримуйтесь вказаних навантажень."}]}]}]}</tab_materials>
-    <tab_3d/>
-    <tab_details>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Крісло: ","bold":true},{"type":"text","value":"дерев'яний каркас, фанера, ППУ 25 щільності"}]},{"type":"list-item","children":[{"type":"text","value":"Ніжки: ","bold":true},{"type":"text","value":"натуральна деревина листяних порід+ масло світле, масло темне"}]}]}]}</tab_details>
-    <tabletop_shape/>
-    <rozkladnyi/>
-    <legs_addon/>
-    <fabric>Г</fabric>
-    <leg_color/>
-    <frame_color/>
-    <sleep_size/>
-    <mechanism/>
-    <pillows/>
-    <back_fabric/>
-    <mattress_included/>
-    <material/>
-    <modules/>
-    <dimensions>55*55*71</dimensions>
-    <tabletop_size/>
-    <height_opt>71</height_opt>
-    <length_opt>55</length_opt>
-    <width_opt>55</width_opt>
-    <corner_side/>
-    <armrests/>
-    <seats/>
-    <tabletop_color/>
-    <boxes/>
-    <storage_niche/>
-    <option1_name>Категорія тканини</option1_name>
-    <option1_value>Г</option1_value>
-    <option2_name/>
-    <option2_value/>
-    <option3_name/>
-    <option3_value/>
-    <variant_image/>
-    <images/>
-  </item>
-  <item>
-    <sku>54596763650-d</sku>
-    <handle>krislo-vero</handle>
-    <name>Крісло VERO</name>
-    <variant_price>7007.00</variant_price>
-    <vendor>ВНД</vendor>
-    <product_type>Обідні стільці</product_type>
-    <category>Обідні стільці</category>
-    <parent_category>Стільці</parent_category>
-    <shopify_id>fr-7-9</shopify_id>
-    <tags>Меблі для закладів, Веро, Обідні крісла</tags>
-    <available>true</available>
-    <quantity>100</quantity>
-    <instock>100</instock>
-    <barcode/>
-    <meta_title>Крісло VERO | купити в АКОРД МЕБЛІ</meta_title>
-    <meta_description>Крісло VERO від ВНД — обідній стілець для дому чи закладу. Розміри: 55×55×71 см. Обирайте оббивку під свій інтер'єр. Доставка по Україні, оплата частинами.</meta_description>
-    <meta_keywords>Крісло VERO, м'які крісла, крісла, купити, АКОРД МЕБЛІ, Рівне, меблі</meta_keywords>
-    <alias>krislo-vero</alias>
-    <description>Крісло VERO від ВНД — обідній стілець для дому чи закладу. Розміри: 55×55×71 см. Обирайте оббивку під свій інтер'єр. Гарантія 18 місяців. Доставка по Україні, оплата частинами.</description>
-    <spalne_mistse/>
-    <dovzhyna>55</dovzhyna>
-    <shyryna>55</shyryna>
-    <vysota>71</vysota>
-    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"55 см"}]},{"type":"list-item","children":[{"type":"text","value":"Глибина: ","bold":true},{"type":"text","value":"55 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"71 см"}]},{"type":"list-item","children":[{"type":"text","value":"Гарантія: ","bold":true},{"type":"text","value":"18 місяців"}]}]}]}</tab_characteristics>
-    <tab_materials>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Регулярно чистіть пилососом або м'якою щіткою."}]},{"type":"list-item","children":[{"type":"text","value":"Плями прибирайте відразу чистою вологою білою тканиною. Не втирайте пляму."}]},{"type":"list-item","children":[{"type":"text","value":"Для чищення використовуйте м'який мильний розчин. Не застосовуйте розчинники, хлор і абразиви."}]},{"type":"list-item","children":[{"type":"text","value":"Не сушіть феном і не ставте біля батарей та на пряме сонце."}]},{"type":"list-item","children":[{"type":"text","value":"Не сідайте на підлокітники і спинку, дотримуйтесь вказаних навантажень."}]}]}]}</tab_materials>
-    <tab_3d/>
-    <tab_details>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Крісло: ","bold":true},{"type":"text","value":"дерев'яний каркас, фанера, ППУ 25 щільності"}]},{"type":"list-item","children":[{"type":"text","value":"Ніжки: ","bold":true},{"type":"text","value":"натуральна деревина листяних порід+ масло світле, масло темне"}]}]}]}</tab_details>
-    <tabletop_shape/>
-    <rozkladnyi/>
-    <legs_addon/>
-    <fabric>Д</fabric>
-    <leg_color/>
-    <frame_color/>
-    <sleep_size/>
-    <mechanism/>
-    <pillows/>
-    <back_fabric/>
-    <mattress_included/>
-    <material/>
-    <modules/>
-    <dimensions>55*55*71</dimensions>
-    <tabletop_size/>
-    <height_opt>71</height_opt>
-    <length_opt>55</length_opt>
-    <width_opt>55</width_opt>
-    <corner_side/>
-    <armrests/>
-    <seats/>
-    <tabletop_color/>
-    <boxes/>
-    <storage_niche/>
-    <option1_name>Категорія тканини</option1_name>
-    <option1_value>Д</option1_value>
-    <option2_name/>
-    <option2_value/>
-    <option3_name/>
-    <option3_value/>
-    <variant_image/>
-    <images/>
-  </item>
-  <item>
-    <sku>54596763650-zh</sku>
-    <handle>krislo-vero</handle>
-    <name>Крісло VERO</name>
-    <variant_price>7370.00</variant_price>
-    <vendor>ВНД</vendor>
-    <product_type>Обідні стільці</product_type>
-    <category>Обідні стільці</category>
-    <parent_category>Стільці</parent_category>
-    <shopify_id>fr-7-9</shopify_id>
-    <tags>Меблі для закладів, Веро, Обідні крісла</tags>
-    <available>true</available>
-    <quantity>100</quantity>
-    <instock>100</instock>
-    <barcode/>
-    <meta_title>Крісло VERO | купити в АКОРД МЕБЛІ</meta_title>
-    <meta_description>Крісло VERO від ВНД — обідній стілець для дому чи закладу. Розміри: 55×55×71 см. Обирайте оббивку під свій інтер'єр. Доставка по Україні, оплата частинами.</meta_description>
-    <meta_keywords>Крісло VERO, м'які крісла, крісла, купити, АКОРД МЕБЛІ, Рівне, меблі</meta_keywords>
-    <alias>krislo-vero</alias>
-    <description>Крісло VERO від ВНД — обідній стілець для дому чи закладу. Розміри: 55×55×71 см. Обирайте оббивку під свій інтер'єр. Гарантія 18 місяців. Доставка по Україні, оплата частинами.</description>
-    <spalne_mistse/>
-    <dovzhyna>55</dovzhyna>
-    <shyryna>55</shyryna>
-    <vysota>71</vysota>
-    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"55 см"}]},{"type":"list-item","children":[{"type":"text","value":"Глибина: ","bold":true},{"type":"text","value":"55 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"71 см"}]},{"type":"list-item","children":[{"type":"text","value":"Гарантія: ","bold":true},{"type":"text","value":"18 місяців"}]}]}]}</tab_characteristics>
-    <tab_materials>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Регулярно чистіть пилососом або м'якою щіткою."}]},{"type":"list-item","children":[{"type":"text","value":"Плями прибирайте відразу чистою вологою білою тканиною. Не втирайте пляму."}]},{"type":"list-item","children":[{"type":"text","value":"Для чищення використовуйте м'який мильний розчин. Не застосовуйте розчинники, хлор і абразиви."}]},{"type":"list-item","children":[{"type":"text","value":"Не сушіть феном і не ставте біля батарей та на пряме сонце."}]},{"type":"list-item","children":[{"type":"text","value":"Не сідайте на підлокітники і спинку, дотримуйтесь вказаних навантажень."}]}]}]}</tab_materials>
-    <tab_3d/>
-    <tab_details>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Крісло: ","bold":true},{"type":"text","value":"дерев'яний каркас, фанера, ППУ 25 щільності"}]},{"type":"list-item","children":[{"type":"text","value":"Ніжки: ","bold":true},{"type":"text","value":"натуральна деревина листяних порід+ масло світле, масло темне"}]}]}]}</tab_details>
-    <tabletop_shape/>
-    <rozkladnyi/>
-    <legs_addon/>
-    <fabric>Ж</fabric>
-    <leg_color/>
-    <frame_color/>
-    <sleep_size/>
-    <mechanism/>
-    <pillows/>
-    <back_fabric/>
-    <mattress_included/>
-    <material/>
-    <modules/>
-    <dimensions>55*55*71</dimensions>
-    <tabletop_size/>
-    <height_opt>71</height_opt>
-    <length_opt>55</length_opt>
     <width_opt>55</width_opt>
     <corner_side/>
     <armrests/>
