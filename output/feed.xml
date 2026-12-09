@@ -47067,9 +47067,9 @@
     <parent_category>Стільці</parent_category>
     <shopify_id>fr-7-9</shopify_id>
     <tags>Обідні крісла</tags>
-    <available>false</available>
-    <quantity>0</quantity>
-    <instock>0</instock>
+    <available>true</available>
+    <quantity>100</quantity>
+    <instock>100</instock>
     <barcode/>
     <meta_title>Стілець поворотний R-160 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Стілець поворотний R-160 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -59867,9 +59867,9 @@
     <parent_category>Стільці</parent_category>
     <shopify_id>fr-7-9</shopify_id>
     <tags>Обідні крісла</tags>
-    <available>false</available>
-    <quantity>0</quantity>
-    <instock>0</instock>
+    <available>true</available>
+    <quantity>100</quantity>
+    <instock>100</instock>
     <barcode/>
     <meta_title>Стілець поворотний R-200 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Стілець поворотний R-200 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -59937,9 +59937,9 @@
     <parent_category>Стільці</parent_category>
     <shopify_id>fr-7-9</shopify_id>
     <tags>Обідні крісла</tags>
-    <available>false</available>
-    <quantity>0</quantity>
-    <instock>0</instock>
+    <available>true</available>
+    <quantity>100</quantity>
+    <instock>100</instock>
     <barcode/>
     <meta_title>Стілець поворотний R-200 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Стілець поворотний R-200 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -60007,9 +60007,9 @@
     <parent_category>Стільці</parent_category>
     <shopify_id>fr-7-9</shopify_id>
     <tags>Обідні крісла</tags>
-    <available>false</available>
-    <quantity>0</quantity>
-    <instock>0</instock>
+    <available>true</available>
+    <quantity>100</quantity>
+    <instock>100</instock>
     <barcode/>
     <meta_title>Стілець поворотний R-195 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Стілець поворотний R-195 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -60077,9 +60077,9 @@
     <parent_category>Стільці</parent_category>
     <shopify_id>fr-7-9</shopify_id>
     <tags>Обідні крісла</tags>
-    <available>false</available>
-    <quantity>0</quantity>
-    <instock>0</instock>
+    <available>true</available>
+    <quantity>100</quantity>
+    <instock>100</instock>
     <barcode/>
     <meta_title>Стілець поворотний R-195 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Стілець поворотний R-195 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -60147,9 +60147,9 @@
     <parent_category>Стільці</parent_category>
     <shopify_id>fr-7-9</shopify_id>
     <tags>Обідні крісла</tags>
-    <available>false</available>
-    <quantity>0</quantity>
-    <instock>0</instock>
+    <available>true</available>
+    <quantity>100</quantity>
+    <instock>100</instock>
     <barcode/>
     <meta_title>Стілець M-247 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Стілець M-247 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -60218,9 +60218,9 @@
     <parent_category>Стільці</parent_category>
     <shopify_id>fr-7-9</shopify_id>
     <tags>Обідні крісла</tags>
-    <available>false</available>
-    <quantity>0</quantity>
-    <instock>0</instock>
+    <available>true</available>
+    <quantity>100</quantity>
+    <instock>100</instock>
     <barcode/>
     <meta_title>Стілець M-247 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Стілець M-247 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -60276,6 +60276,290 @@
       <image>https://vetro.com.ua/storage/33939/6b16fe2597377_m-247-brauni-temniy-gorih6.JPG</image>
       <image>https://vetro.com.ua/storage/33940/6b16fe2600dc0_m-247-brauni-temniy-gorih7.JPG</image>
       <image>https://vetro.com.ua/storage/33933/6b16fd6412d81_6b16fd4936150_М-247.jpg</image>
+    </images>
+  </item>
+  <item>
+    <sku>M-250-dark-gray</sku>
+    <handle>vetro-stilets-m-250</handle>
+    <name>Стілець M-250</name>
+    <variant_price>8112.00</variant_price>
+    <vendor>Vetro</vendor>
+    <product_type>Обідні стільці</product_type>
+    <category>Обідні стільці</category>
+    <parent_category>Стільці</parent_category>
+    <shopify_id>fr-7-9</shopify_id>
+    <tags/>
+    <available>true</available>
+    <quantity>100</quantity>
+    <instock>100</instock>
+    <barcode/>
+    <meta_title>Стілець M-250 | купити в АКОРД МЕБЛІ</meta_title>
+    <meta_description>Стілець M-250 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
+    <meta_keywords/>
+    <alias>vetro-stilets-m-250</alias>
+    <description/>
+    <spalne_mistse/>
+    <dovzhyna>59</dovzhyna>
+    <shyryna/>
+    <vysota>88</vysota>
+    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"59 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"88 см"}]},{"type":"list-item","children":[{"type":"text","value":"Колір: ","bold":true},{"type":"text","value":"дарк грей; лайт стоун"}]},{"type":"list-item","children":[{"type":"text","value":"Ширина сидіння: ","bold":true},{"type":"text","value":"59 см"}]},{"type":"list-item","children":[{"type":"text","value":"Максимальна глибина сидіння: ","bold":true},{"type":"text","value":"59 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота до сидіння: ","bold":true},{"type":"text","value":"50,5 см"}]},{"type":"list-item","children":[{"type":"text","value":"Складання: ","bold":true},{"type":"text","value":"не потрібне"}]},{"type":"list-item","children":[{"type":"text","value":"Вага: ","bold":true},{"type":"text","value":"8,60 кг"}]}]}]}</tab_characteristics>
+    <tab_materials>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Протирайте м'якою злегка вологою тканиною, потім сухою."}]},{"type":"list-item","children":[{"type":"text","value":"Не використовуйте абразивні засоби, розчинники й гарячі предмети без підставки."}]},{"type":"list-item","children":[{"type":"text","value":"Не залишайте на поверхні воду, вона шкодить дереву."}]},{"type":"list-item","children":[{"type":"text","value":"Тримайте меблі подалі від батарей і прямого сонця, вологість у приміщенні 40–60%."}]}]}]}</tab_materials>
+    <tab_3d/>
+    <tab_details>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Основа: ","bold":true},{"type":"text","value":"Метал, оббитий тканиною твід"}]},{"type":"list-item","children":[{"type":"text","value":"Оббивка: ","bold":true},{"type":"text","value":"Твід"}]}]}]}</tab_details>
+    <tabletop_shape/>
+    <rozkladnyi/>
+    <legs_addon/>
+    <fabric/>
+    <leg_color/>
+    <frame_color/>
+    <sleep_size/>
+    <mechanism/>
+    <pillows/>
+    <back_fabric/>
+    <mattress_included/>
+    <material/>
+    <modules/>
+    <dimensions/>
+    <tabletop_size/>
+    <height_opt/>
+    <length_opt/>
+    <width_opt/>
+    <corner_side/>
+    <armrests/>
+    <seats/>
+    <tabletop_color/>
+    <boxes/>
+    <storage_niche/>
+    <option1_name>Колір</option1_name>
+    <option1_value>дарк грей</option1_value>
+    <option2_name/>
+    <option2_value/>
+    <option3_name/>
+    <option3_value/>
+    <variant_image>https://vetro.com.ua/storage/34010/6b17d106da6bb_6b17d0f57e41a_m-250-dark-grey2.JPG</variant_image>
+    <images>
+      <image>https://vetro.com.ua/storage/34010/6b17d106da6bb_6b17d0f57e41a_m-250-dark-grey2.JPG</image>
+      <image>https://vetro.com.ua/storage/34010/6b17d106da6bb_6b17d0f57e41a_m-250-dark-grey2.JPG</image>
+      <image>https://vetro.com.ua/storage/34005/6b17d02637c8f_6b17cf80c5714_m-250-dark-grey3.JPG</image>
+      <image>https://vetro.com.ua/storage/34006/6b17d0549ff9f_6b17cf812af48_m-250-dark-grey5.JPG</image>
+      <image>https://vetro.com.ua/storage/34007/6b17d05fe5308_6b17cf80bdff3_m-250-dark-grey4.JPG</image>
+      <image>https://vetro.com.ua/storage/34008/6b17d06a4eb12_6b17cf8038172_m-250-dark-grey1.JPG</image>
+      <image>https://vetro.com.ua/storage/34002/6b17cf82a0f8f_m-250-dark-grey6.JPG</image>
+      <image>https://vetro.com.ua/storage/34003/6b17cf82a2022_m-250-dark-grey7.JPG</image>
+      <image>https://vetro.com.ua/storage/34032/6b17d554ab911_М-250.jpg</image>
+    </images>
+  </item>
+  <item>
+    <sku>M-250-light-stone</sku>
+    <handle>vetro-stilets-m-250</handle>
+    <name>Стілець M-250</name>
+    <variant_price>8112.00</variant_price>
+    <vendor>Vetro</vendor>
+    <product_type>Обідні стільці</product_type>
+    <category>Обідні стільці</category>
+    <parent_category>Стільці</parent_category>
+    <shopify_id>fr-7-9</shopify_id>
+    <tags/>
+    <available>true</available>
+    <quantity>100</quantity>
+    <instock>100</instock>
+    <barcode/>
+    <meta_title>Стілець M-250 | купити в АКОРД МЕБЛІ</meta_title>
+    <meta_description>Стілець M-250 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
+    <meta_keywords/>
+    <alias>vetro-stilets-m-250</alias>
+    <description/>
+    <spalne_mistse/>
+    <dovzhyna>59</dovzhyna>
+    <shyryna/>
+    <vysota>88</vysota>
+    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"59 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"88 см"}]},{"type":"list-item","children":[{"type":"text","value":"Колір: ","bold":true},{"type":"text","value":"дарк грей; лайт стоун"}]},{"type":"list-item","children":[{"type":"text","value":"Ширина сидіння: ","bold":true},{"type":"text","value":"59 см"}]},{"type":"list-item","children":[{"type":"text","value":"Максимальна глибина сидіння: ","bold":true},{"type":"text","value":"59 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота до сидіння: ","bold":true},{"type":"text","value":"50,5 см"}]},{"type":"list-item","children":[{"type":"text","value":"Складання: ","bold":true},{"type":"text","value":"не потрібне"}]},{"type":"list-item","children":[{"type":"text","value":"Вага: ","bold":true},{"type":"text","value":"8,60 кг"}]}]}]}</tab_characteristics>
+    <tab_materials>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Протирайте м'якою злегка вологою тканиною, потім сухою."}]},{"type":"list-item","children":[{"type":"text","value":"Не використовуйте абразивні засоби, розчинники й гарячі предмети без підставки."}]},{"type":"list-item","children":[{"type":"text","value":"Не залишайте на поверхні воду, вона шкодить дереву."}]},{"type":"list-item","children":[{"type":"text","value":"Тримайте меблі подалі від батарей і прямого сонця, вологість у приміщенні 40–60%."}]}]}]}</tab_materials>
+    <tab_3d/>
+    <tab_details>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Основа: ","bold":true},{"type":"text","value":"Метал, оббитий тканиною твід"}]},{"type":"list-item","children":[{"type":"text","value":"Оббивка: ","bold":true},{"type":"text","value":"Твід"}]}]}]}</tab_details>
+    <tabletop_shape/>
+    <rozkladnyi/>
+    <legs_addon/>
+    <fabric/>
+    <leg_color/>
+    <frame_color/>
+    <sleep_size/>
+    <mechanism/>
+    <pillows/>
+    <back_fabric/>
+    <mattress_included/>
+    <material/>
+    <modules/>
+    <dimensions/>
+    <tabletop_size/>
+    <height_opt/>
+    <length_opt/>
+    <width_opt/>
+    <corner_side/>
+    <armrests/>
+    <seats/>
+    <tabletop_color/>
+    <boxes/>
+    <storage_niche/>
+    <option1_name>Колір</option1_name>
+    <option1_value>лайт стоун</option1_value>
+    <option2_name/>
+    <option2_value/>
+    <option3_name/>
+    <option3_value/>
+    <variant_image>https://vetro.com.ua/storage/34027/6b17d4b5c759c_6b17d441e1f81_m-250-layt-stoun2.JPG</variant_image>
+    <images>
+      <image>https://vetro.com.ua/storage/34027/6b17d4b5c759c_6b17d441e1f81_m-250-layt-stoun2.JPG</image>
+      <image>https://vetro.com.ua/storage/34027/6b17d4b5c759c_6b17d441e1f81_m-250-layt-stoun2.JPG</image>
+      <image>https://vetro.com.ua/storage/34028/6b17d4c1d0dd2_6b17d4425dd34_m-250-layt-stoun3.JPG</image>
+      <image>https://vetro.com.ua/storage/34029/6b17d4d1e4d6c_6b17d44314277_m-250-layt-stoun5.JPG</image>
+      <image>https://vetro.com.ua/storage/34030/6b17d4df8ad9a_6b17d4425c860_m-250-layt-stoun4.JPG</image>
+      <image>https://vetro.com.ua/storage/34031/6b17d4ecaebc2_6b17d441e593a_m-250-layt-stoun1.JPG</image>
+      <image>https://vetro.com.ua/storage/34025/6b17d44324501_m-250-layt-stoun6.JPG</image>
+      <image>https://vetro.com.ua/storage/34026/6b17d44413b56_m-250-layt-stoun7.JPG</image>
+      <image>https://vetro.com.ua/storage/34019/6b17d346bc7fa_М-250.jpg</image>
+    </images>
+  </item>
+  <item>
+    <sku>M-243-cream-walnut/brown</sku>
+    <handle>vetro-stilets-m-243</handle>
+    <name>Стілець M-243</name>
+    <variant_price>6480.00</variant_price>
+    <vendor>Vetro</vendor>
+    <product_type>Обідні стільці</product_type>
+    <category>Обідні стільці</category>
+    <parent_category>Стільці</parent_category>
+    <shopify_id>fr-7-9</shopify_id>
+    <tags/>
+    <available>true</available>
+    <quantity>100</quantity>
+    <instock>100</instock>
+    <barcode/>
+    <meta_title>Стілець M-243 | купити в АКОРД МЕБЛІ</meta_title>
+    <meta_description>Стілець M-243 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
+    <meta_keywords/>
+    <alias>vetro-stilets-m-243</alias>
+    <description/>
+    <spalne_mistse/>
+    <dovzhyna>56</dovzhyna>
+    <shyryna/>
+    <vysota>77</vysota>
+    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"56 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"77 см"}]},{"type":"list-item","children":[{"type":"text","value":"Колір: ","bold":true},{"type":"text","value":"кремовий горіх + коричневий; теракотовий + коричневий"}]},{"type":"list-item","children":[{"type":"text","value":"Ширина сидіння: ","bold":true},{"type":"text","value":"56 см"}]},{"type":"list-item","children":[{"type":"text","value":"Максимальна глибина сидіння: ","bold":true},{"type":"text","value":"57 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота до сидіння: ","bold":true},{"type":"text","value":"48,5 см"}]},{"type":"list-item","children":[{"type":"text","value":"Складання: ","bold":true},{"type":"text","value":"потрібне"}]},{"type":"list-item","children":[{"type":"text","value":"Вага: ","bold":true},{"type":"text","value":"8,10 кг"}]}]}]}</tab_characteristics>
+    <tab_materials>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Протирайте м'якою злегка вологою тканиною, потім сухою."}]},{"type":"list-item","children":[{"type":"text","value":"Не використовуйте абразивні засоби, розчинники й гарячі предмети без підставки."}]},{"type":"list-item","children":[{"type":"text","value":"Не залишайте на поверхні воду, вона шкодить дереву."}]},{"type":"list-item","children":[{"type":"text","value":"Тримайте меблі подалі від батарей і прямого сонця, вологість у приміщенні 40–60%."}]}]}]}</tab_materials>
+    <tab_3d/>
+    <tab_details>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Основа: ","bold":true},{"type":"text","value":"Фарбований метал"}]},{"type":"list-item","children":[{"type":"text","value":"Оббивка: ","bold":true},{"type":"text","value":"Твід"}]}]}]}</tab_details>
+    <tabletop_shape/>
+    <rozkladnyi/>
+    <legs_addon/>
+    <fabric/>
+    <leg_color/>
+    <frame_color/>
+    <sleep_size/>
+    <mechanism/>
+    <pillows/>
+    <back_fabric/>
+    <mattress_included/>
+    <material/>
+    <modules/>
+    <dimensions/>
+    <tabletop_size/>
+    <height_opt/>
+    <length_opt/>
+    <width_opt/>
+    <corner_side/>
+    <armrests/>
+    <seats/>
+    <tabletop_color/>
+    <boxes/>
+    <storage_niche/>
+    <option1_name>Колір</option1_name>
+    <option1_value>кремовий горіх + коричневий</option1_value>
+    <option2_name/>
+    <option2_value/>
+    <option3_name/>
+    <option3_value/>
+    <variant_image>https://vetro.com.ua/storage/34077/6b17dad252c09_6b17da197d94d_m-243-kremoviy-gorih-korichneviy5.JPG</variant_image>
+    <images>
+      <image>https://vetro.com.ua/storage/34077/6b17dad252c09_6b17da197d94d_m-243-kremoviy-gorih-korichneviy5.JPG</image>
+      <image>https://vetro.com.ua/storage/34077/6b17dad252c09_6b17da197d94d_m-243-kremoviy-gorih-korichneviy5.JPG</image>
+      <image>https://vetro.com.ua/storage/34078/6b17dadf281a0_6b17da17eccf1_m-243-kremoviy-gorih-korichneviy2.JPG</image>
+      <image>https://vetro.com.ua/storage/34079/6b17dae8bca79_6b17da189d77f_m-243-kremoviy-gorih-korichneviy4.JPG</image>
+      <image>https://vetro.com.ua/storage/34080/6b17daf5cdf61_6b17da18a0395_m-243-kremoviy-gorih-korichneviy3.JPG</image>
+      <image>https://vetro.com.ua/storage/34081/6b17db04ab88c_6b17da180ead3_m-243-kremoviy-gorih-korichneviy1.JPG</image>
+      <image>https://vetro.com.ua/storage/34074/6b17da19b2963_m-243-kremoviy-gorih-korichneviy6.JPG</image>
+      <image>https://vetro.com.ua/storage/34075/6b17da1a1dc21_m-243-kremoviy-gorih-korichneviy7.JPG</image>
+      <image>https://vetro.com.ua/storage/34076/6b17da91136f7_М-243.jpg</image>
+    </images>
+  </item>
+  <item>
+    <sku>M-243-terracotta/brown</sku>
+    <handle>vetro-stilets-m-243</handle>
+    <name>Стілець M-243</name>
+    <variant_price>6480.00</variant_price>
+    <vendor>Vetro</vendor>
+    <product_type>Обідні стільці</product_type>
+    <category>Обідні стільці</category>
+    <parent_category>Стільці</parent_category>
+    <shopify_id>fr-7-9</shopify_id>
+    <tags/>
+    <available>true</available>
+    <quantity>100</quantity>
+    <instock>100</instock>
+    <barcode/>
+    <meta_title>Стілець M-243 | купити в АКОРД МЕБЛІ</meta_title>
+    <meta_description>Стілець M-243 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
+    <meta_keywords/>
+    <alias>vetro-stilets-m-243</alias>
+    <description/>
+    <spalne_mistse/>
+    <dovzhyna>56</dovzhyna>
+    <shyryna/>
+    <vysota>77</vysota>
+    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"56 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"77 см"}]},{"type":"list-item","children":[{"type":"text","value":"Колір: ","bold":true},{"type":"text","value":"кремовий горіх + коричневий; теракотовий + коричневий"}]},{"type":"list-item","children":[{"type":"text","value":"Ширина сидіння: ","bold":true},{"type":"text","value":"56 см"}]},{"type":"list-item","children":[{"type":"text","value":"Максимальна глибина сидіння: ","bold":true},{"type":"text","value":"57 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота до сидіння: ","bold":true},{"type":"text","value":"48,5 см"}]},{"type":"list-item","children":[{"type":"text","value":"Складання: ","bold":true},{"type":"text","value":"потрібне"}]},{"type":"list-item","children":[{"type":"text","value":"Вага: ","bold":true},{"type":"text","value":"8,10 кг"}]}]}]}</tab_characteristics>
+    <tab_materials>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Протирайте м'якою злегка вологою тканиною, потім сухою."}]},{"type":"list-item","children":[{"type":"text","value":"Не використовуйте абразивні засоби, розчинники й гарячі предмети без підставки."}]},{"type":"list-item","children":[{"type":"text","value":"Не залишайте на поверхні воду, вона шкодить дереву."}]},{"type":"list-item","children":[{"type":"text","value":"Тримайте меблі подалі від батарей і прямого сонця, вологість у приміщенні 40–60%."}]}]}]}</tab_materials>
+    <tab_3d/>
+    <tab_details>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Основа: ","bold":true},{"type":"text","value":"Фарбований метал"}]},{"type":"list-item","children":[{"type":"text","value":"Оббивка: ","bold":true},{"type":"text","value":"Твід"}]}]}]}</tab_details>
+    <tabletop_shape/>
+    <rozkladnyi/>
+    <legs_addon/>
+    <fabric/>
+    <leg_color/>
+    <frame_color/>
+    <sleep_size/>
+    <mechanism/>
+    <pillows/>
+    <back_fabric/>
+    <mattress_included/>
+    <material/>
+    <modules/>
+    <dimensions/>
+    <tabletop_size/>
+    <height_opt/>
+    <length_opt/>
+    <width_opt/>
+    <corner_side/>
+    <armrests/>
+    <seats/>
+    <tabletop_color/>
+    <boxes/>
+    <storage_niche/>
+    <option1_name>Колір</option1_name>
+    <option1_value>теракотовий + коричневий</option1_value>
+    <option2_name/>
+    <option2_value/>
+    <option3_name/>
+    <option3_value/>
+    <variant_image>https://vetro.com.ua/storage/34106/6b17e0cb74aa9_6b17e0b42e2b1_m-243-terakotoviy-korichneviy2.JPG</variant_image>
+    <images>
+      <image>https://vetro.com.ua/storage/34106/6b17e0cb74aa9_6b17e0b42e2b1_m-243-terakotoviy-korichneviy2.JPG</image>
+      <image>https://vetro.com.ua/storage/34106/6b17e0cb74aa9_6b17e0b42e2b1_m-243-terakotoviy-korichneviy2.JPG</image>
+      <image>https://vetro.com.ua/storage/34099/6b17dfb42b2d0_6b17de90d0395_m-243-terakotoviy-korichneviy3.JPG</image>
+      <image>https://vetro.com.ua/storage/34100/6b17dfc27c12a_6b17de91ebac6_m-243-terakotoviy-korichneviy5.JPG</image>
+      <image>https://vetro.com.ua/storage/34101/6b17dfca7091c_6b17de910901b_m-243-terakotoviy-korichneviy4.JPG</image>
+      <image>https://vetro.com.ua/storage/34102/6b17dfda11a9e_6b17de900795c_m-243-terakotoviy-korichneviy1.JPG</image>
+      <image>https://vetro.com.ua/storage/34096/6b17de921b1ff_m-243-terakotoviy-korichneviy6.JPG</image>
+      <image>https://vetro.com.ua/storage/34097/6b17de928fb8a_m-243-terakotoviy-korichneviy7.JPG</image>
+      <image>https://vetro.com.ua/storage/34089/6b17da91136f7_М-243.jpg</image>
     </images>
   </item>
   <item>
@@ -63012,7 +63296,7 @@
     <sku>10004-80-200</sku>
     <handle>comefor-matrats-ekonom-duet-lait</handle>
     <name>Матрац Економ Дует Лайт</name>
-    <variant_price>1440.00</variant_price>
+    <variant_price>1319.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Безпружинні матраци</product_type>
     <category>Безпружинні матраци</category>
@@ -70572,7 +70856,7 @@
     <sku>10012</sku>
     <handle>comefor-matrats-aloe-vera-heveia</handle>
     <name>Матрац Aloe Vera Гевея</name>
-    <variant_price>10308.00</variant_price>
+    <variant_price>12258.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -70638,7 +70922,7 @@
     <sku>10012-80-200</sku>
     <handle>comefor-matrats-aloe-vera-heveia</handle>
     <name>Матрац Aloe Vera Гевея</name>
-    <variant_price>10736.00</variant_price>
+    <variant_price>12767.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -70704,7 +70988,7 @@
     <sku>10012-90-190</sku>
     <handle>comefor-matrats-aloe-vera-heveia</handle>
     <name>Матрац Aloe Vera Гевея</name>
-    <variant_price>11389.00</variant_price>
+    <variant_price>13543.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -70770,7 +71054,7 @@
     <sku>10012-90-200</sku>
     <handle>comefor-matrats-aloe-vera-heveia</handle>
     <name>Матрац Aloe Vera Гевея</name>
-    <variant_price>11862.00</variant_price>
+    <variant_price>14106.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -70836,7 +71120,7 @@
     <sku>10012-140-190</sku>
     <handle>comefor-matrats-aloe-vera-heveia</handle>
     <name>Матрац Aloe Vera Гевея</name>
-    <variant_price>16932.00</variant_price>
+    <variant_price>20135.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -70902,7 +71186,7 @@
     <sku>10012-140-200</sku>
     <handle>comefor-matrats-aloe-vera-heveia</handle>
     <name>Матрац Aloe Vera Гевея</name>
-    <variant_price>17636.00</variant_price>
+    <variant_price>20972.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -70968,7 +71252,7 @@
     <sku>10012-160-190</sku>
     <handle>comefor-matrats-aloe-vera-heveia</handle>
     <name>Матрац Aloe Vera Гевея</name>
-    <variant_price>19227.00</variant_price>
+    <variant_price>22865.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -71034,7 +71318,7 @@
     <sku>10012-160-200</sku>
     <handle>comefor-matrats-aloe-vera-heveia</handle>
     <name>Матрац Aloe Vera Гевея</name>
-    <variant_price>20034.00</variant_price>
+    <variant_price>23824.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -71100,7 +71384,7 @@
     <sku>10012-180-190</sku>
     <handle>comefor-matrats-aloe-vera-heveia</handle>
     <name>Матрац Aloe Vera Гевея</name>
-    <variant_price>21387.00</variant_price>
+    <variant_price>25434.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -71166,7 +71450,7 @@
     <sku>10012-180-200</sku>
     <handle>comefor-matrats-aloe-vera-heveia</handle>
     <name>Матрац Aloe Vera Гевея</name>
-    <variant_price>22285.00</variant_price>
+    <variant_price>26501.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -108881,7 +109165,7 @@
     <sku>10059</sku>
     <handle>comefor-matrats-relax-zen</handle>
     <name>Матрац RELAX Zen</name>
-    <variant_price>3104.00</variant_price>
+    <variant_price>3661.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -108946,7 +109230,7 @@
     <sku>10059-80-200</sku>
     <handle>comefor-matrats-relax-zen</handle>
     <name>Матрац RELAX Zen</name>
-    <variant_price>3190.00</variant_price>
+    <variant_price>3763.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -109011,7 +109295,7 @@
     <sku>10059-90-190</sku>
     <handle>comefor-matrats-relax-zen</handle>
     <name>Матрац RELAX Zen</name>
-    <variant_price>3414.00</variant_price>
+    <variant_price>4027.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -109076,7 +109360,7 @@
     <sku>10059-90-200</sku>
     <handle>comefor-matrats-relax-zen</handle>
     <name>Матрац RELAX Zen</name>
-    <variant_price>3509.00</variant_price>
+    <variant_price>4139.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -109141,7 +109425,7 @@
     <sku>10059-120-190</sku>
     <handle>comefor-matrats-relax-zen</handle>
     <name>Матрац RELAX Zen</name>
-    <variant_price>4346.00</variant_price>
+    <variant_price>5126.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -109206,7 +109490,7 @@
     <sku>10059-120-200</sku>
     <handle>comefor-matrats-relax-zen</handle>
     <name>Матрац RELAX Zen</name>
-    <variant_price>4463.00</variant_price>
+    <variant_price>5264.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -109271,7 +109555,7 @@
     <sku>10059-140-190</sku>
     <handle>comefor-matrats-relax-zen</handle>
     <name>Матрац RELAX Zen</name>
-    <variant_price>4969.00</variant_price>
+    <variant_price>5860.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -109336,7 +109620,7 @@
     <sku>10059-140-200</sku>
     <handle>comefor-matrats-relax-zen</handle>
     <name>Матрац RELAX Zen</name>
-    <variant_price>5101.00</variant_price>
+    <variant_price>6017.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -109401,7 +109685,7 @@
     <sku>10059-160-190</sku>
     <handle>comefor-matrats-relax-zen</handle>
     <name>Матрац RELAX Zen</name>
-    <variant_price>5591.00</variant_price>
+    <variant_price>6595.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -109466,7 +109750,7 @@
     <sku>10059-160-200</sku>
     <handle>comefor-matrats-relax-zen</handle>
     <name>Матрац RELAX Zen</name>
-    <variant_price>5738.00</variant_price>
+    <variant_price>6768.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -109531,7 +109815,7 @@
     <sku>10059-180-190</sku>
     <handle>comefor-matrats-relax-zen</handle>
     <name>Матрац RELAX Zen</name>
-    <variant_price>6213.00</variant_price>
+    <variant_price>7328.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -109596,7 +109880,7 @@
     <sku>10059-180-200</sku>
     <handle>comefor-matrats-relax-zen</handle>
     <name>Матрац RELAX Zen</name>
-    <variant_price>6373.00</variant_price>
+    <variant_price>7517.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -122851,7 +123135,7 @@
     <sku>10078</sku>
     <handle>comefor-matrats-victory-v-1</handle>
     <name>Матрац Victory V 1</name>
-    <variant_price>5997.00</variant_price>
+    <variant_price>7163.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -122917,7 +123201,7 @@
     <sku>10078-80-200</sku>
     <handle>comefor-matrats-victory-v-1</handle>
     <name>Матрац Victory V 1</name>
-    <variant_price>6233.00</variant_price>
+    <variant_price>7445.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -122983,7 +123267,7 @@
     <sku>10078-90-190</sku>
     <handle>comefor-matrats-victory-v-1</handle>
     <name>Матрац Victory V 1</name>
-    <variant_price>6656.00</variant_price>
+    <variant_price>7951.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -123049,7 +123333,7 @@
     <sku>10078-90-200</sku>
     <handle>comefor-matrats-victory-v-1</handle>
     <name>Матрац Victory V 1</name>
-    <variant_price>6916.00</variant_price>
+    <variant_price>8261.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -123115,7 +123399,7 @@
     <sku>10078-120-190</sku>
     <handle>comefor-matrats-victory-v-1</handle>
     <name>Матрац Victory V 1</name>
-    <variant_price>8484.00</variant_price>
+    <variant_price>10134.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -123181,7 +123465,7 @@
     <sku>10078-120-200</sku>
     <handle>comefor-matrats-victory-v-1</handle>
     <name>Матрац Victory V 1</name>
-    <variant_price>8816.00</variant_price>
+    <variant_price>10531.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -123247,7 +123531,7 @@
     <sku>10078-140-190</sku>
     <handle>comefor-matrats-victory-v-1</handle>
     <name>Матрац Victory V 1</name>
-    <variant_price>9172.00</variant_price>
+    <variant_price>10956.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -123379,7 +123663,7 @@
     <sku>10078-160-190</sku>
     <handle>comefor-matrats-victory-v-1</handle>
     <name>Матрац Victory V 1</name>
-    <variant_price>10362.00</variant_price>
+    <variant_price>12376.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -123445,7 +123729,7 @@
     <sku>10078-160-200</sku>
     <handle>comefor-matrats-victory-v-1</handle>
     <name>Матрац Victory V 1</name>
-    <variant_price>10791.00</variant_price>
+    <variant_price>12889.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -123511,7 +123795,7 @@
     <sku>10078-180-190</sku>
     <handle>comefor-matrats-victory-v-1</handle>
     <name>Матрац Victory V 1</name>
-    <variant_price>12006.00</variant_price>
+    <variant_price>14341.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -123577,7 +123861,7 @@
     <sku>10078-180-200</sku>
     <handle>comefor-matrats-victory-v-1</handle>
     <name>Матрац Victory V 1</name>
-    <variant_price>12477.00</variant_price>
+    <variant_price>14903.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
