@@ -45878,9 +45878,9 @@
     <parent_category>Столи</parent_category>
     <shopify_id>fr-24-4</shopify_id>
     <tags/>
-    <available>true</available>
-    <quantity>100</quantity>
-    <instock>100</instock>
+    <available>false</available>
+    <quantity>0</quantity>
+    <instock>0</instock>
     <barcode/>
     <meta_title>Керамічний стіл Паріс TML-997 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Керамічний стіл Паріс TML-997 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -49475,9 +49475,9 @@
     <parent_category>Столи</parent_category>
     <shopify_id>fr-24-4</shopify_id>
     <tags/>
-    <available>true</available>
-    <quantity>100</quantity>
-    <instock>100</instock>
+    <available>false</available>
+    <quantity>0</quantity>
+    <instock>0</instock>
     <barcode/>
     <meta_title>Керамічний стіл Беатріче TML-994 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Керамічний стіл Беатріче TML-994 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -50735,9 +50735,9 @@
     <parent_category>Стільці</parent_category>
     <shopify_id>fr-7-9</shopify_id>
     <tags/>
-    <available>true</available>
-    <quantity>100</quantity>
-    <instock>100</instock>
+    <available>false</available>
+    <quantity>0</quantity>
+    <instock>0</instock>
     <barcode/>
     <meta_title>Стілець поворотний R-180 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Стілець поворотний R-180 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -51055,9 +51055,9 @@
     <parent_category>Стільці</parent_category>
     <shopify_id>fr-7-9</shopify_id>
     <tags/>
-    <available>true</available>
-    <quantity>100</quantity>
-    <instock>100</instock>
+    <available>false</available>
+    <quantity>0</quantity>
+    <instock>0</instock>
     <barcode/>
     <meta_title>Стілець поворотний R-185 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Стілець поворотний R-185 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -51133,9 +51133,9 @@
     <parent_category>Тумби та зберігання</parent_category>
     <shopify_id>fr-24-6</shopify_id>
     <tags/>
-    <available>true</available>
-    <quantity>100</quantity>
-    <instock>100</instock>
+    <available>false</available>
+    <quantity>0</quantity>
+    <instock>0</instock>
     <barcode/>
     <meta_title>Буфет "Арно" | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Буфет "Арно" від Vetro — купуйте в АКОРД МЕБЛІ. Буфет «Арно» сілвер рівер + айворі перетворює звичне зберігання речей на естетичне задоволення.</meta_description>
@@ -56809,9 +56809,9 @@
     <parent_category>Столи</parent_category>
     <shopify_id>fr-24-4</shopify_id>
     <tags/>
-    <available>true</available>
-    <quantity>100</quantity>
-    <instock>100</instock>
+    <available>false</available>
+    <quantity>0</quantity>
+    <instock>0</instock>
     <barcode/>
     <meta_title>Стіл обідній Амарі T-330 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Стіл обідній Амарі T-330 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -63223,7 +63223,7 @@
     <sku>10004-80-200</sku>
     <handle>comefor-matrats-ekonom-duet-lait</handle>
     <name>Матрац Економ Дует Лайт</name>
-    <variant_price>1440.00</variant_price>
+    <variant_price>1319.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Безпружинні матраци</product_type>
     <category>Безпружинні матраци</category>
@@ -112212,7 +112212,7 @@
     <sku>10063</sku>
     <handle>comefor-matrats-relax-chill</handle>
     <name>Матрац RELAX Chill</name>
-    <variant_price>4686.00</variant_price>
+    <variant_price>5635.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -112277,7 +112277,7 @@
     <sku>10063-80-200</sku>
     <handle>comefor-matrats-relax-chill</handle>
     <name>Матрац RELAX Chill</name>
-    <variant_price>4776.00</variant_price>
+    <variant_price>5744.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -112342,7 +112342,7 @@
     <sku>10063-90-190</sku>
     <handle>comefor-matrats-relax-chill</handle>
     <name>Матрац RELAX Chill</name>
-    <variant_price>5329.00</variant_price>
+    <variant_price>6409.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -112407,7 +112407,7 @@
     <sku>10063-90-200</sku>
     <handle>comefor-matrats-relax-chill</handle>
     <name>Матрац RELAX Chill</name>
-    <variant_price>5433.00</variant_price>
+    <variant_price>6534.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -112472,7 +112472,7 @@
     <sku>10063-120-190</sku>
     <handle>comefor-matrats-relax-chill</handle>
     <name>Матрац RELAX Chill</name>
-    <variant_price>7122.00</variant_price>
+    <variant_price>8565.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -112537,7 +112537,7 @@
     <sku>10063-120-200</sku>
     <handle>comefor-matrats-relax-chill</handle>
     <name>Матрац RELAX Chill</name>
-    <variant_price>7259.00</variant_price>
+    <variant_price>8731.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -112602,7 +112602,7 @@
     <sku>10063-140-190</sku>
     <handle>comefor-matrats-relax-chill</handle>
     <name>Матрац RELAX Chill</name>
-    <variant_price>8170.00</variant_price>
+    <variant_price>9826.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -112667,7 +112667,7 @@
     <sku>10063-140-200</sku>
     <handle>comefor-matrats-relax-chill</handle>
     <name>Матрац RELAX Chill</name>
-    <variant_price>8401.00</variant_price>
+    <variant_price>10104.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -112732,7 +112732,7 @@
     <sku>10063-160-190</sku>
     <handle>comefor-matrats-relax-chill</handle>
     <name>Матрац RELAX Chill</name>
-    <variant_price>9223.00</variant_price>
+    <variant_price>11092.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -112797,7 +112797,7 @@
     <sku>10063-160-200</sku>
     <handle>comefor-matrats-relax-chill</handle>
     <name>Матрац RELAX Chill</name>
-    <variant_price>9482.00</variant_price>
+    <variant_price>11404.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -112862,7 +112862,7 @@
     <sku>10063-180-190</sku>
     <handle>comefor-matrats-relax-chill</handle>
     <name>Матрац RELAX Chill</name>
-    <variant_price>10274.00</variant_price>
+    <variant_price>12357.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
@@ -112927,7 +112927,7 @@
     <sku>10063-180-200</sku>
     <handle>comefor-matrats-relax-chill</handle>
     <name>Матрац RELAX Chill</name>
-    <variant_price>10563.00</variant_price>
+    <variant_price>12704.00</variant_price>
     <vendor>Come-For</vendor>
     <product_type>Матраци</product_type>
     <category>Матраци</category>
