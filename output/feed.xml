@@ -36707,9 +36707,9 @@
     <parent_category>Стільці</parent_category>
     <shopify_id>fr-7-9</shopify_id>
     <tags/>
-    <available>false</available>
-    <quantity>0</quantity>
-    <instock>0</instock>
+    <available>true</available>
+    <quantity>100</quantity>
+    <instock>100</instock>
     <barcode/>
     <meta_title>Стілець N-41 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Стілець N-41 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -37082,9 +37082,9 @@
     <parent_category>Стільці</parent_category>
     <shopify_id>fr-7-9</shopify_id>
     <tags/>
-    <available>false</available>
-    <quantity>0</quantity>
-    <instock>0</instock>
+    <available>true</available>
+    <quantity>100</quantity>
+    <instock>100</instock>
     <barcode/>
     <meta_title>Стілець N-41 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Стілець N-41 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -37155,9 +37155,9 @@
     <parent_category>Стільці</parent_category>
     <shopify_id>fr-7-9</shopify_id>
     <tags/>
-    <available>false</available>
-    <quantity>0</quantity>
-    <instock>0</instock>
+    <available>true</available>
+    <quantity>100</quantity>
+    <instock>100</instock>
     <barcode/>
     <meta_title>Стілець N-41 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Стілець N-41 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -37517,154 +37517,6 @@
       <image>https://vetro.com.ua/storage/6819/AAA_5102.jpg</image>
       <image>https://vetro.com.ua/storage/6820/AAA_5105.jpg</image>
       <image>https://vetro.com.ua/storage/6821/AAA_5104.jpg</image>
-    </images>
-  </item>
-  <item>
-    <sku>S-120-black-velvet</sku>
-    <handle>vetro-stilets-s-120</handle>
-    <name>Стілець S-120</name>
-    <variant_price>3120.00</variant_price>
-    <vendor>Vetro</vendor>
-    <product_type>Обідні стільці</product_type>
-    <category>Обідні стільці</category>
-    <parent_category>Стільці</parent_category>
-    <shopify_id>fr-7-9</shopify_id>
-    <tags/>
-    <available>false</available>
-    <quantity>0</quantity>
-    <instock>0</instock>
-    <barcode/>
-    <meta_title>Стілець S-120 | купити в АКОРД МЕБЛІ</meta_title>
-    <meta_description>Стілець S-120 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
-    <meta_keywords/>
-    <alias>vetro-stilets-s-120</alias>
-    <description>&lt;p&gt;Стілець S-120 чорний велюр — це вишуканий і функціональний елемент меблів, який поєднує стиль, комфорт і практичність. Його елегантний чорний колір додає інтер'єру класичної елегантності та універсальності, що дозволяє легко поєднувати стілець з іншими кольорами та стилями декору. Чорний велюр виглядає розкішно, при цьому тканина приємна на дотик, даруючи додатковий комфорт.&lt;/p&gt;&lt;p&gt;Металева основа в стилі «S» не тільки надає стільцю сучасного вигляду, але й гарантує стабільність і міцність. Ручка на спинці додає додаткову зручність, дозволяючи легко переміщати стілець і надаючи йому ще більше функціональності.&lt;/p&gt;</description>
-    <spalne_mistse/>
-    <dovzhyna>44</dovzhyna>
-    <shyryna/>
-    <vysota>100</vysota>
-    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"100 см"}]},{"type":"list-item","children":[{"type":"text","value":"Колір: ","bold":true},{"type":"text","value":"чорний велюр; сірий велюр"}]},{"type":"list-item","children":[{"type":"text","value":"Ширина сидіння: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Глибина сидіння: ","bold":true},{"type":"text","value":"45 см"}]},{"type":"list-item","children":[{"type":"text","value":"Максимальна глибина сидіння: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота до сидіння: ","bold":true},{"type":"text","value":"47 см"}]},{"type":"list-item","children":[{"type":"text","value":"Складання: ","bold":true},{"type":"text","value":"потрібне"}]},{"type":"list-item","children":[{"type":"text","value":"Вага: ","bold":true},{"type":"text","value":"6 кг"}]}]}]}</tab_characteristics>
-    <tab_materials>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Регулярно чистіть пилососом або м'якою щіткою."}]},{"type":"list-item","children":[{"type":"text","value":"Плями прибирайте відразу чистою вологою білою тканиною. Не втирайте пляму."}]},{"type":"list-item","children":[{"type":"text","value":"Для чищення використовуйте м'який мильний розчин. Не застосовуйте розчинники, хлор і абразиви."}]},{"type":"list-item","children":[{"type":"text","value":"Не сушіть феном і не ставте біля батарей та на пряме сонце."}]},{"type":"list-item","children":[{"type":"text","value":"Не сідайте на підлокітники і спинку, дотримуйтесь вказаних навантажень."}]}]}]}</tab_materials>
-    <tab_3d/>
-    <tab_details>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Основа: ","bold":true},{"type":"text","value":"Хромована сталь"}]},{"type":"list-item","children":[{"type":"text","value":"Оббивка: ","bold":true},{"type":"text","value":"Велюр"}]}]}]}</tab_details>
-    <tabletop_shape/>
-    <rozkladnyi/>
-    <legs_addon/>
-    <fabric/>
-    <leg_color/>
-    <frame_color/>
-    <sleep_size/>
-    <mechanism/>
-    <pillows/>
-    <back_fabric/>
-    <mattress_included/>
-    <material/>
-    <modules/>
-    <dimensions/>
-    <tabletop_size/>
-    <height_opt/>
-    <length_opt/>
-    <width_opt/>
-    <corner_side/>
-    <armrests/>
-    <seats/>
-    <tabletop_color/>
-    <boxes/>
-    <storage_niche/>
-    <option1_name>Колір</option1_name>
-    <option1_value>чорний велюр</option1_value>
-    <option2_name/>
-    <option2_value/>
-    <option3_name/>
-    <option3_value/>
-    <variant_image>https://vetro.com.ua/storage/17298/66b4a541182e0_66b4a50c9034c_Stul_S-120_chernyy_velvet_(1).jpg</variant_image>
-    <images>
-      <image>https://vetro.com.ua/storage/17298/66b4a541182e0_66b4a50c9034c_Stul_S-120_chernyy_velvet_(1).jpg</image>
-      <image>https://vetro.com.ua/storage/17298/66b4a541182e0_66b4a50c9034c_Stul_S-120_chernyy_velvet_(1).jpg</image>
-      <image>https://vetro.com.ua/storage/17294/66b4a5131855b_Stul_S-120_chernyy_velvet_(2).jpg</image>
-      <image>https://vetro.com.ua/storage/17295/66b4a51a16c84_Stul_S-120_chernyy_velvet_(3).jpg</image>
-      <image>https://vetro.com.ua/storage/17296/66b4a520aae16_Stul_S-120_chernyy_velvet_(4).jpg</image>
-      <image>https://vetro.com.ua/storage/17297/66b4a527088d8_Stul_S-120_chernyy_velvet_(5).jpg</image>
-      <image>https://vetro.com.ua/storage/6562/Stul_S-120_chernyy_velvet_(6).jpg</image>
-      <image>https://vetro.com.ua/storage/6563/Stul_S-120_chernyy_velvet_(7).jpg</image>
-      <image>https://vetro.com.ua/storage/6564/Stul_S-120_chernyy_velvet_(8).jpg</image>
-      <image>https://vetro.com.ua/storage/6565/Stul_S-120_chernyy_velvet_(9).jpg</image>
-      <image>https://vetro.com.ua/storage/6566/Stul_S-120_chernyy_velvet_(10).jpg</image>
-      <image>https://vetro.com.ua/storage/12480/65815739eeb41_Stol_TML-765_matovyy_belyy_(4)_(1).jpg</image>
-    </images>
-  </item>
-  <item>
-    <sku>S-120-grey-velvet</sku>
-    <handle>vetro-stilets-s-120</handle>
-    <name>Стілець S-120</name>
-    <variant_price>3120.00</variant_price>
-    <vendor>Vetro</vendor>
-    <product_type>Обідні стільці</product_type>
-    <category>Обідні стільці</category>
-    <parent_category>Стільці</parent_category>
-    <shopify_id>fr-7-9</shopify_id>
-    <tags/>
-    <available>true</available>
-    <quantity>100</quantity>
-    <instock>100</instock>
-    <barcode/>
-    <meta_title>Стілець S-120 | купити в АКОРД МЕБЛІ</meta_title>
-    <meta_description>Стілець S-120 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
-    <meta_keywords/>
-    <alias>vetro-stilets-s-120</alias>
-    <description>&lt;p&gt;Стілець S-120 у сірому велюрі поєднує стиль, комфорт і практичність. Його елегантний дизайн, виконаний у нейтральному сірому кольорі, дозволяє гармонійно вписуватися в різноманітні інтер'єри — від сучасних до класичних. М'яка велюрова оббивка не лише виглядає розкішно, але й дарує приємні тактильні відчуття, додаючи приміщенню затишку.&lt;/p&gt;&lt;p&gt;Особливістю цієї моделі є зручна ручка, розташована зверху сидіння. Вона забезпечує додатковий комфорт, дозволяючи легше переміщати стілець . Ергономічне сидіння з плавним переходом у спинку надає підтримку та комфорт, навіть при тривалому використанні.&lt;/p&gt;</description>
-    <spalne_mistse/>
-    <dovzhyna>44</dovzhyna>
-    <shyryna/>
-    <vysota>100</vysota>
-    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"100 см"}]},{"type":"list-item","children":[{"type":"text","value":"Колір: ","bold":true},{"type":"text","value":"чорний велюр; сірий велюр"}]},{"type":"list-item","children":[{"type":"text","value":"Ширина сидіння: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Глибина сидіння: ","bold":true},{"type":"text","value":"45 см"}]},{"type":"list-item","children":[{"type":"text","value":"Максимальна глибина сидіння: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота до сидіння: ","bold":true},{"type":"text","value":"47 см"}]},{"type":"list-item","children":[{"type":"text","value":"Складання: ","bold":true},{"type":"text","value":"потрібне"}]},{"type":"list-item","children":[{"type":"text","value":"Вага: ","bold":true},{"type":"text","value":"6 кг"}]}]}]}</tab_characteristics>
-    <tab_materials>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Регулярно чистіть пилососом або м'якою щіткою."}]},{"type":"list-item","children":[{"type":"text","value":"Плями прибирайте відразу чистою вологою білою тканиною. Не втирайте пляму."}]},{"type":"list-item","children":[{"type":"text","value":"Для чищення використовуйте м'який мильний розчин. Не застосовуйте розчинники, хлор і абразиви."}]},{"type":"list-item","children":[{"type":"text","value":"Не сушіть феном і не ставте біля батарей та на пряме сонце."}]},{"type":"list-item","children":[{"type":"text","value":"Не сідайте на підлокітники і спинку, дотримуйтесь вказаних навантажень."}]}]}]}</tab_materials>
-    <tab_3d/>
-    <tab_details>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Основа: ","bold":true},{"type":"text","value":"Хромована сталь"}]},{"type":"list-item","children":[{"type":"text","value":"Оббивка: ","bold":true},{"type":"text","value":"Велюр"}]}]}]}</tab_details>
-    <tabletop_shape/>
-    <rozkladnyi/>
-    <legs_addon/>
-    <fabric/>
-    <leg_color/>
-    <frame_color/>
-    <sleep_size/>
-    <mechanism/>
-    <pillows/>
-    <back_fabric/>
-    <mattress_included/>
-    <material/>
-    <modules/>
-    <dimensions/>
-    <tabletop_size/>
-    <height_opt/>
-    <length_opt/>
-    <width_opt/>
-    <corner_side/>
-    <armrests/>
-    <seats/>
-    <tabletop_color/>
-    <boxes/>
-    <storage_niche/>
-    <option1_name>Колір</option1_name>
-    <option1_value>сірий велюр</option1_value>
-    <option2_name/>
-    <option2_value/>
-    <option3_name/>
-    <option3_value/>
-    <variant_image>https://vetro.com.ua/storage/17292/66b4a4d59de2f_66b4a4c1b9a90_66b4a3d88c5f5_Stul_S-120_seryy_velvet_(1).jpg</variant_image>
-    <images>
-      <image>https://vetro.com.ua/storage/17292/66b4a4d59de2f_66b4a4c1b9a90_66b4a3d88c5f5_Stul_S-120_seryy_velvet_(1).jpg</image>
-      <image>https://vetro.com.ua/storage/17292/66b4a4d59de2f_66b4a4c1b9a90_66b4a3d88c5f5_Stul_S-120_seryy_velvet_(1).jpg</image>
-      <image>https://vetro.com.ua/storage/17287/66b4a3e3a6bab_Stul_S-120_seryy_velvet_(2).jpg</image>
-      <image>https://vetro.com.ua/storage/17288/66b4a3efc0cf6_Stul_S-120_seryy_velvet_(3).jpg</image>
-      <image>https://vetro.com.ua/storage/17289/66b4a3f912be4_Stul_S-120_seryy_velvet_(4).jpg</image>
-      <image>https://vetro.com.ua/storage/17290/66b4a400e8e18_Stul_S-120_seryy_velvet_(5).jpg</image>
-      <image>https://vetro.com.ua/storage/8861/Stul_S-120_seryy_velvet_(6).jpg</image>
-      <image>https://vetro.com.ua/storage/8862/Stul_S-120_seryy_velvet_(7).jpg</image>
-      <image>https://vetro.com.ua/storage/8863/Stul_S-120_seryy_velvet_(8).jpg</image>
-      <image>https://vetro.com.ua/storage/8864/Stul_S-120_seryy_velvet_(9).jpg</image>
-      <image>https://vetro.com.ua/storage/8865/Stul_S-120_seryy_velvet_(10).jpg</image>
-      <image>https://vetro.com.ua/storage/12534/6581634f8ed9f_64f3b13bbad7a_AAA_0954.jpg</image>
     </images>
   </item>
   <item>
@@ -38425,9 +38277,9 @@
     <parent_category>Столи</parent_category>
     <shopify_id>fr-24-4</shopify_id>
     <tags/>
-    <available>false</available>
-    <quantity>0</quantity>
-    <instock>0</instock>
+    <available>true</available>
+    <quantity>100</quantity>
+    <instock>100</instock>
     <barcode/>
     <meta_title>Керамічний стіл TM-76 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Керамічний стіл TM-76 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -38653,9 +38505,9 @@
     <parent_category>Столи</parent_category>
     <shopify_id>fr-24-4</shopify_id>
     <tags/>
-    <available>false</available>
-    <quantity>0</quantity>
-    <instock>0</instock>
+    <available>true</available>
+    <quantity>100</quantity>
+    <instock>100</instock>
     <barcode/>
     <meta_title>Керамічний стіл TM-76 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Керамічний стіл TM-76 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -39321,6 +39173,80 @@
       <image>https://vetro.com.ua/storage/21599/676ad1abdb1f8_676ad0a365461_John（Rebecca-Grey）（120+30+30）-(3).jpg</image>
       <image>https://vetro.com.ua/storage/21600/676ad1b6557d8_676ad1193d13a_John（Rebecca-Grey）（120+30+30）-(2).jpg</image>
       <image>https://vetro.com.ua/storage/17954/66be08417acb9_keramicheskiy-stol-tm-88-1-rebekka-grey-chernyy7.jpg</image>
+    </images>
+  </item>
+  <item>
+    <sku>S-120-grey-velvet</sku>
+    <handle>vetro-stilets-s-120</handle>
+    <name>Стілець S-120</name>
+    <variant_price>3120.00</variant_price>
+    <vendor>Vetro</vendor>
+    <product_type>Обідні стільці</product_type>
+    <category>Обідні стільці</category>
+    <parent_category>Стільці</parent_category>
+    <shopify_id>fr-7-9</shopify_id>
+    <tags/>
+    <available>true</available>
+    <quantity>100</quantity>
+    <instock>100</instock>
+    <barcode/>
+    <meta_title>Стілець S-120 | купити в АКОРД МЕБЛІ</meta_title>
+    <meta_description>Стілець S-120 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
+    <meta_keywords/>
+    <alias>vetro-stilets-s-120</alias>
+    <description>&lt;p&gt;Стілець S-120 у сірому велюрі поєднує стиль, комфорт і практичність. Його елегантний дизайн, виконаний у нейтральному сірому кольорі, дозволяє гармонійно вписуватися в різноманітні інтер'єри — від сучасних до класичних. М'яка велюрова оббивка не лише виглядає розкішно, але й дарує приємні тактильні відчуття, додаючи приміщенню затишку.&lt;/p&gt;&lt;p&gt;Особливістю цієї моделі є зручна ручка, розташована зверху сидіння. Вона забезпечує додатковий комфорт, дозволяючи легше переміщати стілець . Ергономічне сидіння з плавним переходом у спинку надає підтримку та комфорт, навіть при тривалому використанні.&lt;/p&gt;</description>
+    <spalne_mistse/>
+    <dovzhyna>44</dovzhyna>
+    <shyryna/>
+    <vysota>100</vysota>
+    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"100 см"}]},{"type":"list-item","children":[{"type":"text","value":"Колір: ","bold":true},{"type":"text","value":"сірий велюр"}]},{"type":"list-item","children":[{"type":"text","value":"Ширина сидіння: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Глибина сидіння: ","bold":true},{"type":"text","value":"45 см"}]},{"type":"list-item","children":[{"type":"text","value":"Максимальна глибина сидіння: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота до сидіння: ","bold":true},{"type":"text","value":"47 см"}]},{"type":"list-item","children":[{"type":"text","value":"Складання: ","bold":true},{"type":"text","value":"потрібне"}]},{"type":"list-item","children":[{"type":"text","value":"Вага: ","bold":true},{"type":"text","value":"6 кг"}]}]}]}</tab_characteristics>
+    <tab_materials>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Регулярно чистіть пилососом або м'якою щіткою."}]},{"type":"list-item","children":[{"type":"text","value":"Плями прибирайте відразу чистою вологою білою тканиною. Не втирайте пляму."}]},{"type":"list-item","children":[{"type":"text","value":"Для чищення використовуйте м'який мильний розчин. Не застосовуйте розчинники, хлор і абразиви."}]},{"type":"list-item","children":[{"type":"text","value":"Не сушіть феном і не ставте біля батарей та на пряме сонце."}]},{"type":"list-item","children":[{"type":"text","value":"Не сідайте на підлокітники і спинку, дотримуйтесь вказаних навантажень."}]}]}]}</tab_materials>
+    <tab_3d/>
+    <tab_details>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Основа: ","bold":true},{"type":"text","value":"Хромована сталь"}]},{"type":"list-item","children":[{"type":"text","value":"Оббивка: ","bold":true},{"type":"text","value":"Велюр"}]}]}]}</tab_details>
+    <tabletop_shape/>
+    <rozkladnyi/>
+    <legs_addon/>
+    <fabric/>
+    <leg_color/>
+    <frame_color/>
+    <sleep_size/>
+    <mechanism/>
+    <pillows/>
+    <back_fabric/>
+    <mattress_included/>
+    <material/>
+    <modules/>
+    <dimensions/>
+    <tabletop_size/>
+    <height_opt/>
+    <length_opt/>
+    <width_opt/>
+    <corner_side/>
+    <armrests/>
+    <seats/>
+    <tabletop_color/>
+    <boxes/>
+    <storage_niche/>
+    <option1_name>Колір</option1_name>
+    <option1_value>сірий велюр</option1_value>
+    <option2_name/>
+    <option2_value/>
+    <option3_name/>
+    <option3_value/>
+    <variant_image/>
+    <images>
+      <image>https://vetro.com.ua/storage/17292/66b4a4d59de2f_66b4a4c1b9a90_66b4a3d88c5f5_Stul_S-120_seryy_velvet_(1).jpg</image>
+      <image>https://vetro.com.ua/storage/17292/66b4a4d59de2f_66b4a4c1b9a90_66b4a3d88c5f5_Stul_S-120_seryy_velvet_(1).jpg</image>
+      <image>https://vetro.com.ua/storage/17287/66b4a3e3a6bab_Stul_S-120_seryy_velvet_(2).jpg</image>
+      <image>https://vetro.com.ua/storage/17288/66b4a3efc0cf6_Stul_S-120_seryy_velvet_(3).jpg</image>
+      <image>https://vetro.com.ua/storage/17289/66b4a3f912be4_Stul_S-120_seryy_velvet_(4).jpg</image>
+      <image>https://vetro.com.ua/storage/17290/66b4a400e8e18_Stul_S-120_seryy_velvet_(5).jpg</image>
+      <image>https://vetro.com.ua/storage/8861/Stul_S-120_seryy_velvet_(6).jpg</image>
+      <image>https://vetro.com.ua/storage/8862/Stul_S-120_seryy_velvet_(7).jpg</image>
+      <image>https://vetro.com.ua/storage/8863/Stul_S-120_seryy_velvet_(8).jpg</image>
+      <image>https://vetro.com.ua/storage/8864/Stul_S-120_seryy_velvet_(9).jpg</image>
+      <image>https://vetro.com.ua/storage/8865/Stul_S-120_seryy_velvet_(10).jpg</image>
+      <image>https://vetro.com.ua/storage/12534/6581634f8ed9f_64f3b13bbad7a_AAA_0954.jpg</image>
     </images>
   </item>
   <item>
@@ -41286,9 +41212,9 @@
     <parent_category>Столи</parent_category>
     <shopify_id>fr-24-4</shopify_id>
     <tags>Круглі столи</tags>
-    <available>true</available>
-    <quantity>100</quantity>
-    <instock>100</instock>
+    <available>false</available>
+    <quantity>0</quantity>
+    <instock>0</instock>
     <barcode/>
     <meta_title>Стіл обідній T-325 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Стіл обідній T-325 від Vetro — купуйте в АКОРД МЕБЛІ. Стільниця виконана з матової кераміки кольору Каса Вайт, що імітує натуральний білий мармур.</meta_description>
@@ -41807,9 +41733,9 @@
     <parent_category>Столи</parent_category>
     <shopify_id>fr-24-4</shopify_id>
     <tags/>
-    <available>true</available>
-    <quantity>100</quantity>
-    <instock>100</instock>
+    <available>false</available>
+    <quantity>0</quantity>
+    <instock>0</instock>
     <barcode/>
     <meta_title>Керамічний стіл TM-80 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Керамічний стіл TM-80 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -43205,9 +43131,9 @@
     <parent_category>Стільці</parent_category>
     <shopify_id>fr-7-12</shopify_id>
     <tags/>
-    <available>false</available>
-    <quantity>0</quantity>
-    <instock>0</instock>
+    <available>true</available>
+    <quantity>100</quantity>
+    <instock>100</instock>
     <barcode/>
     <meta_title>Напівбарний стілець B-300 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Напівбарний стілець B-300 від Vetro — купуйте в АКОРД МЕБЛІ. Білий пісок - це нейтральний і природний відтінок, який надає стільцю легкості та свіжості.</meta_description>
@@ -45404,9 +45330,9 @@
     <parent_category>Стільці</parent_category>
     <shopify_id>fr-7-9</shopify_id>
     <tags>Обідні крісла</tags>
-    <available>true</available>
-    <quantity>100</quantity>
-    <instock>100</instock>
+    <available>false</available>
+    <quantity>0</quantity>
+    <instock>0</instock>
     <barcode/>
     <meta_title>Стілець M-220 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Стілець M-220 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -45984,9 +45910,9 @@
     <parent_category>Столи</parent_category>
     <shopify_id>fr-24-4</shopify_id>
     <tags>Круглі столи</tags>
-    <available>false</available>
-    <quantity>0</quantity>
-    <instock>0</instock>
+    <available>true</available>
+    <quantity>100</quantity>
+    <instock>100</instock>
     <barcode/>
     <meta_title>Керамічний стіл Квінто TM-300 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Керамічний стіл Квінто TM-300 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -50835,7 +50761,7 @@
     <dovzhyna>58</dovzhyna>
     <shyryna/>
     <vysota>83</vysota>
-    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"58 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"83 см"}]},{"type":"list-item","children":[{"type":"text","value":"Колір: ","bold":true},{"type":"text","value":"сивий + білий; антрацит + чорний"}]},{"type":"list-item","children":[{"type":"text","value":"Ширина сидіння: ","bold":true},{"type":"text","value":"58 см"}]},{"type":"list-item","children":[{"type":"text","value":"Глибина сидіння: ","bold":true},{"type":"text","value":"51 см"}]},{"type":"list-item","children":[{"type":"text","value":"Максимальна глибина сидіння: ","bold":true},{"type":"text","value":"63,5 см"}]},{"type":"list-item","children":[{"type":"text","value":"Особливості: ","bold":true},{"type":"text","value":"обертові на 360° з автоповоротом"}]},{"type":"list-item","children":[{"type":"text","value":"Складання: ","bold":true},{"type":"text","value":"потрібне"}]},{"type":"list-item","children":[{"type":"text","value":"Вага: ","bold":true},{"type":"text","value":"11,5 кг"}]}]}]}</tab_characteristics>
+    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"58 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"83 см"}]},{"type":"list-item","children":[{"type":"text","value":"Колір: ","bold":true},{"type":"text","value":"сивий + білий"}]},{"type":"list-item","children":[{"type":"text","value":"Ширина сидіння: ","bold":true},{"type":"text","value":"58 см"}]},{"type":"list-item","children":[{"type":"text","value":"Глибина сидіння: ","bold":true},{"type":"text","value":"51 см"}]},{"type":"list-item","children":[{"type":"text","value":"Максимальна глибина сидіння: ","bold":true},{"type":"text","value":"63,5 см"}]},{"type":"list-item","children":[{"type":"text","value":"Особливості: ","bold":true},{"type":"text","value":"обертові на 360° з автоповоротом"}]},{"type":"list-item","children":[{"type":"text","value":"Складання: ","bold":true},{"type":"text","value":"потрібне"}]},{"type":"list-item","children":[{"type":"text","value":"Вага: ","bold":true},{"type":"text","value":"11,5 кг"}]}]}]}</tab_characteristics>
     <tab_materials>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Протирайте м'якою злегка вологою тканиною, потім сухою."}]},{"type":"list-item","children":[{"type":"text","value":"Не використовуйте абразивні засоби, розчинники й гарячі предмети без підставки."}]},{"type":"list-item","children":[{"type":"text","value":"Не залишайте на поверхні воду, вона шкодить дереву."}]},{"type":"list-item","children":[{"type":"text","value":"Тримайте меблі подалі від батарей і прямого сонця, вологість у приміщенні 40–60%."}]}]}]}</tab_materials>
     <tab_3d/>
     <tab_details>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Основа: ","bold":true},{"type":"text","value":"Фарбований метал"}]},{"type":"list-item","children":[{"type":"text","value":"Оббивка: ","bold":true},{"type":"text","value":"Букле"}]}]}]}</tab_details>
@@ -50869,7 +50795,7 @@
     <option2_value/>
     <option3_name/>
     <option3_value/>
-    <variant_image>https://vetro.com.ua/storage/29733/690c602c20419_690c6014c2ed0_stilec-povorotniy-r-185-siviy-biliy1.JPG</variant_image>
+    <variant_image/>
     <images>
       <image>https://vetro.com.ua/storage/29733/690c602c20419_690c6014c2ed0_stilec-povorotniy-r-185-siviy-biliy1.JPG</image>
       <image>https://vetro.com.ua/storage/29733/690c602c20419_690c6014c2ed0_stilec-povorotniy-r-185-siviy-biliy1.JPG</image>
@@ -50886,84 +50812,6 @@
       <image>https://vetro.com.ua/storage/29050/6900ca0f13ca1_stil-lunario-tml-1321-lafayet-ayvori18.JPG</image>
       <image>https://vetro.com.ua/storage/29049/6900ca0f0f37b_stil-lunario-tml-1321-lafayet-ayvori17.JPG</image>
       <image>https://vetro.com.ua/storage/30421/698c2d3945aaa_R-185_grey-(1).glb</image>
-    </images>
-  </item>
-  <item>
-    <sku>R-185-dark-grey-boucle/black</sku>
-    <handle>vetro-stilets-povorotnyi-r-185</handle>
-    <name>Стілець поворотний R-185</name>
-    <variant_price>8112.00</variant_price>
-    <vendor>Vetro</vendor>
-    <product_type>Обідні стільці</product_type>
-    <category>Обідні стільці</category>
-    <parent_category>Стільці</parent_category>
-    <shopify_id>fr-7-9</shopify_id>
-    <tags/>
-    <available>false</available>
-    <quantity>0</quantity>
-    <instock>0</instock>
-    <barcode/>
-    <meta_title>Стілець поворотний R-185 | купити в АКОРД МЕБЛІ</meta_title>
-    <meta_description>Стілець поворотний R-185 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
-    <meta_keywords/>
-    <alias>vetro-stilets-povorotnyi-r-185</alias>
-    <description>&lt;p&gt;Поворотний стілець &lt;strong&gt;R-185 антрацит + чорний&lt;/strong&gt; — це стильне та зручне рішення для сучасного інтер’єру, яке поєднує ергономіку та витончену естетику. Оббивка з м’якого букле у глибокому відтінку антрацит додає простору солідності й створює відчуття затишку. Тканина приємна на дотик, відзначається зносостійкістю та простотою у догляді, тому стілець стане практичним вибором для щоденного використання.&lt;/p&gt;&lt;p&gt;Його головна особливість — поворотний механізм на 360° з автоповоротом, що забезпечує максимальну свободу руху та комфорт у будь-якій ситуації. Металева основа в чорному кольорі підкреслює сучасний характер моделі, надає їй надійності та елегантного вигляду.&lt;/p&gt;&lt;p&gt;Цей стілець чудово підійде для вітальні, робочого кабінету чи обідньої зони, органічно вписуючись у різні стилі — від мінімалізму до сучасної класики.&lt;/p&gt;</description>
-    <spalne_mistse/>
-    <dovzhyna>58</dovzhyna>
-    <shyryna/>
-    <vysota>83</vysota>
-    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"58 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"83 см"}]},{"type":"list-item","children":[{"type":"text","value":"Колір: ","bold":true},{"type":"text","value":"сивий + білий; антрацит + чорний"}]},{"type":"list-item","children":[{"type":"text","value":"Ширина сидіння: ","bold":true},{"type":"text","value":"58 см"}]},{"type":"list-item","children":[{"type":"text","value":"Глибина сидіння: ","bold":true},{"type":"text","value":"51 см"}]},{"type":"list-item","children":[{"type":"text","value":"Максимальна глибина сидіння: ","bold":true},{"type":"text","value":"63,5 см"}]},{"type":"list-item","children":[{"type":"text","value":"Особливості: ","bold":true},{"type":"text","value":"обертові на 360° з автоповоротом"}]},{"type":"list-item","children":[{"type":"text","value":"Складання: ","bold":true},{"type":"text","value":"потрібне"}]},{"type":"list-item","children":[{"type":"text","value":"Вага: ","bold":true},{"type":"text","value":"11,5 кг"}]}]}]}</tab_characteristics>
-    <tab_materials>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Протирайте м'якою злегка вологою тканиною, потім сухою."}]},{"type":"list-item","children":[{"type":"text","value":"Не використовуйте абразивні засоби, розчинники й гарячі предмети без підставки."}]},{"type":"list-item","children":[{"type":"text","value":"Не залишайте на поверхні воду, вона шкодить дереву."}]},{"type":"list-item","children":[{"type":"text","value":"Тримайте меблі подалі від батарей і прямого сонця, вологість у приміщенні 40–60%."}]}]}]}</tab_materials>
-    <tab_3d/>
-    <tab_details>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Основа: ","bold":true},{"type":"text","value":"Фарбований метал"}]},{"type":"list-item","children":[{"type":"text","value":"Оббивка: ","bold":true},{"type":"text","value":"Букле"}]}]}]}</tab_details>
-    <tabletop_shape/>
-    <rozkladnyi/>
-    <legs_addon/>
-    <fabric/>
-    <leg_color/>
-    <frame_color/>
-    <sleep_size/>
-    <mechanism/>
-    <pillows/>
-    <back_fabric/>
-    <mattress_included/>
-    <material/>
-    <modules/>
-    <dimensions/>
-    <tabletop_size/>
-    <height_opt/>
-    <length_opt/>
-    <width_opt/>
-    <corner_side/>
-    <armrests/>
-    <seats/>
-    <tabletop_color/>
-    <boxes/>
-    <storage_niche/>
-    <option1_name>Колір</option1_name>
-    <option1_value>антрацит + чорний</option1_value>
-    <option2_name/>
-    <option2_value/>
-    <option3_name/>
-    <option3_value/>
-    <variant_image>https://vetro.com.ua/storage/29710/690c567d302aa_690c566d1ed6a_stilec-povorotniy-r-185-antracit-chorniy1.JPG</variant_image>
-    <images>
-      <image>https://vetro.com.ua/storage/29710/690c567d302aa_690c566d1ed6a_stilec-povorotniy-r-185-antracit-chorniy1.JPG</image>
-      <image>https://vetro.com.ua/storage/29710/690c567d302aa_690c566d1ed6a_stilec-povorotniy-r-185-antracit-chorniy1.JPG</image>
-      <image>https://vetro.com.ua/storage/29711/690c569346f09_690c556206902_stilec-povorotniy-r-185-antracit-chorniy2.JPG</image>
-      <image>https://vetro.com.ua/storage/29712/690c569c4f773_690c55626ad0a_stilec-povorotniy-r-185-antracit-chorniy3.JPG</image>
-      <image>https://vetro.com.ua/storage/29713/690c56a640435_690c55626d53b_stilec-povorotniy-r-185-antracit-chorniy4.JPG</image>
-      <image>https://vetro.com.ua/storage/29714/690c56b54461e_690c55630aa84_stilec-povorotniy-r-185-antracit-chorniy5.JPG</image>
-      <image>https://vetro.com.ua/storage/29716/690c572d17fbd_690c56e9e38a0_stilec-povorotniy-r-185-antracit-chorniy9.JPG</image>
-      <image>https://vetro.com.ua/storage/29701/690c5563ad8b5_stilec-povorotniy-r-185-antracit-chorniy8.JPG</image>
-      <image>https://vetro.com.ua/storage/29700/690c55636c749_stilec-povorotniy-r-185-antracit-chorniy7.JPG</image>
-      <image>https://vetro.com.ua/storage/29699/690c5563263d4_stilec-povorotniy-r-185-antracit-chorniy6.JPG</image>
-      <image>https://vetro.com.ua/storage/28309/68ed3e66cfc76_68e8e5c4408ab_68e8e44698579_stil-beatriche-tml-994-nero-zebrano-korichneviy12.jpg</image>
-      <image>https://vetro.com.ua/storage/28308/68ed3e669c11f_68e8e5d85823e_68e8e44761cf0_stil-beatriche-tml-994-nero-zebrano-korichneviy13.jpg</image>
-      <image>https://vetro.com.ua/storage/28307/68ed3e666a721_68e8e5f4d7c36_68e8e44691f5d_stil-beatriche-tml-994-nero-zebrano-korichneviy11.jpg</image>
-      <image>https://vetro.com.ua/storage/28306/68ed3e6618be2_68e8e60aece3e_68e8e4459c59a_stil-beatriche-tml-994-nero-zebrano-korichneviy10.jpg</image>
-      <image>https://vetro.com.ua/storage/28305/68ed3e6605793_68e8e417d9e7b_stil-beatriche-tml-994-nero-zebrano-korichneviy8.jpg</image>
-      <image>https://vetro.com.ua/storage/30422/698c2d7cd70fa_R-185_black-(3).glb</image>
     </images>
   </item>
   <item>
@@ -52566,9 +52414,9 @@
     <parent_category>Столи</parent_category>
     <shopify_id>fr-24-4</shopify_id>
     <tags/>
-    <available>false</available>
-    <quantity>0</quantity>
-    <instock>0</instock>
+    <available>true</available>
+    <quantity>100</quantity>
+    <instock>100</instock>
     <barcode/>
     <meta_title>Керамічний стіл TM-126-1 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Керамічний стіл TM-126-1 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -52613,11 +52461,11 @@
     <option2_value/>
     <option3_name/>
     <option3_value/>
-    <variant_image>https://vetro.com.ua/storage/29636/690b0a1acfd60_690b09fdaaba2_stil-tm-126-1-krema-sabbiya-kapuchino7.JPG</variant_image>
+    <variant_image>https://vetro.com.ua/storage/34138/6b24099a048f5_6b24096fd1e53_tm-126-1-krema-sabbiya-kapuchino5.JPG</variant_image>
     <images>
-      <image>https://vetro.com.ua/storage/29636/690b0a1acfd60_690b09fdaaba2_stil-tm-126-1-krema-sabbiya-kapuchino7.JPG</image>
-      <image>https://vetro.com.ua/storage/29636/690b0a1acfd60_690b09fdaaba2_stil-tm-126-1-krema-sabbiya-kapuchino7.JPG</image>
-      <image>https://vetro.com.ua/storage/29610/690b0113571c0_stil-tm-126-1-krema-sabbiya-kapuchino1.JPG</image>
+      <image>https://vetro.com.ua/storage/34138/6b24099a048f5_6b24096fd1e53_tm-126-1-krema-sabbiya-kapuchino5.JPG</image>
+      <image>https://vetro.com.ua/storage/34138/6b24099a048f5_6b24096fd1e53_tm-126-1-krema-sabbiya-kapuchino5.JPG</image>
+      <image>https://vetro.com.ua/storage/34136/6b24096fcd073_tm-126-1-krema-sabbiya-kapuchino4.JPG</image>
       <image>https://vetro.com.ua/storage/29604/690afe98ab89b_690afdf762712_stil-tm-126-1-krema-sabbiya-kapuchino6.JPG</image>
       <image>https://vetro.com.ua/storage/29605/690afea1a14f1_690afdf6f29ea_stil-tm-126-1-krema-sabbiya-kapuchino5.JPG</image>
       <image>https://vetro.com.ua/storage/29606/690afea8b3789_690afdf6eae8c_stil-tm-126-1-krema-sabbiya-kapuchino4.JPG</image>
@@ -55309,9 +55157,12 @@
     <option2_value/>
     <option3_name/>
     <option3_value/>
-    <variant_image>https://vetro.com.ua/storage/31476/6a0c154f83a14_6a0c1507dc3ea_pino-tml-1200-2-grey-emperador-kapuchino1.JPG</variant_image>
+    <variant_image>https://vetro.com.ua/storage/34130/6b23a4a4e2b4d_6b23a48e4f8de_tml-1200-2-grey-emperador-kapuchino7.JPG</variant_image>
     <images>
-      <image>https://vetro.com.ua/storage/31476/6a0c154f83a14_6a0c1507dc3ea_pino-tml-1200-2-grey-emperador-kapuchino1.JPG</image>
+      <image>https://vetro.com.ua/storage/34130/6b23a4a4e2b4d_6b23a48e4f8de_tml-1200-2-grey-emperador-kapuchino7.JPG</image>
+      <image>https://vetro.com.ua/storage/34130/6b23a4a4e2b4d_6b23a48e4f8de_tml-1200-2-grey-emperador-kapuchino7.JPG</image>
+      <image>https://vetro.com.ua/storage/34131/6b23a512d81bf_tml-1200-2-grey-emperador-kapuchino8.JPG</image>
+      <image>https://vetro.com.ua/storage/34129/6b23a48e40247_tml-1200-2-grey-emperador-kapuchino6.JPG</image>
       <image>https://vetro.com.ua/storage/31476/6a0c154f83a14_6a0c1507dc3ea_pino-tml-1200-2-grey-emperador-kapuchino1.JPG</image>
       <image>https://vetro.com.ua/storage/31477/6a0c156c8d49c_6a0c1508d93a9_pino-tml-1200-2-grey-emperador-kapuchino4.JPG</image>
       <image>https://vetro.com.ua/storage/31478/6a0c15749f797_6a0c1508d8a76_pino-tml-1200-2-grey-emperador-kapuchino3.JPG</image>
@@ -55330,9 +55181,9 @@
     <parent_category>Столи</parent_category>
     <shopify_id>fr-24-4</shopify_id>
     <tags/>
-    <available>true</available>
-    <quantity>100</quantity>
-    <instock>100</instock>
+    <available>false</available>
+    <quantity>0</quantity>
+    <instock>0</instock>
     <barcode/>
     <meta_title>Керамічний стіл Піно TML-1200-2 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Керамічний стіл Піно TML-1200-2 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -55377,9 +55228,11 @@
     <option2_value/>
     <option3_name/>
     <option3_value/>
-    <variant_image>https://vetro.com.ua/storage/31499/6a0c2866a8ce8_6a0c284ae89d6_pino-tml-1200-2-kalakatta-gold-chorniy1.JPG</variant_image>
+    <variant_image>https://vetro.com.ua/storage/34128/6b23a0fd81cfb_6b23a0de0f8c8_tml-1200-2-kalakatta-gold-chorniy7.JPG</variant_image>
     <images>
-      <image>https://vetro.com.ua/storage/31499/6a0c2866a8ce8_6a0c284ae89d6_pino-tml-1200-2-kalakatta-gold-chorniy1.JPG</image>
+      <image>https://vetro.com.ua/storage/34128/6b23a0fd81cfb_6b23a0de0f8c8_tml-1200-2-kalakatta-gold-chorniy7.JPG</image>
+      <image>https://vetro.com.ua/storage/34128/6b23a0fd81cfb_6b23a0de0f8c8_tml-1200-2-kalakatta-gold-chorniy7.JPG</image>
+      <image>https://vetro.com.ua/storage/34127/6b23a0de05b8b_tml-1200-2-kalakatta-gold-chorniy6.JPG</image>
       <image>https://vetro.com.ua/storage/31499/6a0c2866a8ce8_6a0c284ae89d6_pino-tml-1200-2-kalakatta-gold-chorniy1.JPG</image>
       <image>https://vetro.com.ua/storage/31495/6a0c192279091_6a0c18c660844_pino-tml-1200-2-kalakatta-gold-chorniy4.JPG</image>
       <image>https://vetro.com.ua/storage/31496/6a0c192b6254f_6a0c18c664642_pino-tml-1200-2-kalakatta-gold-chorniy3.JPG</image>
@@ -57296,7 +57149,10 @@
     <option3_value/>
     <variant_image/>
     <images>
-      <image>https://vetro.com.ua/storage/32799/6ab29e982919d_6ab29e7ef3a3a_6ab0d6788d029_6ab0d625627cf_stil-versano-tml-1351-aliveri-grey-korichneviy3.jpg</image>
+      <image>https://vetro.com.ua/storage/34135/6b23e856e1906_6b23e7f87a951_tml-1351-aliveri-grey-korichneviy6.JPG</image>
+      <image>https://vetro.com.ua/storage/34135/6b23e856e1906_6b23e7f87a951_tml-1351-aliveri-grey-korichneviy6.JPG</image>
+      <image>https://vetro.com.ua/storage/34133/6b23e7f820663_tml-1351-aliveri-grey-korichneviy5.JPG</image>
+      <image>https://vetro.com.ua/storage/34132/6b23e7f82673c_tml-1351-aliveri-grey-korichneviy4.JPG</image>
       <image>https://vetro.com.ua/storage/32799/6ab29e982919d_6ab29e7ef3a3a_6ab0d6788d029_6ab0d625627cf_stil-versano-tml-1351-aliveri-grey-korichneviy3.jpg</image>
       <image>https://vetro.com.ua/storage/32776/6ab0d83c78495_6ab0d6262e569_stil-versano-tml-1351-aliveri-grey-korichneviy1.jpg</image>
       <image>https://vetro.com.ua/storage/32777/6ab0d93b9dfe4_6ab0d8ba6c6e8_stil-versano-tml-1351-aliveri-grey-korichneviy2.jpg</image>
@@ -57845,9 +57701,9 @@
     <parent_category>Столи</parent_category>
     <shopify_id>fr-24-4</shopify_id>
     <tags/>
-    <available>true</available>
-    <quantity>100</quantity>
-    <instock>100</instock>
+    <available>false</available>
+    <quantity>0</quantity>
+    <instock>0</instock>
     <barcode/>
     <meta_title>Керамічний стіл Кроссо TML-1201 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Керамічний стіл Кроссо TML-1201 від Vetro — купуйте в АКОРД МЕБЛІ. Кроссо TML-1201 — стіл, навколо якого легко зібрати всіх. Доставка по Україні.</meta_description>
