@@ -35094,9 +35094,9 @@
     <parent_category>Стільці</parent_category>
     <shopify_id>fr-7-9</shopify_id>
     <tags/>
-    <available>false</available>
-    <quantity>0</quantity>
-    <instock>0</instock>
+    <available>true</available>
+    <quantity>100</quantity>
+    <instock>100</instock>
     <barcode/>
     <meta_title>Стілець N-66-2 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Стілець N-66-2 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -35167,9 +35167,9 @@
     <parent_category>Стільці</parent_category>
     <shopify_id>fr-7-9</shopify_id>
     <tags/>
-    <available>false</available>
-    <quantity>0</quantity>
-    <instock>0</instock>
+    <available>true</available>
+    <quantity>100</quantity>
+    <instock>100</instock>
     <barcode/>
     <meta_title>Стілець N-66-2 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Стілець N-66-2 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -35967,9 +35967,9 @@
     <parent_category>Стільці</parent_category>
     <shopify_id>fr-7-9</shopify_id>
     <tags>Обідні крісла</tags>
-    <available>false</available>
-    <quantity>0</quantity>
-    <instock>0</instock>
+    <available>true</available>
+    <quantity>100</quantity>
+    <instock>100</instock>
     <barcode/>
     <meta_title>Стілець поворотний R-63 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Стілець поворотний R-63 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -36040,9 +36040,9 @@
     <parent_category>Стільці</parent_category>
     <shopify_id>fr-7-9</shopify_id>
     <tags>Обідні крісла</tags>
-    <available>false</available>
-    <quantity>0</quantity>
-    <instock>0</instock>
+    <available>true</available>
+    <quantity>100</quantity>
+    <instock>100</instock>
     <barcode/>
     <meta_title>Стілець поворотний R-63 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Стілець поворотний R-63 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -36576,7 +36576,7 @@
     <dovzhyna>44</dovzhyna>
     <shyryna/>
     <vysota>90</vysota>
-    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"90 см"}]},{"type":"list-item","children":[{"type":"text","value":"Колір: ","bold":true},{"type":"text","value":"льон + білий; темно-сірий велюр + чорний; блакитний топаз велюр + білий; чорний велюр + чорний; сірий + сірий; капучино велюр + капучино; капучино велюр + чорний; світло-сірий велюр + білий; темно-сірий велюр + сірий; капучино велюр + дуб"}]},{"type":"list-item","children":[{"type":"text","value":"Ширина сидіння: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Глибина сидіння: ","bold":true},{"type":"text","value":"39 см"}]},{"type":"list-item","children":[{"type":"text","value":"Максимальна глибина сидіння: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота до сидіння: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Складання: ","bold":true},{"type":"text","value":"потрібне"}]},{"type":"list-item","children":[{"type":"text","value":"Вага: ","bold":true},{"type":"text","value":"5 кг"}]}]}]}</tab_characteristics>
+    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"90 см"}]},{"type":"list-item","children":[{"type":"text","value":"Колір: ","bold":true},{"type":"text","value":"льон + білий; темно-сірий велюр + чорний; блакитний топаз велюр + білий; чорний велюр + чорний; сірий + сірий; капучино велюр + капучино; капучино велюр + чорний; світло-сірий велюр + білий; темно-сірий велюр + сірий; капучино велюр + дуб; капучино велюр + темний горіх"}]},{"type":"list-item","children":[{"type":"text","value":"Ширина сидіння: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Глибина сидіння: ","bold":true},{"type":"text","value":"39 см"}]},{"type":"list-item","children":[{"type":"text","value":"Максимальна глибина сидіння: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота до сидіння: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Складання: ","bold":true},{"type":"text","value":"потрібне"}]},{"type":"list-item","children":[{"type":"text","value":"Вага: ","bold":true},{"type":"text","value":"5 кг"}]}]}]}</tab_characteristics>
     <tab_materials>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Регулярно чистіть пилососом або м'якою щіткою."}]},{"type":"list-item","children":[{"type":"text","value":"Плями прибирайте відразу чистою вологою білою тканиною. Не втирайте пляму."}]},{"type":"list-item","children":[{"type":"text","value":"Для чищення використовуйте м'який мильний розчин. Не застосовуйте розчинники, хлор і абразиви."}]},{"type":"list-item","children":[{"type":"text","value":"Не сушіть феном і не ставте біля батарей та на пряме сонце."}]},{"type":"list-item","children":[{"type":"text","value":"Не сідайте на підлокітники і спинку, дотримуйтесь вказаних навантажень."}]}]}]}</tab_materials>
     <tab_3d/>
     <tab_details>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Основа: ","bold":true},{"type":"text","value":"Фарбований метал"}]},{"type":"list-item","children":[{"type":"text","value":"Оббивка: ","bold":true},{"type":"text","value":"Рогожка; велюр"}]}]}]}</tab_details>
@@ -36647,7 +36647,7 @@
     <dovzhyna>44</dovzhyna>
     <shyryna/>
     <vysota>90</vysota>
-    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"90 см"}]},{"type":"list-item","children":[{"type":"text","value":"Колір: ","bold":true},{"type":"text","value":"льон + білий; темно-сірий велюр + чорний; блакитний топаз велюр + білий; чорний велюр + чорний; сірий + сірий; капучино велюр + капучино; капучино велюр + чорний; світло-сірий велюр + білий; темно-сірий велюр + сірий; капучино велюр + дуб"}]},{"type":"list-item","children":[{"type":"text","value":"Ширина сидіння: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Глибина сидіння: ","bold":true},{"type":"text","value":"39 см"}]},{"type":"list-item","children":[{"type":"text","value":"Максимальна глибина сидіння: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота до сидіння: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Складання: ","bold":true},{"type":"text","value":"потрібне"}]},{"type":"list-item","children":[{"type":"text","value":"Вага: ","bold":true},{"type":"text","value":"5 кг"}]}]}]}</tab_characteristics>
+    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"90 см"}]},{"type":"list-item","children":[{"type":"text","value":"Колір: ","bold":true},{"type":"text","value":"льон + білий; темно-сірий велюр + чорний; блакитний топаз велюр + білий; чорний велюр + чорний; сірий + сірий; капучино велюр + капучино; капучино велюр + чорний; світло-сірий велюр + білий; темно-сірий велюр + сірий; капучино велюр + дуб; капучино велюр + темний горіх"}]},{"type":"list-item","children":[{"type":"text","value":"Ширина сидіння: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Глибина сидіння: ","bold":true},{"type":"text","value":"39 см"}]},{"type":"list-item","children":[{"type":"text","value":"Максимальна глибина сидіння: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота до сидіння: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Складання: ","bold":true},{"type":"text","value":"потрібне"}]},{"type":"list-item","children":[{"type":"text","value":"Вага: ","bold":true},{"type":"text","value":"5 кг"}]}]}]}</tab_characteristics>
     <tab_materials>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Регулярно чистіть пилососом або м'якою щіткою."}]},{"type":"list-item","children":[{"type":"text","value":"Плями прибирайте відразу чистою вологою білою тканиною. Не втирайте пляму."}]},{"type":"list-item","children":[{"type":"text","value":"Для чищення використовуйте м'який мильний розчин. Не застосовуйте розчинники, хлор і абразиви."}]},{"type":"list-item","children":[{"type":"text","value":"Не сушіть феном і не ставте біля батарей та на пряме сонце."}]},{"type":"list-item","children":[{"type":"text","value":"Не сідайте на підлокітники і спинку, дотримуйтесь вказаних навантажень."}]}]}]}</tab_materials>
     <tab_3d/>
     <tab_details>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Основа: ","bold":true},{"type":"text","value":"Фарбований метал"}]},{"type":"list-item","children":[{"type":"text","value":"Оббивка: ","bold":true},{"type":"text","value":"Рогожка; велюр"}]}]}]}</tab_details>
@@ -36719,7 +36719,7 @@
     <dovzhyna>44</dovzhyna>
     <shyryna/>
     <vysota>90</vysota>
-    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"90 см"}]},{"type":"list-item","children":[{"type":"text","value":"Колір: ","bold":true},{"type":"text","value":"льон + білий; темно-сірий велюр + чорний; блакитний топаз велюр + білий; чорний велюр + чорний; сірий + сірий; капучино велюр + капучино; капучино велюр + чорний; світло-сірий велюр + білий; темно-сірий велюр + сірий; капучино велюр + дуб"}]},{"type":"list-item","children":[{"type":"text","value":"Ширина сидіння: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Глибина сидіння: ","bold":true},{"type":"text","value":"39 см"}]},{"type":"list-item","children":[{"type":"text","value":"Максимальна глибина сидіння: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота до сидіння: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Складання: ","bold":true},{"type":"text","value":"потрібне"}]},{"type":"list-item","children":[{"type":"text","value":"Вага: ","bold":true},{"type":"text","value":"5 кг"}]}]}]}</tab_characteristics>
+    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"90 см"}]},{"type":"list-item","children":[{"type":"text","value":"Колір: ","bold":true},{"type":"text","value":"льон + білий; темно-сірий велюр + чорний; блакитний топаз велюр + білий; чорний велюр + чорний; сірий + сірий; капучино велюр + капучино; капучино велюр + чорний; світло-сірий велюр + білий; темно-сірий велюр + сірий; капучино велюр + дуб; капучино велюр + темний горіх"}]},{"type":"list-item","children":[{"type":"text","value":"Ширина сидіння: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Глибина сидіння: ","bold":true},{"type":"text","value":"39 см"}]},{"type":"list-item","children":[{"type":"text","value":"Максимальна глибина сидіння: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота до сидіння: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Складання: ","bold":true},{"type":"text","value":"потрібне"}]},{"type":"list-item","children":[{"type":"text","value":"Вага: ","bold":true},{"type":"text","value":"5 кг"}]}]}]}</tab_characteristics>
     <tab_materials>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Регулярно чистіть пилососом або м'якою щіткою."}]},{"type":"list-item","children":[{"type":"text","value":"Плями прибирайте відразу чистою вологою білою тканиною. Не втирайте пляму."}]},{"type":"list-item","children":[{"type":"text","value":"Для чищення використовуйте м'який мильний розчин. Не застосовуйте розчинники, хлор і абразиви."}]},{"type":"list-item","children":[{"type":"text","value":"Не сушіть феном і не ставте біля батарей та на пряме сонце."}]},{"type":"list-item","children":[{"type":"text","value":"Не сідайте на підлокітники і спинку, дотримуйтесь вказаних навантажень."}]}]}]}</tab_materials>
     <tab_3d/>
     <tab_details>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Основа: ","bold":true},{"type":"text","value":"Фарбований метал"}]},{"type":"list-item","children":[{"type":"text","value":"Оббивка: ","bold":true},{"type":"text","value":"Рогожка; велюр"}]}]}]}</tab_details>
@@ -36790,7 +36790,7 @@
     <dovzhyna>44</dovzhyna>
     <shyryna/>
     <vysota>90</vysota>
-    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"90 см"}]},{"type":"list-item","children":[{"type":"text","value":"Колір: ","bold":true},{"type":"text","value":"льон + білий; темно-сірий велюр + чорний; блакитний топаз велюр + білий; чорний велюр + чорний; сірий + сірий; капучино велюр + капучино; капучино велюр + чорний; світло-сірий велюр + білий; темно-сірий велюр + сірий; капучино велюр + дуб"}]},{"type":"list-item","children":[{"type":"text","value":"Ширина сидіння: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Глибина сидіння: ","bold":true},{"type":"text","value":"39 см"}]},{"type":"list-item","children":[{"type":"text","value":"Максимальна глибина сидіння: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота до сидіння: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Складання: ","bold":true},{"type":"text","value":"потрібне"}]},{"type":"list-item","children":[{"type":"text","value":"Вага: ","bold":true},{"type":"text","value":"5 кг"}]}]}]}</tab_characteristics>
+    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"90 см"}]},{"type":"list-item","children":[{"type":"text","value":"Колір: ","bold":true},{"type":"text","value":"льон + білий; темно-сірий велюр + чорний; блакитний топаз велюр + білий; чорний велюр + чорний; сірий + сірий; капучино велюр + капучино; капучино велюр + чорний; світло-сірий велюр + білий; темно-сірий велюр + сірий; капучино велюр + дуб; капучино велюр + темний горіх"}]},{"type":"list-item","children":[{"type":"text","value":"Ширина сидіння: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Глибина сидіння: ","bold":true},{"type":"text","value":"39 см"}]},{"type":"list-item","children":[{"type":"text","value":"Максимальна глибина сидіння: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота до сидіння: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Складання: ","bold":true},{"type":"text","value":"потрібне"}]},{"type":"list-item","children":[{"type":"text","value":"Вага: ","bold":true},{"type":"text","value":"5 кг"}]}]}]}</tab_characteristics>
     <tab_materials>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Регулярно чистіть пилососом або м'якою щіткою."}]},{"type":"list-item","children":[{"type":"text","value":"Плями прибирайте відразу чистою вологою білою тканиною. Не втирайте пляму."}]},{"type":"list-item","children":[{"type":"text","value":"Для чищення використовуйте м'який мильний розчин. Не застосовуйте розчинники, хлор і абразиви."}]},{"type":"list-item","children":[{"type":"text","value":"Не сушіть феном і не ставте біля батарей та на пряме сонце."}]},{"type":"list-item","children":[{"type":"text","value":"Не сідайте на підлокітники і спинку, дотримуйтесь вказаних навантажень."}]}]}]}</tab_materials>
     <tab_3d/>
     <tab_details>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Основа: ","bold":true},{"type":"text","value":"Фарбований метал"}]},{"type":"list-item","children":[{"type":"text","value":"Оббивка: ","bold":true},{"type":"text","value":"Рогожка; велюр"}]}]}]}</tab_details>
@@ -36872,7 +36872,7 @@
     <dovzhyna>44</dovzhyna>
     <shyryna/>
     <vysota>90</vysota>
-    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"90 см"}]},{"type":"list-item","children":[{"type":"text","value":"Колір: ","bold":true},{"type":"text","value":"льон + білий; темно-сірий велюр + чорний; блакитний топаз велюр + білий; чорний велюр + чорний; сірий + сірий; капучино велюр + капучино; капучино велюр + чорний; світло-сірий велюр + білий; темно-сірий велюр + сірий; капучино велюр + дуб"}]},{"type":"list-item","children":[{"type":"text","value":"Ширина сидіння: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Глибина сидіння: ","bold":true},{"type":"text","value":"39 см"}]},{"type":"list-item","children":[{"type":"text","value":"Максимальна глибина сидіння: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота до сидіння: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Складання: ","bold":true},{"type":"text","value":"потрібне"}]},{"type":"list-item","children":[{"type":"text","value":"Вага: ","bold":true},{"type":"text","value":"5 кг"}]}]}]}</tab_characteristics>
+    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"90 см"}]},{"type":"list-item","children":[{"type":"text","value":"Колір: ","bold":true},{"type":"text","value":"льон + білий; темно-сірий велюр + чорний; блакитний топаз велюр + білий; чорний велюр + чорний; сірий + сірий; капучино велюр + капучино; капучино велюр + чорний; світло-сірий велюр + білий; темно-сірий велюр + сірий; капучино велюр + дуб; капучино велюр + темний горіх"}]},{"type":"list-item","children":[{"type":"text","value":"Ширина сидіння: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Глибина сидіння: ","bold":true},{"type":"text","value":"39 см"}]},{"type":"list-item","children":[{"type":"text","value":"Максимальна глибина сидіння: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота до сидіння: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Складання: ","bold":true},{"type":"text","value":"потрібне"}]},{"type":"list-item","children":[{"type":"text","value":"Вага: ","bold":true},{"type":"text","value":"5 кг"}]}]}]}</tab_characteristics>
     <tab_materials>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Регулярно чистіть пилососом або м'якою щіткою."}]},{"type":"list-item","children":[{"type":"text","value":"Плями прибирайте відразу чистою вологою білою тканиною. Не втирайте пляму."}]},{"type":"list-item","children":[{"type":"text","value":"Для чищення використовуйте м'який мильний розчин. Не застосовуйте розчинники, хлор і абразиви."}]},{"type":"list-item","children":[{"type":"text","value":"Не сушіть феном і не ставте біля батарей та на пряме сонце."}]},{"type":"list-item","children":[{"type":"text","value":"Не сідайте на підлокітники і спинку, дотримуйтесь вказаних навантажень."}]}]}]}</tab_materials>
     <tab_3d/>
     <tab_details>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Основа: ","bold":true},{"type":"text","value":"Фарбований метал"}]},{"type":"list-item","children":[{"type":"text","value":"Оббивка: ","bold":true},{"type":"text","value":"Рогожка; велюр"}]}]}]}</tab_details>
@@ -36945,7 +36945,7 @@
     <dovzhyna>44</dovzhyna>
     <shyryna/>
     <vysota>90</vysota>
-    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"90 см"}]},{"type":"list-item","children":[{"type":"text","value":"Колір: ","bold":true},{"type":"text","value":"льон + білий; темно-сірий велюр + чорний; блакитний топаз велюр + білий; чорний велюр + чорний; сірий + сірий; капучино велюр + капучино; капучино велюр + чорний; світло-сірий велюр + білий; темно-сірий велюр + сірий; капучино велюр + дуб"}]},{"type":"list-item","children":[{"type":"text","value":"Ширина сидіння: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Глибина сидіння: ","bold":true},{"type":"text","value":"39 см"}]},{"type":"list-item","children":[{"type":"text","value":"Максимальна глибина сидіння: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота до сидіння: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Складання: ","bold":true},{"type":"text","value":"потрібне"}]},{"type":"list-item","children":[{"type":"text","value":"Вага: ","bold":true},{"type":"text","value":"5 кг"}]}]}]}</tab_characteristics>
+    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"90 см"}]},{"type":"list-item","children":[{"type":"text","value":"Колір: ","bold":true},{"type":"text","value":"льон + білий; темно-сірий велюр + чорний; блакитний топаз велюр + білий; чорний велюр + чорний; сірий + сірий; капучино велюр + капучино; капучино велюр + чорний; світло-сірий велюр + білий; темно-сірий велюр + сірий; капучино велюр + дуб; капучино велюр + темний горіх"}]},{"type":"list-item","children":[{"type":"text","value":"Ширина сидіння: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Глибина сидіння: ","bold":true},{"type":"text","value":"39 см"}]},{"type":"list-item","children":[{"type":"text","value":"Максимальна глибина сидіння: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота до сидіння: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Складання: ","bold":true},{"type":"text","value":"потрібне"}]},{"type":"list-item","children":[{"type":"text","value":"Вага: ","bold":true},{"type":"text","value":"5 кг"}]}]}]}</tab_characteristics>
     <tab_materials>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Регулярно чистіть пилососом або м'якою щіткою."}]},{"type":"list-item","children":[{"type":"text","value":"Плями прибирайте відразу чистою вологою білою тканиною. Не втирайте пляму."}]},{"type":"list-item","children":[{"type":"text","value":"Для чищення використовуйте м'який мильний розчин. Не застосовуйте розчинники, хлор і абразиви."}]},{"type":"list-item","children":[{"type":"text","value":"Не сушіть феном і не ставте біля батарей та на пряме сонце."}]},{"type":"list-item","children":[{"type":"text","value":"Не сідайте на підлокітники і спинку, дотримуйтесь вказаних навантажень."}]}]}]}</tab_materials>
     <tab_3d/>
     <tab_details>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Основа: ","bold":true},{"type":"text","value":"Фарбований метал"}]},{"type":"list-item","children":[{"type":"text","value":"Оббивка: ","bold":true},{"type":"text","value":"Рогожка; велюр"}]}]}]}</tab_details>
@@ -37022,7 +37022,7 @@
     <dovzhyna>44</dovzhyna>
     <shyryna/>
     <vysota>90</vysota>
-    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"90 см"}]},{"type":"list-item","children":[{"type":"text","value":"Колір: ","bold":true},{"type":"text","value":"льон + білий; темно-сірий велюр + чорний; блакитний топаз велюр + білий; чорний велюр + чорний; сірий + сірий; капучино велюр + капучино; капучино велюр + чорний; світло-сірий велюр + білий; темно-сірий велюр + сірий; капучино велюр + дуб"}]},{"type":"list-item","children":[{"type":"text","value":"Ширина сидіння: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Глибина сидіння: ","bold":true},{"type":"text","value":"39 см"}]},{"type":"list-item","children":[{"type":"text","value":"Максимальна глибина сидіння: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота до сидіння: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Складання: ","bold":true},{"type":"text","value":"потрібне"}]},{"type":"list-item","children":[{"type":"text","value":"Вага: ","bold":true},{"type":"text","value":"5 кг"}]}]}]}</tab_characteristics>
+    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"90 см"}]},{"type":"list-item","children":[{"type":"text","value":"Колір: ","bold":true},{"type":"text","value":"льон + білий; темно-сірий велюр + чорний; блакитний топаз велюр + білий; чорний велюр + чорний; сірий + сірий; капучино велюр + капучино; капучино велюр + чорний; світло-сірий велюр + білий; темно-сірий велюр + сірий; капучино велюр + дуб; капучино велюр + темний горіх"}]},{"type":"list-item","children":[{"type":"text","value":"Ширина сидіння: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Глибина сидіння: ","bold":true},{"type":"text","value":"39 см"}]},{"type":"list-item","children":[{"type":"text","value":"Максимальна глибина сидіння: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота до сидіння: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Складання: ","bold":true},{"type":"text","value":"потрібне"}]},{"type":"list-item","children":[{"type":"text","value":"Вага: ","bold":true},{"type":"text","value":"5 кг"}]}]}]}</tab_characteristics>
     <tab_materials>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Регулярно чистіть пилососом або м'якою щіткою."}]},{"type":"list-item","children":[{"type":"text","value":"Плями прибирайте відразу чистою вологою білою тканиною. Не втирайте пляму."}]},{"type":"list-item","children":[{"type":"text","value":"Для чищення використовуйте м'який мильний розчин. Не застосовуйте розчинники, хлор і абразиви."}]},{"type":"list-item","children":[{"type":"text","value":"Не сушіть феном і не ставте біля батарей та на пряме сонце."}]},{"type":"list-item","children":[{"type":"text","value":"Не сідайте на підлокітники і спинку, дотримуйтесь вказаних навантажень."}]}]}]}</tab_materials>
     <tab_3d/>
     <tab_details>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Основа: ","bold":true},{"type":"text","value":"Фарбований метал"}]},{"type":"list-item","children":[{"type":"text","value":"Оббивка: ","bold":true},{"type":"text","value":"Рогожка; велюр"}]}]}]}</tab_details>
@@ -37095,7 +37095,7 @@
     <dovzhyna>44</dovzhyna>
     <shyryna/>
     <vysota>90</vysota>
-    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"90 см"}]},{"type":"list-item","children":[{"type":"text","value":"Колір: ","bold":true},{"type":"text","value":"льон + білий; темно-сірий велюр + чорний; блакитний топаз велюр + білий; чорний велюр + чорний; сірий + сірий; капучино велюр + капучино; капучино велюр + чорний; світло-сірий велюр + білий; темно-сірий велюр + сірий; капучино велюр + дуб"}]},{"type":"list-item","children":[{"type":"text","value":"Ширина сидіння: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Глибина сидіння: ","bold":true},{"type":"text","value":"39 см"}]},{"type":"list-item","children":[{"type":"text","value":"Максимальна глибина сидіння: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота до сидіння: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Складання: ","bold":true},{"type":"text","value":"потрібне"}]},{"type":"list-item","children":[{"type":"text","value":"Вага: ","bold":true},{"type":"text","value":"5 кг"}]}]}]}</tab_characteristics>
+    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"90 см"}]},{"type":"list-item","children":[{"type":"text","value":"Колір: ","bold":true},{"type":"text","value":"льон + білий; темно-сірий велюр + чорний; блакитний топаз велюр + білий; чорний велюр + чорний; сірий + сірий; капучино велюр + капучино; капучино велюр + чорний; світло-сірий велюр + білий; темно-сірий велюр + сірий; капучино велюр + дуб; капучино велюр + темний горіх"}]},{"type":"list-item","children":[{"type":"text","value":"Ширина сидіння: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Глибина сидіння: ","bold":true},{"type":"text","value":"39 см"}]},{"type":"list-item","children":[{"type":"text","value":"Максимальна глибина сидіння: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота до сидіння: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Складання: ","bold":true},{"type":"text","value":"потрібне"}]},{"type":"list-item","children":[{"type":"text","value":"Вага: ","bold":true},{"type":"text","value":"5 кг"}]}]}]}</tab_characteristics>
     <tab_materials>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Регулярно чистіть пилососом або м'якою щіткою."}]},{"type":"list-item","children":[{"type":"text","value":"Плями прибирайте відразу чистою вологою білою тканиною. Не втирайте пляму."}]},{"type":"list-item","children":[{"type":"text","value":"Для чищення використовуйте м'який мильний розчин. Не застосовуйте розчинники, хлор і абразиви."}]},{"type":"list-item","children":[{"type":"text","value":"Не сушіть феном і не ставте біля батарей та на пряме сонце."}]},{"type":"list-item","children":[{"type":"text","value":"Не сідайте на підлокітники і спинку, дотримуйтесь вказаних навантажень."}]}]}]}</tab_materials>
     <tab_3d/>
     <tab_details>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Основа: ","bold":true},{"type":"text","value":"Фарбований метал"}]},{"type":"list-item","children":[{"type":"text","value":"Оббивка: ","bold":true},{"type":"text","value":"Рогожка; велюр"}]}]}]}</tab_details>
@@ -37167,7 +37167,7 @@
     <dovzhyna>44</dovzhyna>
     <shyryna/>
     <vysota>90</vysota>
-    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"90 см"}]},{"type":"list-item","children":[{"type":"text","value":"Колір: ","bold":true},{"type":"text","value":"льон + білий; темно-сірий велюр + чорний; блакитний топаз велюр + білий; чорний велюр + чорний; сірий + сірий; капучино велюр + капучино; капучино велюр + чорний; світло-сірий велюр + білий; темно-сірий велюр + сірий; капучино велюр + дуб"}]},{"type":"list-item","children":[{"type":"text","value":"Ширина сидіння: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Глибина сидіння: ","bold":true},{"type":"text","value":"39 см"}]},{"type":"list-item","children":[{"type":"text","value":"Максимальна глибина сидіння: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота до сидіння: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Складання: ","bold":true},{"type":"text","value":"потрібне"}]},{"type":"list-item","children":[{"type":"text","value":"Вага: ","bold":true},{"type":"text","value":"5 кг"}]}]}]}</tab_characteristics>
+    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"90 см"}]},{"type":"list-item","children":[{"type":"text","value":"Колір: ","bold":true},{"type":"text","value":"льон + білий; темно-сірий велюр + чорний; блакитний топаз велюр + білий; чорний велюр + чорний; сірий + сірий; капучино велюр + капучино; капучино велюр + чорний; світло-сірий велюр + білий; темно-сірий велюр + сірий; капучино велюр + дуб; капучино велюр + темний горіх"}]},{"type":"list-item","children":[{"type":"text","value":"Ширина сидіння: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Глибина сидіння: ","bold":true},{"type":"text","value":"39 см"}]},{"type":"list-item","children":[{"type":"text","value":"Максимальна глибина сидіння: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота до сидіння: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Складання: ","bold":true},{"type":"text","value":"потрібне"}]},{"type":"list-item","children":[{"type":"text","value":"Вага: ","bold":true},{"type":"text","value":"5 кг"}]}]}]}</tab_characteristics>
     <tab_materials>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Регулярно чистіть пилососом або м'якою щіткою."}]},{"type":"list-item","children":[{"type":"text","value":"Плями прибирайте відразу чистою вологою білою тканиною. Не втирайте пляму."}]},{"type":"list-item","children":[{"type":"text","value":"Для чищення використовуйте м'який мильний розчин. Не застосовуйте розчинники, хлор і абразиви."}]},{"type":"list-item","children":[{"type":"text","value":"Не сушіть феном і не ставте біля батарей та на пряме сонце."}]},{"type":"list-item","children":[{"type":"text","value":"Не сідайте на підлокітники і спинку, дотримуйтесь вказаних навантажень."}]}]}]}</tab_materials>
     <tab_3d/>
     <tab_details>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Основа: ","bold":true},{"type":"text","value":"Фарбований метал"}]},{"type":"list-item","children":[{"type":"text","value":"Оббивка: ","bold":true},{"type":"text","value":"Рогожка; велюр"}]}]}]}</tab_details>
@@ -37242,7 +37242,7 @@
     <dovzhyna>44</dovzhyna>
     <shyryna/>
     <vysota>90</vysota>
-    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"90 см"}]},{"type":"list-item","children":[{"type":"text","value":"Колір: ","bold":true},{"type":"text","value":"льон + білий; темно-сірий велюр + чорний; блакитний топаз велюр + білий; чорний велюр + чорний; сірий + сірий; капучино велюр + капучино; капучино велюр + чорний; світло-сірий велюр + білий; темно-сірий велюр + сірий; капучино велюр + дуб"}]},{"type":"list-item","children":[{"type":"text","value":"Ширина сидіння: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Глибина сидіння: ","bold":true},{"type":"text","value":"39 см"}]},{"type":"list-item","children":[{"type":"text","value":"Максимальна глибина сидіння: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота до сидіння: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Складання: ","bold":true},{"type":"text","value":"потрібне"}]},{"type":"list-item","children":[{"type":"text","value":"Вага: ","bold":true},{"type":"text","value":"5 кг"}]}]}]}</tab_characteristics>
+    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"90 см"}]},{"type":"list-item","children":[{"type":"text","value":"Колір: ","bold":true},{"type":"text","value":"льон + білий; темно-сірий велюр + чорний; блакитний топаз велюр + білий; чорний велюр + чорний; сірий + сірий; капучино велюр + капучино; капучино велюр + чорний; світло-сірий велюр + білий; темно-сірий велюр + сірий; капучино велюр + дуб; капучино велюр + темний горіх"}]},{"type":"list-item","children":[{"type":"text","value":"Ширина сидіння: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Глибина сидіння: ","bold":true},{"type":"text","value":"39 см"}]},{"type":"list-item","children":[{"type":"text","value":"Максимальна глибина сидіння: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота до сидіння: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Складання: ","bold":true},{"type":"text","value":"потрібне"}]},{"type":"list-item","children":[{"type":"text","value":"Вага: ","bold":true},{"type":"text","value":"5 кг"}]}]}]}</tab_characteristics>
     <tab_materials>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Регулярно чистіть пилососом або м'якою щіткою."}]},{"type":"list-item","children":[{"type":"text","value":"Плями прибирайте відразу чистою вологою білою тканиною. Не втирайте пляму."}]},{"type":"list-item","children":[{"type":"text","value":"Для чищення використовуйте м'який мильний розчин. Не застосовуйте розчинники, хлор і абразиви."}]},{"type":"list-item","children":[{"type":"text","value":"Не сушіть феном і не ставте біля батарей та на пряме сонце."}]},{"type":"list-item","children":[{"type":"text","value":"Не сідайте на підлокітники і спинку, дотримуйтесь вказаних навантажень."}]}]}]}</tab_materials>
     <tab_3d/>
     <tab_details>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Основа: ","bold":true},{"type":"text","value":"Фарбований метал"}]},{"type":"list-item","children":[{"type":"text","value":"Оббивка: ","bold":true},{"type":"text","value":"Рогожка; велюр"}]}]}]}</tab_details>
@@ -37299,6 +37299,75 @@
       <image>https://vetro.com.ua/storage/23008/67b09c6e600a3_67b09c48c9db9_stil-tm-87-1-travertin-matoviy-buk2.jpg</image>
       <image>https://vetro.com.ua/storage/23010/67b09c84db852_67b09c49ac3c5_stil-tm-87-1-travertin-matoviy-buk4.jpg</image>
       <image>https://vetro.com.ua/storage/23009/67b09c7ad8478_67b09c49ac54e_stil-tm-87-1-travertin-matoviy-buk5.jpg</image>
+    </images>
+  </item>
+  <item>
+    <sku>N-41-cappuccino-velur/walnut</sku>
+    <handle>vetro-stilets-n-41</handle>
+    <name>Стілець N-41</name>
+    <variant_price>2640.00</variant_price>
+    <vendor>Vetro</vendor>
+    <product_type>Обідні стільці</product_type>
+    <category>Обідні стільці</category>
+    <parent_category>Стільці</parent_category>
+    <shopify_id>fr-7-9</shopify_id>
+    <tags/>
+    <available>true</available>
+    <quantity>100</quantity>
+    <instock>100</instock>
+    <barcode/>
+    <meta_title>Стілець N-41 | купити в АКОРД МЕБЛІ</meta_title>
+    <meta_description>Стілець N-41 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
+    <meta_keywords/>
+    <alias>vetro-stilets-n-41</alias>
+    <description/>
+    <spalne_mistse/>
+    <dovzhyna>44</dovzhyna>
+    <shyryna/>
+    <vysota>90</vysota>
+    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"90 см"}]},{"type":"list-item","children":[{"type":"text","value":"Колір: ","bold":true},{"type":"text","value":"льон + білий; темно-сірий велюр + чорний; блакитний топаз велюр + білий; чорний велюр + чорний; сірий + сірий; капучино велюр + капучино; капучино велюр + чорний; світло-сірий велюр + білий; темно-сірий велюр + сірий; капучино велюр + дуб; капучино велюр + темний горіх"}]},{"type":"list-item","children":[{"type":"text","value":"Ширина сидіння: ","bold":true},{"type":"text","value":"44 см"}]},{"type":"list-item","children":[{"type":"text","value":"Глибина сидіння: ","bold":true},{"type":"text","value":"39 см"}]},{"type":"list-item","children":[{"type":"text","value":"Максимальна глибина сидіння: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота до сидіння: ","bold":true},{"type":"text","value":"50 см"}]},{"type":"list-item","children":[{"type":"text","value":"Складання: ","bold":true},{"type":"text","value":"потрібне"}]},{"type":"list-item","children":[{"type":"text","value":"Вага: ","bold":true},{"type":"text","value":"5 кг"}]}]}]}</tab_characteristics>
+    <tab_materials>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Регулярно чистіть пилососом або м'якою щіткою."}]},{"type":"list-item","children":[{"type":"text","value":"Плями прибирайте відразу чистою вологою білою тканиною. Не втирайте пляму."}]},{"type":"list-item","children":[{"type":"text","value":"Для чищення використовуйте м'який мильний розчин. Не застосовуйте розчинники, хлор і абразиви."}]},{"type":"list-item","children":[{"type":"text","value":"Не сушіть феном і не ставте біля батарей та на пряме сонце."}]},{"type":"list-item","children":[{"type":"text","value":"Не сідайте на підлокітники і спинку, дотримуйтесь вказаних навантажень."}]}]}]}</tab_materials>
+    <tab_3d/>
+    <tab_details>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Основа: ","bold":true},{"type":"text","value":"Фарбований метал"}]},{"type":"list-item","children":[{"type":"text","value":"Оббивка: ","bold":true},{"type":"text","value":"Рогожка; велюр"}]}]}]}</tab_details>
+    <tabletop_shape/>
+    <rozkladnyi/>
+    <legs_addon/>
+    <fabric/>
+    <leg_color/>
+    <frame_color/>
+    <sleep_size/>
+    <mechanism/>
+    <pillows/>
+    <back_fabric/>
+    <mattress_included/>
+    <material/>
+    <modules/>
+    <dimensions/>
+    <tabletop_size/>
+    <height_opt/>
+    <length_opt/>
+    <width_opt/>
+    <corner_side/>
+    <armrests/>
+    <seats/>
+    <tabletop_color/>
+    <boxes/>
+    <storage_niche/>
+    <option1_name>Колір</option1_name>
+    <option1_value>капучино велюр + темний горіх</option1_value>
+    <option2_name/>
+    <option2_value/>
+    <option3_name/>
+    <option3_value/>
+    <variant_image>https://vetro.com.ua/storage/34202/6b2cdc7b1467d_6b2cdc5f69d7d_n-41-kapuchino-velyur-temniy-gorih2.jpg</variant_image>
+    <images>
+      <image>https://vetro.com.ua/storage/34202/6b2cdc7b1467d_6b2cdc5f69d7d_n-41-kapuchino-velyur-temniy-gorih2.jpg</image>
+      <image>https://vetro.com.ua/storage/34202/6b2cdc7b1467d_6b2cdc5f69d7d_n-41-kapuchino-velyur-temniy-gorih2.jpg</image>
+      <image>https://vetro.com.ua/storage/34203/6b2cdc95bb5c8_6b2cdbe223a54_n-41-kapuchino-velyur-temniy-gorih3.jpg</image>
+      <image>https://vetro.com.ua/storage/34204/6b2cdca19845d_6b2cdbe15ffe5_n-41-kapuchino-velyur-temniy-gorih5.jpg</image>
+      <image>https://vetro.com.ua/storage/34205/6b2cdcadefa9c_6b2cdbe160472_n-41-kapuchino-velyur-temniy-gorih4.jpg</image>
+      <image>https://vetro.com.ua/storage/34206/6b2cdcb5b90ea_6b2cdbe34d9aa_n-41-kapuchino-velyur-temniy-gorih1.jpg</image>
+      <image>https://vetro.com.ua/storage/34199/6b2cdc11771ba_n-41-kapuchino-velyur-temniy-gorih6.JPG</image>
     </images>
   </item>
   <item>
@@ -38614,9 +38683,9 @@
     <parent_category>Столи</parent_category>
     <shopify_id>fr-24-4</shopify_id>
     <tags/>
-    <available>true</available>
-    <quantity>100</quantity>
-    <instock>100</instock>
+    <available>false</available>
+    <quantity>0</quantity>
+    <instock>0</instock>
     <barcode/>
     <meta_title>Керамічний стіл TM-76 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Керамічний стіл TM-76 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -39113,9 +39182,9 @@
     <parent_category>Стільці</parent_category>
     <shopify_id>fr-7-9</shopify_id>
     <tags/>
-    <available>false</available>
-    <quantity>0</quantity>
-    <instock>0</instock>
+    <available>true</available>
+    <quantity>100</quantity>
+    <instock>100</instock>
     <barcode/>
     <meta_title>Стілець S-120 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Стілець S-120 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -39992,7 +40061,7 @@
       <image>https://vetro.com.ua/storage/14185/666b054f31c8e_100-rebekka-grey-chorniy5.jpg</image>
       <image>https://vetro.com.ua/storage/15728/66aa4c89c40e2_651a929ea47be_imgonline-com-ua-Mirror-5QTMmqR4ZlK5I34.jpg</image>
       <image>https://vetro.com.ua/storage/15729/66aa4c920d224_651a92ad14e90_Стіл-TM-100-ребекка-грей-(2).jpg</image>
-      <image>https://vetro.com.ua/storage/10448/651a92ad348a8_Стіл-TM-100-ребекка-грей-(4).jpg</image>
+      <image>https://vetro.com.ua/storage/34237/6b2cefd11ffcc_rebekka-grey.jpg</image>
     </images>
   </item>
   <item>
@@ -41139,9 +41208,9 @@
     <parent_category>Столи</parent_category>
     <shopify_id>fr-24-4</shopify_id>
     <tags>Круглі столи</tags>
-    <available>false</available>
-    <quantity>0</quantity>
-    <instock>0</instock>
+    <available>true</available>
+    <quantity>100</quantity>
+    <instock>100</instock>
     <barcode/>
     <meta_title>Стіл обідній T-325 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Стіл обідній T-325 від Vetro — купуйте в АКОРД МЕБЛІ. Стільниця виконана з матової кераміки кольору Каса Вайт, що імітує натуральний білий мармур.</meta_description>
@@ -41898,7 +41967,7 @@
     <dovzhyna>110</dovzhyna>
     <shyryna>60</shyryna>
     <vysota>76</vysota>
-    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Довжина: ","bold":true},{"type":"text","value":"110 см"}]},{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"60 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"76 см"}]},{"type":"list-item","children":[{"type":"text","value":"Колір: ","bold":true},{"type":"text","value":"білий мармур + білий; петра грей + сірий; ребекка грей + сірий"}]},{"type":"list-item","children":[{"type":"text","value":"Довжина у розкладеному вигляді: ","bold":true},{"type":"text","value":"110 см"}]},{"type":"list-item","children":[{"type":"text","value":"Форма: ","bold":true},{"type":"text","value":"прямокутні"}]},{"type":"list-item","children":[{"type":"text","value":"Вид: ","bold":true},{"type":"text","value":"нерозкладні"}]},{"type":"list-item","children":[{"type":"text","value":"Складання: ","bold":true},{"type":"text","value":"потрібне"}]},{"type":"list-item","children":[{"type":"text","value":"Вага: ","bold":true},{"type":"text","value":"25,2 кг"}]}]}]}</tab_characteristics>
+    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Довжина: ","bold":true},{"type":"text","value":"110 см"}]},{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"60 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"76 см"}]},{"type":"list-item","children":[{"type":"text","value":"Колір: ","bold":true},{"type":"text","value":"білий мармур + білий; петра грей + сірий; ребекка грей + сірий"}]},{"type":"list-item","children":[{"type":"text","value":"Довжина у розкладеному вигляді: ","bold":true},{"type":"text","value":"110 см"}]},{"type":"list-item","children":[{"type":"text","value":"Форма: ","bold":true},{"type":"text","value":"прямокутні"}]},{"type":"list-item","children":[{"type":"text","value":"Вид: ","bold":true},{"type":"text","value":"нерозкладні"}]},{"type":"list-item","children":[{"type":"text","value":"Складання: ","bold":true},{"type":"text","value":"потрібне"}]},{"type":"list-item","children":[{"type":"text","value":"Вага: ","bold":true},{"type":"text","value":"26,8 кг"}]}]}]}</tab_characteristics>
     <tab_materials>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Протирайте м'якою злегка вологою тканиною, потім сухою."}]},{"type":"list-item","children":[{"type":"text","value":"Не використовуйте абразивні засоби, розчинники й гарячі предмети без підставки."}]},{"type":"list-item","children":[{"type":"text","value":"Не залишайте на поверхні воду, вона шкодить дереву."}]},{"type":"list-item","children":[{"type":"text","value":"Тримайте меблі подалі від батарей і прямого сонця, вологість у приміщенні 40–60%."}]}]}]}</tab_materials>
     <tab_3d/>
     <tab_details>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Основа: ","bold":true},{"type":"text","value":"Фарбований метал"}]},{"type":"list-item","children":[{"type":"text","value":"Стільниця: ","bold":true},{"type":"text","value":"Матова кераміка; глянцева кераміка"}]}]}]}</tab_details>
@@ -41971,7 +42040,7 @@
     <dovzhyna>110</dovzhyna>
     <shyryna>60</shyryna>
     <vysota>76</vysota>
-    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Довжина: ","bold":true},{"type":"text","value":"110 см"}]},{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"60 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"76 см"}]},{"type":"list-item","children":[{"type":"text","value":"Колір: ","bold":true},{"type":"text","value":"білий мармур + білий; петра грей + сірий; ребекка грей + сірий"}]},{"type":"list-item","children":[{"type":"text","value":"Довжина у розкладеному вигляді: ","bold":true},{"type":"text","value":"110 см"}]},{"type":"list-item","children":[{"type":"text","value":"Форма: ","bold":true},{"type":"text","value":"прямокутні"}]},{"type":"list-item","children":[{"type":"text","value":"Вид: ","bold":true},{"type":"text","value":"нерозкладні"}]},{"type":"list-item","children":[{"type":"text","value":"Складання: ","bold":true},{"type":"text","value":"потрібне"}]},{"type":"list-item","children":[{"type":"text","value":"Вага: ","bold":true},{"type":"text","value":"25,2 кг"}]}]}]}</tab_characteristics>
+    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Довжина: ","bold":true},{"type":"text","value":"110 см"}]},{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"60 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"76 см"}]},{"type":"list-item","children":[{"type":"text","value":"Колір: ","bold":true},{"type":"text","value":"білий мармур + білий; петра грей + сірий; ребекка грей + сірий"}]},{"type":"list-item","children":[{"type":"text","value":"Довжина у розкладеному вигляді: ","bold":true},{"type":"text","value":"110 см"}]},{"type":"list-item","children":[{"type":"text","value":"Форма: ","bold":true},{"type":"text","value":"прямокутні"}]},{"type":"list-item","children":[{"type":"text","value":"Вид: ","bold":true},{"type":"text","value":"нерозкладні"}]},{"type":"list-item","children":[{"type":"text","value":"Складання: ","bold":true},{"type":"text","value":"потрібне"}]},{"type":"list-item","children":[{"type":"text","value":"Вага: ","bold":true},{"type":"text","value":"26,8 кг"}]}]}]}</tab_characteristics>
     <tab_materials>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Протирайте м'якою злегка вологою тканиною, потім сухою."}]},{"type":"list-item","children":[{"type":"text","value":"Не використовуйте абразивні засоби, розчинники й гарячі предмети без підставки."}]},{"type":"list-item","children":[{"type":"text","value":"Не залишайте на поверхні воду, вона шкодить дереву."}]},{"type":"list-item","children":[{"type":"text","value":"Тримайте меблі подалі від батарей і прямого сонця, вологість у приміщенні 40–60%."}]}]}]}</tab_materials>
     <tab_3d/>
     <tab_details>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Основа: ","bold":true},{"type":"text","value":"Фарбований метал"}]},{"type":"list-item","children":[{"type":"text","value":"Стільниця: ","bold":true},{"type":"text","value":"Матова кераміка; глянцева кераміка"}]}]}]}</tab_details>
@@ -42045,7 +42114,7 @@
     <dovzhyna>110</dovzhyna>
     <shyryna>60</shyryna>
     <vysota>76</vysota>
-    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Довжина: ","bold":true},{"type":"text","value":"110 см"}]},{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"60 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"76 см"}]},{"type":"list-item","children":[{"type":"text","value":"Колір: ","bold":true},{"type":"text","value":"білий мармур + білий; петра грей + сірий; ребекка грей + сірий"}]},{"type":"list-item","children":[{"type":"text","value":"Довжина у розкладеному вигляді: ","bold":true},{"type":"text","value":"110 см"}]},{"type":"list-item","children":[{"type":"text","value":"Форма: ","bold":true},{"type":"text","value":"прямокутні"}]},{"type":"list-item","children":[{"type":"text","value":"Вид: ","bold":true},{"type":"text","value":"нерозкладні"}]},{"type":"list-item","children":[{"type":"text","value":"Складання: ","bold":true},{"type":"text","value":"потрібне"}]},{"type":"list-item","children":[{"type":"text","value":"Вага: ","bold":true},{"type":"text","value":"25,2 кг"}]}]}]}</tab_characteristics>
+    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Довжина: ","bold":true},{"type":"text","value":"110 см"}]},{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"60 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"76 см"}]},{"type":"list-item","children":[{"type":"text","value":"Колір: ","bold":true},{"type":"text","value":"білий мармур + білий; петра грей + сірий; ребекка грей + сірий"}]},{"type":"list-item","children":[{"type":"text","value":"Довжина у розкладеному вигляді: ","bold":true},{"type":"text","value":"110 см"}]},{"type":"list-item","children":[{"type":"text","value":"Форма: ","bold":true},{"type":"text","value":"прямокутні"}]},{"type":"list-item","children":[{"type":"text","value":"Вид: ","bold":true},{"type":"text","value":"нерозкладні"}]},{"type":"list-item","children":[{"type":"text","value":"Складання: ","bold":true},{"type":"text","value":"потрібне"}]},{"type":"list-item","children":[{"type":"text","value":"Вага: ","bold":true},{"type":"text","value":"26,8 кг"}]}]}]}</tab_characteristics>
     <tab_materials>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Протирайте м'якою злегка вологою тканиною, потім сухою."}]},{"type":"list-item","children":[{"type":"text","value":"Не використовуйте абразивні засоби, розчинники й гарячі предмети без підставки."}]},{"type":"list-item","children":[{"type":"text","value":"Не залишайте на поверхні воду, вона шкодить дереву."}]},{"type":"list-item","children":[{"type":"text","value":"Тримайте меблі подалі від батарей і прямого сонця, вологість у приміщенні 40–60%."}]}]}]}</tab_materials>
     <tab_3d/>
     <tab_details>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Основа: ","bold":true},{"type":"text","value":"Фарбований метал"}]},{"type":"list-item","children":[{"type":"text","value":"Стільниця: ","bold":true},{"type":"text","value":"Матова кераміка; глянцева кераміка"}]}]}]}</tab_details>
@@ -42105,9 +42174,9 @@
     <parent_category>Стільці</parent_category>
     <shopify_id>fr-7-9</shopify_id>
     <tags/>
-    <available>false</available>
-    <quantity>0</quantity>
-    <instock>0</instock>
+    <available>true</available>
+    <quantity>100</quantity>
+    <instock>100</instock>
     <barcode/>
     <meta_title>Стілець N-54 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Стілець N-54 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -42407,9 +42476,9 @@
     <parent_category>Стільці</parent_category>
     <shopify_id>fr-7-9</shopify_id>
     <tags/>
-    <available>false</available>
-    <quantity>0</quantity>
-    <instock>0</instock>
+    <available>true</available>
+    <quantity>100</quantity>
+    <instock>100</instock>
     <barcode/>
     <meta_title>Стілець N-54 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Стілець N-54 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -43848,9 +43917,9 @@
     <parent_category>Столи</parent_category>
     <shopify_id>fr-24-4</shopify_id>
     <tags/>
-    <available>true</available>
-    <quantity>100</quantity>
-    <instock>100</instock>
+    <available>false</available>
+    <quantity>0</quantity>
+    <instock>0</instock>
     <barcode/>
     <meta_title>Керамічний стіл Еліо TML-990 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Керамічний стіл Еліо TML-990 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -46626,9 +46695,9 @@
     <parent_category>Стільці</parent_category>
     <shopify_id>fr-7-9</shopify_id>
     <tags>Обідні крісла</tags>
-    <available>true</available>
-    <quantity>100</quantity>
-    <instock>100</instock>
+    <available>false</available>
+    <quantity>0</quantity>
+    <instock>0</instock>
     <barcode/>
     <meta_title>Стілець поворотний R-160 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Стілець поворотний R-160 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -46886,9 +46955,9 @@
     <parent_category>Стільці</parent_category>
     <shopify_id>fr-7-9</shopify_id>
     <tags>Обідні крісла</tags>
-    <available>true</available>
-    <quantity>100</quantity>
-    <instock>100</instock>
+    <available>false</available>
+    <quantity>0</quantity>
+    <instock>0</instock>
     <barcode/>
     <meta_title>Стілець поворотний R-165 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Стілець поворотний R-165 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -55295,9 +55364,9 @@
     <parent_category>Столи</parent_category>
     <shopify_id>fr-24-4</shopify_id>
     <tags/>
-    <available>false</available>
-    <quantity>0</quantity>
-    <instock>0</instock>
+    <available>true</available>
+    <quantity>100</quantity>
+    <instock>100</instock>
     <barcode/>
     <meta_title>Керамічний стіл Савона TM-241 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Керамічний стіл Савона TM-241 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -55440,9 +55509,9 @@
     <parent_category>Стільці</parent_category>
     <shopify_id>fr-7-9</shopify_id>
     <tags/>
-    <available>false</available>
-    <quantity>0</quantity>
-    <instock>0</instock>
+    <available>true</available>
+    <quantity>100</quantity>
+    <instock>100</instock>
     <barcode/>
     <meta_title>Стілець M-245 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Стілець M-245 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -55510,9 +55579,9 @@
     <parent_category>Стільці</parent_category>
     <shopify_id>fr-7-9</shopify_id>
     <tags/>
-    <available>false</available>
-    <quantity>0</quantity>
-    <instock>0</instock>
+    <available>true</available>
+    <quantity>100</quantity>
+    <instock>100</instock>
     <barcode/>
     <meta_title>Стілець M-245 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Стілець M-245 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -55580,9 +55649,9 @@
     <parent_category>Стільці</parent_category>
     <shopify_id>fr-7-9</shopify_id>
     <tags/>
-    <available>false</available>
-    <quantity>0</quantity>
-    <instock>0</instock>
+    <available>true</available>
+    <quantity>100</quantity>
+    <instock>100</instock>
     <barcode/>
     <meta_title>Стілець M-245 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Стілець M-245 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -55650,9 +55719,9 @@
     <parent_category>Стільці</parent_category>
     <shopify_id>fr-7-9</shopify_id>
     <tags/>
-    <available>false</available>
-    <quantity>0</quantity>
-    <instock>0</instock>
+    <available>true</available>
+    <quantity>100</quantity>
+    <instock>100</instock>
     <barcode/>
     <meta_title>Стілець M-245 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Стілець M-245 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -56136,9 +56205,9 @@
     <parent_category>Столи</parent_category>
     <shopify_id>fr-24-4</shopify_id>
     <tags/>
-    <available>false</available>
-    <quantity>0</quantity>
-    <instock>0</instock>
+    <available>true</available>
+    <quantity>100</quantity>
+    <instock>100</instock>
     <barcode/>
     <meta_title>Стіл обідній Амарі T-330 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Стіл обідній Амарі T-330 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -56183,10 +56252,10 @@
     <option2_value/>
     <option3_name/>
     <option3_value/>
-    <variant_image>https://vetro.com.ua/storage/32053/6a3ba85cabb2f_6a3ba840ea121_amari-t-330-mistik-grey-kapuchino1.JPG</variant_image>
+    <variant_image>https://vetro.com.ua/storage/34169/6b2b86e5ea564_6b2b86cc2fe03_t-330-mistik-grey-kapuchino5.JPG</variant_image>
     <images>
-      <image>https://vetro.com.ua/storage/32053/6a3ba85cabb2f_6a3ba840ea121_amari-t-330-mistik-grey-kapuchino1.JPG</image>
-      <image>https://vetro.com.ua/storage/32053/6a3ba85cabb2f_6a3ba840ea121_amari-t-330-mistik-grey-kapuchino1.JPG</image>
+      <image>https://vetro.com.ua/storage/34169/6b2b86e5ea564_6b2b86cc2fe03_t-330-mistik-grey-kapuchino5.JPG</image>
+      <image>https://vetro.com.ua/storage/34169/6b2b86e5ea564_6b2b86cc2fe03_t-330-mistik-grey-kapuchino5.JPG</image>
       <image>https://vetro.com.ua/storage/32048/6a3ba66ab869c_6a3ba63924dd3_amari-t-330-mistik-grey-kapuchino3.jpg</image>
       <image>https://vetro.com.ua/storage/32049/6a3ba679710fd_6a3ba6397077a_amari-t-330-mistik-grey-kapuchino2.jpg</image>
       <image>https://vetro.com.ua/storage/32051/6a3ba6be0a124_6a3ba6a8b86d2__DSC1198.jpg</image>
@@ -56203,9 +56272,9 @@
     <parent_category>Столи</parent_category>
     <shopify_id>fr-24-4</shopify_id>
     <tags/>
-    <available>false</available>
-    <quantity>0</quantity>
-    <instock>0</instock>
+    <available>true</available>
+    <quantity>100</quantity>
+    <instock>100</instock>
     <barcode/>
     <meta_title>Стіл обідній Амарі T-330 | купити в АКОРД МЕБЛІ</meta_title>
     <meta_description>Стіл обідній Амарі T-330 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
@@ -56250,10 +56319,10 @@
     <option2_value/>
     <option3_name/>
     <option3_value/>
-    <variant_image>https://vetro.com.ua/storage/32060/6a3bad0654301_6a3bace91d671_amari-t-330-pandora-ayvori1.JPG</variant_image>
+    <variant_image>https://vetro.com.ua/storage/34171/6b2b9941292d2_6b2b9920623a0_t-330-pandora-ayvori4.JPG</variant_image>
     <images>
-      <image>https://vetro.com.ua/storage/32060/6a3bad0654301_6a3bace91d671_amari-t-330-pandora-ayvori1.JPG</image>
-      <image>https://vetro.com.ua/storage/32060/6a3bad0654301_6a3bace91d671_amari-t-330-pandora-ayvori1.JPG</image>
+      <image>https://vetro.com.ua/storage/34171/6b2b9941292d2_6b2b9920623a0_t-330-pandora-ayvori4.JPG</image>
+      <image>https://vetro.com.ua/storage/34171/6b2b9941292d2_6b2b9920623a0_t-330-pandora-ayvori4.JPG</image>
       <image>https://vetro.com.ua/storage/32061/6a3bad1bed98d_6a3bace91ad41_amari-t-330-pandora-ayvori3.jpg</image>
       <image>https://vetro.com.ua/storage/32062/6a3bad266c633_6a3bace9d6969_amari-t-330-pandora-ayvori2.jpg</image>
     </images>
@@ -59893,6 +59962,140 @@
       <image>https://vetro.com.ua/storage/34096/6b17de921b1ff_m-243-terakotoviy-korichneviy6.JPG</image>
       <image>https://vetro.com.ua/storage/34097/6b17de928fb8a_m-243-terakotoviy-korichneviy7.JPG</image>
       <image>https://vetro.com.ua/storage/34089/6b17da91136f7_М-243.jpg</image>
+    </images>
+  </item>
+  <item>
+    <sku>TM-110-1-olimpo-white</sku>
+    <handle>vetro-obidnii-keramichnyi-stil-tm-110-1</handle>
+    <name>Обідній керамічний стіл TM-110-1</name>
+    <variant_price>6000.00</variant_price>
+    <vendor>Vetro</vendor>
+    <product_type>Обідні столи</product_type>
+    <category>Обідні столи</category>
+    <parent_category>Столи</parent_category>
+    <shopify_id>fr-24-4</shopify_id>
+    <tags/>
+    <available>true</available>
+    <quantity>100</quantity>
+    <instock>100</instock>
+    <barcode/>
+    <meta_title>Обідній керамічний стіл TM-110-1 | купити в АКОРД МЕБЛІ</meta_title>
+    <meta_description>Обідній керамічний стіл TM-110-1 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
+    <meta_keywords/>
+    <alias>vetro-obidnii-keramichnyi-stil-tm-110-1</alias>
+    <description/>
+    <spalne_mistse/>
+    <dovzhyna>90</dovzhyna>
+    <shyryna>75</shyryna>
+    <vysota>75</vysota>
+    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Довжина: ","bold":true},{"type":"text","value":"90 см"}]},{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"75 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"75 см"}]},{"type":"list-item","children":[{"type":"text","value":"Колір: ","bold":true},{"type":"text","value":"олімпо вайт + чорний; ребекка грей + сірий"}]},{"type":"list-item","children":[{"type":"text","value":"Довжина у розкладеному вигляді: ","bold":true},{"type":"text","value":"90 см"}]},{"type":"list-item","children":[{"type":"text","value":"Форма: ","bold":true},{"type":"text","value":"прямокутні"}]},{"type":"list-item","children":[{"type":"text","value":"Вид: ","bold":true},{"type":"text","value":"нерозкладні"}]},{"type":"list-item","children":[{"type":"text","value":"Складання: ","bold":true},{"type":"text","value":"потрібне"}]},{"type":"list-item","children":[{"type":"text","value":"Вага: ","bold":true},{"type":"text","value":"26,4 кг"}]}]}]}</tab_characteristics>
+    <tab_materials>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Протирайте м'якою злегка вологою тканиною, потім сухою."}]},{"type":"list-item","children":[{"type":"text","value":"Не використовуйте абразивні засоби, розчинники й гарячі предмети без підставки."}]},{"type":"list-item","children":[{"type":"text","value":"Не залишайте на поверхні воду, вона шкодить дереву."}]},{"type":"list-item","children":[{"type":"text","value":"Тримайте меблі подалі від батарей і прямого сонця, вологість у приміщенні 40–60%."}]}]}]}</tab_materials>
+    <tab_3d/>
+    <tab_details>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Основа: ","bold":true},{"type":"text","value":"Фарбований метал"}]},{"type":"list-item","children":[{"type":"text","value":"Стільниця: ","bold":true},{"type":"text","value":"Глянцева кераміка"}]}]}]}</tab_details>
+    <tabletop_shape>["Прямокутна"]</tabletop_shape>
+    <rozkladnyi>Ні</rozkladnyi>
+    <legs_addon/>
+    <fabric/>
+    <leg_color/>
+    <frame_color/>
+    <sleep_size/>
+    <mechanism/>
+    <pillows/>
+    <back_fabric/>
+    <mattress_included/>
+    <material/>
+    <modules/>
+    <dimensions/>
+    <tabletop_size/>
+    <height_opt/>
+    <length_opt/>
+    <width_opt/>
+    <corner_side/>
+    <armrests/>
+    <seats/>
+    <tabletop_color/>
+    <boxes/>
+    <storage_niche/>
+    <option1_name>Колір</option1_name>
+    <option1_value>олімпо вайт + чорний</option1_value>
+    <option2_name/>
+    <option2_value/>
+    <option3_name/>
+    <option3_value/>
+    <variant_image>https://vetro.com.ua/storage/34243/6b2cf41f98e90_6b2cf40757775_stil-tm-110-1-olimpo-vayt-chorniy3.JPG</variant_image>
+    <images>
+      <image>https://vetro.com.ua/storage/34243/6b2cf41f98e90_6b2cf40757775_stil-tm-110-1-olimpo-vayt-chorniy3.JPG</image>
+      <image>https://vetro.com.ua/storage/34243/6b2cf41f98e90_6b2cf40757775_stil-tm-110-1-olimpo-vayt-chorniy3.JPG</image>
+      <image>https://vetro.com.ua/storage/34220/6b2ce88287b8c_6b2ce85930ed3_stil-tm-110-1-olimpo-vayt-chorniy2.jpg</image>
+      <image>https://vetro.com.ua/storage/34221/6b2ce88d793ae_6b2ce85945de8_stil-tm-110-1-olimpo-vayt-chorniy1.jpg</image>
+      <image>https://vetro.com.ua/storage/34222/6b2ce8de1a8cb_6a50bbc0684d1_669a7625c53fd_tm-100-olimpo-vayt-chorniy8.jpg</image>
+    </images>
+  </item>
+  <item>
+    <sku>TM-110-1-rebecca-grey</sku>
+    <handle>vetro-obidnii-keramichnyi-stil-tm-110-1</handle>
+    <name>Обідній керамічний стіл TM-110-1</name>
+    <variant_price>6000.00</variant_price>
+    <vendor>Vetro</vendor>
+    <product_type>Обідні столи</product_type>
+    <category>Обідні столи</category>
+    <parent_category>Столи</parent_category>
+    <shopify_id>fr-24-4</shopify_id>
+    <tags/>
+    <available>true</available>
+    <quantity>100</quantity>
+    <instock>100</instock>
+    <barcode/>
+    <meta_title>Обідній керамічний стіл TM-110-1 | купити в АКОРД МЕБЛІ</meta_title>
+    <meta_description>Обідній керамічний стіл TM-110-1 від Vetro — купуйте в АКОРД МЕБЛІ. Доставка по Україні, оплата частинами.</meta_description>
+    <meta_keywords/>
+    <alias>vetro-obidnii-keramichnyi-stil-tm-110-1</alias>
+    <description/>
+    <spalne_mistse/>
+    <dovzhyna>90</dovzhyna>
+    <shyryna>75</shyryna>
+    <vysota>75</vysota>
+    <tab_characteristics>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Довжина: ","bold":true},{"type":"text","value":"90 см"}]},{"type":"list-item","children":[{"type":"text","value":"Ширина: ","bold":true},{"type":"text","value":"75 см"}]},{"type":"list-item","children":[{"type":"text","value":"Висота: ","bold":true},{"type":"text","value":"75 см"}]},{"type":"list-item","children":[{"type":"text","value":"Колір: ","bold":true},{"type":"text","value":"олімпо вайт + чорний; ребекка грей + сірий"}]},{"type":"list-item","children":[{"type":"text","value":"Довжина у розкладеному вигляді: ","bold":true},{"type":"text","value":"90 см"}]},{"type":"list-item","children":[{"type":"text","value":"Форма: ","bold":true},{"type":"text","value":"прямокутні"}]},{"type":"list-item","children":[{"type":"text","value":"Вид: ","bold":true},{"type":"text","value":"нерозкладні"}]},{"type":"list-item","children":[{"type":"text","value":"Складання: ","bold":true},{"type":"text","value":"потрібне"}]},{"type":"list-item","children":[{"type":"text","value":"Вага: ","bold":true},{"type":"text","value":"26,4 кг"}]}]}]}</tab_characteristics>
+    <tab_materials>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Протирайте м'якою злегка вологою тканиною, потім сухою."}]},{"type":"list-item","children":[{"type":"text","value":"Не використовуйте абразивні засоби, розчинники й гарячі предмети без підставки."}]},{"type":"list-item","children":[{"type":"text","value":"Не залишайте на поверхні воду, вона шкодить дереву."}]},{"type":"list-item","children":[{"type":"text","value":"Тримайте меблі подалі від батарей і прямого сонця, вологість у приміщенні 40–60%."}]}]}]}</tab_materials>
+    <tab_3d/>
+    <tab_details>{"type":"root","children":[{"type":"list","listType":"unordered","children":[{"type":"list-item","children":[{"type":"text","value":"Основа: ","bold":true},{"type":"text","value":"Фарбований метал"}]},{"type":"list-item","children":[{"type":"text","value":"Стільниця: ","bold":true},{"type":"text","value":"Глянцева кераміка"}]}]}]}</tab_details>
+    <tabletop_shape>["Прямокутна"]</tabletop_shape>
+    <rozkladnyi>Ні</rozkladnyi>
+    <legs_addon/>
+    <fabric/>
+    <leg_color/>
+    <frame_color/>
+    <sleep_size/>
+    <mechanism/>
+    <pillows/>
+    <back_fabric/>
+    <mattress_included/>
+    <material/>
+    <modules/>
+    <dimensions/>
+    <tabletop_size/>
+    <height_opt/>
+    <length_opt/>
+    <width_opt/>
+    <corner_side/>
+    <armrests/>
+    <seats/>
+    <tabletop_color/>
+    <boxes/>
+    <storage_niche/>
+    <option1_name>Колір</option1_name>
+    <option1_value>ребекка грей + сірий</option1_value>
+    <option2_name/>
+    <option2_value/>
+    <option3_name/>
+    <option3_value/>
+    <variant_image>https://vetro.com.ua/storage/34241/6b2cf1f479f5d_6b2cf1daef9d8_stil-tm-110-1-rebekka-grey-siriy3.JPG</variant_image>
+    <images>
+      <image>https://vetro.com.ua/storage/34241/6b2cf1f479f5d_6b2cf1daef9d8_stil-tm-110-1-rebekka-grey-siriy3.JPG</image>
+      <image>https://vetro.com.ua/storage/34241/6b2cf1f479f5d_6b2cf1daef9d8_stil-tm-110-1-rebekka-grey-siriy3.JPG</image>
+      <image>https://vetro.com.ua/storage/34235/6b2cef3b9f975_6b2ceeb82e85f_stil-tm-110-1-rebekka-grey-siriy1.jpg</image>
+      <image>https://vetro.com.ua/storage/34236/6b2cef48ba504_6b2ceeb82aa67_stil-tm-110-1-rebekka-grey-siriy2.jpg</image>
+      <image>https://vetro.com.ua/storage/34233/6b2cef0e988a7_rebekka-grey.jpg</image>
     </images>
   </item>
   <item>
